@@ -20,6 +20,10 @@
 ## **Agenda**
 1. Get to know each other better.
 2. Decide who will do what. e.g note taking, documenting specific tasks, editing readme and wiki page etc.
-3. Discuss online communication tools like Slack, Discord and decide which do we use. Also, discuss the topics like customizing issues and learning git.
+3. Discuss online communication tools like Slack, Discord and decide which do we use. Also, discuss topics like customizing issues and learning git.
 4. Prepare a communication plan.
 5. Determine action items and create an action list.  
+
+## **Meeting Notes**
+
+## **Action List**
