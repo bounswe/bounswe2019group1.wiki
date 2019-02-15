@@ -7,14 +7,9 @@
 [Emirhan Saraç (Communicator)](https://github.com/bounswe/bounswe2019group1/wiki/Emirhan-Sarac)<br/>
 [Member 7](insert link here)<br/>
 [Member 8](insert link here)
-
-
-
-### Documents
+### Meeting Notes
 [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1---14.02.2019)
-
-***
-
+### Documents
 [Communication Plan](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)<br/>
 [Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
 
