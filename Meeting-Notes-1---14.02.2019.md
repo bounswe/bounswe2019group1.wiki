@@ -1,8 +1,8 @@
 ## **Details**
 
     Date: 14 February 2019
-    Time: 17.00 - 18:??
-    Location: ?? 
+    Time: 17.00 - 18.00
+    Location: BM A4 
 
 ## **Attendees**
 1. Ömer Faruk Doğru 
