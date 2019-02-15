@@ -5,3 +5,13 @@
 ## Meeting Notes
 
 [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1---14.02.2019)
+
+## Group Members
+[Member 1](insert link here)
+[Member 2](insert link here)
+[Member 3](insert link here)
+[Mehmet Altay Ince](https://github.com/bounswe/bounswe2019group1/wiki/Mehmet-Altay-Ince)
+[Member 5](insert link here)
+[Member 6](insert link here)
+[Member 7](insert link here)
+[Member 8](insert link here)
