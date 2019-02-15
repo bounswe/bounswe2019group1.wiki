@@ -10,7 +10,7 @@
 [Member 1](insert link here)
 [Member 2](insert link here)
 [Member 3](insert link here)
-[Mehmet Altay Ince](https://github.com/bounswe/bounswe2019group1/wiki/Mehmet-Altay-Ince)
+[Mehmet Altay Ince](https://github.com/bounswe/bounswe2019group1/wiki/Mehmet-Altay-Ince)<br/>
 [Member 5](insert link here)
 [Member 6](insert link here)
 [Member 7](insert link here)
