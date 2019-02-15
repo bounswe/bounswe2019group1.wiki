@@ -12,6 +12,6 @@
 [Irem Ustunboyacioglu](https://github.com/bounswe/bounswe2019group1/wiki/Irem-Ustunboyacioglu)<br/>
 [Mehmet Altay Ince](https://github.com/bounswe/bounswe2019group1/wiki/Mehmet-Altay-Ince)<br/>
 [Ufuk Yılmaz](https://github.com/bounswe/bounswe2019group1/wiki/Ufuk-Yilmaz)<br/>
-[Emirhan Saraç](https://github.com/bounswe/bounswe2019group1/wiki/Emirhan-Sarac)<br/>
+[Emirhan Saraç (Communicator)](https://github.com/bounswe/bounswe2019group1/wiki/Emirhan-Sarac)<br/>
 [Member 7](insert link here)
 [Member 8](insert link here)
