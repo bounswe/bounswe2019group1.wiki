@@ -1,6 +1,6 @@
 ## Fav Repos
 
-[Our favourite repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
+[Our Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
 
 ## Meeting Notes
 
