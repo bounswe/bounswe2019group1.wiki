@@ -7,7 +7,7 @@
 [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1---14.02.2019)
 
 ## Group Members
-[Member 1](insert link here)
+[Member 1](insert link here)<br/>
 [Mete Han Kurt](https://github.com/bounswe/bounswe2019group1/wiki/metekurt)<br/>
 [Irem Ustunboyacioglu](https://github.com/bounswe/bounswe2019group1/wiki/Irem-Ustunboyacioglu)<br/>
 [Mehmet Altay Ince](https://github.com/bounswe/bounswe2019group1/wiki/Mehmet-Altay-Ince)<br/>
