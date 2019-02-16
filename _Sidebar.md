@@ -7,7 +7,7 @@
 * [Mehmet Altay Ince](https://github.com/bounswe/bounswe2019group1/wiki/Mehmet-Altay-Ince)<br/>
 * [Ufuk Yılmaz](https://github.com/bounswe/bounswe2019group1/wiki/Ufuk-Y%C4%B1lmaz)<br/>
 * [Emirhan Saraç (Communicator)](https://github.com/bounswe/bounswe2019group1/wiki/Emirhan-Sarac)<br/>
-* [Member 7](insert link here)<br/>
+* [Ömer Faruk Toptaş](https://github.com/bounswe/bounswe2019group1/wiki/Omer-Faruk-Toptas)<br/>
 * [Member 8](insert link here)
 ### Meeting Notes
 * [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1---14.02.2019)
