@@ -8,4 +8,4 @@ I am a third-year Computer Engineering student at Bogazici University.
 
 # Contacts
 * email : omer.toptas@boun.edu.tr
-* github : https://github.com/omer-toptas-2014400225
+* github : https://github.com/omertoptas
