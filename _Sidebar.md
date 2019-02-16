@@ -1,5 +1,5 @@
 ### Group Members
-[Member 1](insert link here)<br/>
+[Omer Faruk Dogru](https://github.com/bounswe/bounswe2019group1/wiki/Omer-Faruk-Dogru)<br/>
 [Mete Han Kurt](https://github.com/bounswe/bounswe2019group1/wiki/metekurt)<br/>
 [Irem Ustunboyacioglu](https://github.com/bounswe/bounswe2019group1/wiki/Irem-Ustunboyacioglu)<br/>
 [Mehmet Altay Ince](https://github.com/bounswe/bounswe2019group1/wiki/Mehmet-Altay-Ince)<br/>
