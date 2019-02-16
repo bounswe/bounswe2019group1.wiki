@@ -1,7 +1,6 @@
 ### Front-end Framework (https://github.com/twbs/bootstrap)
-. Faster and easier
-. The most popular HTML, CSS, and JavaScript framework for developing responsive,
- mobile first projects on the web.
+* Faster and easier
+* The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
 
 _Omer Faruk Dogru_
 ### Add your repo here
