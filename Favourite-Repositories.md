@@ -35,11 +35,11 @@ _Mehmet Altay Ince_
 
 _Ufuk Yılmaz_
 
-### OSGI enRoute (https://github.com/osgi/osgi.enroute)
+###[OSGI enRoute](https://github.com/osgi/osgi.enroute)
 
 OSGI enRoute is a simple on-ramp framework for developing modular distributed applications.
 
-# What I like:
+## What I like:
 * They kept their ReadMe file short and clear. They give only necessary not comprehensive informations about project and that makes reduces redundancy which I like.
 * They have a tutorial files under example folder since one can get lost to understand and search for examples on the Internet about this framework, it simplifies usage of project.
 * They have a Contributing file which is rare in GitHub. Generally GitHub projects tries to find contributors by using issues. However, this is not well-known by all users and OSGI enRoute makes this one clear by announcing it on ReadMe file.
