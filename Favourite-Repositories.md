@@ -35,7 +35,7 @@ _Mehmet Altay Ince_
 
 _Ufuk Yılmaz_
 
-### ***[OSGI enRoute](https://github.com/osgi/osgi.enroute)***
+### *[OSGI enRoute](https://github.com/osgi/osgi.enroute)*
 
 OSGI enRoute is a simple on-ramp framework for developing modular distributed applications.
 
