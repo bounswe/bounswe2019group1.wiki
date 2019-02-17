@@ -27,15 +27,15 @@
 ## **Meeting Notes**
 1. It is decided that the team meetings will be on Wednesday at 18.00. 
 2. It is decided that the team meetings will be at BM building.
-3. We have decided that Slack is a better way to communicate between team members. 
-4. Every team member will create a personal information page inside the group wiki page.
-5. Every team member will decide its favorite GitHub repository and specify this page.
-6. We have decided that every team member should read the weekly assignment before our meeting at the Wednesday.
-7. We have decided that every team member should complete his/her task before Saturday 23:59.
+3. We have decided that Slack is a better way to communicate with team members. 
+4. We have decided that every team member should read the weekly assignment before our meetings on Wednesdays.
+5. We have decided that every team member should complete his/her task before Saturday at 23:59.
 ## **Action List**
 1. Mete Kurt has been selected to create a Slack group for group communication.
 2. Ömer Toptaş has been selected to take and edit meeting notes.
-3. Emirhan Saraç , İrem Üstünboyacıoğlu and Emre Hoşer has been selected to customizing the issue labels.
-4. İrem Üstünboyacıoğlu and Ömer Doğru has been selected to customizing Wiki homepage. 
-5. Eray Kurtuluş and Mehmet Altay İnce has been selected to customizing Readme page.
-6. Ufuk Yılmaz and Ömer Faruk Toptaş has been selected to create and edit to Communication Plan of the group.
+3. Emirhan Saraç, İrem Üstünboyacıoğlu, and Emre Hoşer have been selected to customizing the issue labels.
+4. İrem Üstünboyacıoğlu and Ömer Doğru have been selected to customizing Wiki homepage. 
+5. Eray Kurtuluş and Mehmet Altay İnce have been selected to customizing Readme page.
+6. Ufuk Yılmaz and Ömer Faruk Toptaş have been selected to create and edit to Communication Plan of the group.
+7. Every team member will create a personal information page inside the group wiki page.
+8. Every team member will decide its favorite GitHub repository and specify this page.
