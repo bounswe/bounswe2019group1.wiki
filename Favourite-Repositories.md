@@ -25,12 +25,15 @@ _Irem Ustunboyacioglu_
 * To sum up, this hash table is much faster than standard C++ unordered map, even faster than google's hash table. If you are in a search of a fast hash table, you should have a look at this!
 
 _Mehmet Altay Ince_
-### Add your repo here
-.
-.
-.
-.
 
+### osquery [https://github.com/facebook/osquery/](https://github.com/facebook/osquery/)
+
+* osquery is a cross-platform, SQL powered operating system instrumentation. It makes low-level operating system analytics and monitoring both performant and intuitive. osquery consists of two components below:
+  1. osqueryi, the interactive query console, gives users a SQL interface to try out new queries and explore their operating system. With the power of a complete SQL language and lots of useful built-in tables, one can write SQL queries to retrieve operating system data like process information(pid, process_name, priority), device information etc.
+  2. osqueryd, high-performance monitoring daemon. Users can schedule queries to be executed across . The daemon combines the query results over time and generates logs indicating state changes in their infrastructure.
+* README page of this repository includes the introduction to project that serves its purpose well. The documentation of this project is not located in wiki page of this repo, one should check [their web page](https://osquery.readthedocs.io/en/stable/) to read the documentation(While documenting [this github page](https://github.com/facebook/osquery/tree/master/docs/wiki) is used). The issue customization of project is also looking good. Shortly, this project has thousands of commits and hundreds of contributors that demonstrates excellence of it.
+
+_Ufuk Yılmaz_
 
 ### Others
 To find more good repositories, you can look for most starred and most forked GitHub repositories:
