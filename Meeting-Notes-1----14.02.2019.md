@@ -22,7 +22,7 @@
 2. Decide who will do what. e.g note taking, documenting specific tasks, editing readme and wiki page etc.
 3. Discuss online communication tools like Slack, Discord and decide which do we use. Also, discuss topics like customizing issues and learning git.
 4. Prepare a communication plan.
-5. Determine action items and create an action list.  
+5. Determine action items and create an action list. 
 
 ## **Meeting Notes**
 1. It is decided that the team meetings will be on Wednesday at 18.00. 
@@ -30,6 +30,9 @@
 3. We have decided that Slack is a better way to communicate with team members. 
 4. We have decided that every team member should read the weekly assignment before our meetings on Wednesdays.
 5. We have decided that every team member should complete his/her task before Saturday at 23:59.
+6. We have decided that every item in the action list will be tracked on GitHub's issue feature.
+7. We have discussed on the topic of issue customization. We have decided on some issue labels.
+
 ## **Action List**
 1. Mete Kurt has been selected to create a Slack group for group communication.
 2. Ömer Toptaş has been selected to take and edit meeting notes.
