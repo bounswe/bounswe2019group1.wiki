@@ -9,7 +9,7 @@
 * [Emirhan Saraç (Communicator)](https://github.com/bounswe/bounswe2019group1/wiki/Emirhan-Sarac)<br/>
 * [Ömer Faruk Toptaş](https://github.com/bounswe/bounswe2019group1/wiki/Omer-Faruk-Toptas)<br/>
 * [İlker Özkan](https://github.com/bounswe/bounswe2019group1/wiki/%C4%B0lker-%C3%96zkan)<br/>
-* [Member 8](insert link here)
+* [Emre Hoşer](https://github.com/bounswe/bounswe2019group1/wiki/Emre-Hoser)<br/>
 ### Meeting Notes
 * [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
 ### Documents
