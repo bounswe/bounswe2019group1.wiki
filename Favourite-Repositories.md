@@ -19,6 +19,14 @@ Uppy is a sleek, modular JavaScript file uploader that integrates seamlessly wit
 
 
 _Irem Ustunboyacioglu_
+
+
+[bitcoin](https://github.com/bitcoin/bitcoin)
+###What is Bitcoin?
+Bitcoin is a cryptocurrency and worldwide payment system. It is the first decentralized digital currency, as the system works without a central bank or single administrator. The network is peer-to-peer and transactions take place between users directly, without an intermediary. These transactions are verified by network nodes through the use of cryptography and recorded in a public distributed ledger called a blockchain. Bitcoin was invented by an unknown person or group of people under the name Satoshi Nakamoto and released as open-source software in 2009. Bitcoins are created as a reward for a process known as mining. They can be exchanged for other currencies, products, and services. As of February 2015, over 100,000 merchants and vendors accepted bitcoin as payment. Research produced by the University of Cambridge estimates that in 2017, there are 2.9 to 5.8 million unique users using a cryptocurrency wallet, most of them using bitcoin.
+
+_Emre Hoser_
+
 ### The Fastest Hash Table in C++(https://github.com/skarupke/flat_hash_map)
 * A hash table with dozen of optimizations.
 * [Check the author's blog for detailed analysis](https://probablydance.com/2017/02/26/i-wrote-the-fastest-hashtable/)
