@@ -1,11 +1,14 @@
 # Requirements
+
+
+
 ## Functional Requirements
 * ### 1. User Requirements
    * **1.1. Guests**
-      * 1.1.1. Guests shall be able to register with name, surname, email and password.
-      * 1.1.2. Guests shall receive an email upon register to verify their email address.
-      * 1.1.3. Guests shall not be able to login to app with a non verified email.
-      * 1.1.4. Guests shall be able to login to app with email and password.
+      * 1.1.1. Guests shall be able to register with name, surname, email, and password.
+      * 1.1.2. Guests shall receive an email upon registration to verify their email address.
+      * 1.1.3. Guests shall not be able to login to the app with a non-verified email.
+      * 1.1.4. Guests shall be able to login to the app with email and password.
    * **1.2. Basic Users**
 
    * **1.3. Trader Users**
