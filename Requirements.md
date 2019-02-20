@@ -6,7 +6,7 @@
 <li>1.1.3. Guests shall not be able to login to app with a non verified email.</li>
 <li>1.1.4. Guests shall be able to login to app with email and password.</li>
 </ul>
-<p><strong>1.2 Registered User</strong></p>
+<p><strong>1.2 Registered Users</strong></p>
 <p><strong>1.3 Administrators</strong></p>
 
 <h3>
