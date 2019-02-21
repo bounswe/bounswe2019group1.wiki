@@ -15,3 +15,9 @@
 8. Mete Han Kurt
 9. Ufuk Yılmaz
 10. Ömer Faruk Toptaş
+
+## **Agenda**
+
+## **Meeting Notes**
+
+## **Action List**
