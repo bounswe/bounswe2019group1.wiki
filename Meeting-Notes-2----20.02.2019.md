@@ -17,6 +17,12 @@
 10. Ömer Faruk Toptaş
 
 ## **Agenda**
+1. Discuss about the project to prevent misunderstandings.
+2. Discuss the name of the project and its logo.
+3. Determine skeletons of requirements.
+4. Determine how ofter we will communicate with customer and how.
+5. Prepare some questions for customer to clear confusing points.
+6. Discuss about what we have done and what we haven't last week.
 
 ## **Meeting Notes**
 
