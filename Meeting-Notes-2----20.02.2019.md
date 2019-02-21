@@ -25,5 +25,12 @@
 6. Discuss about what we have done and what we haven't last week.
 
 ## **Meeting Notes**
+1. Summarized the project going through description file paragraph by paragraph.
+2. Discussed about similar other applications and their functionalities.
+3. Prepared some questions and took as note.
+4. Created basic empty skeleton for requirements and categorized the layers.
+5. Talked about updating README.md to make it fancier.
+6. Determining name of the application and its logo is postponed.
+7. Discussed about last week's work and decided to complete remaining parts.
 
 ## **Action List**
