@@ -37,7 +37,7 @@
 | Action | Owner | Status | 
 | ------ | ----- | ------ | 
 |Document Requirements & Questions| Everyone | Not Completed |
-|View trading platforms(like investing.org) to gain some insight| Everyone |  |
+|View trading platforms(like investing.org) to gain some insight| Everyone | Optional |
 |Update Wiki Homepage |  İrem | Not Completed |
 |Editing meeting notes #2 |Emirhan | Completed|
 |Creating customer meeting notes #1 | Ömer Faruk Doğru| Completed|
