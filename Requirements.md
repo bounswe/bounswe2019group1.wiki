@@ -3,6 +3,9 @@
 **Trader user:**<br/>
 **Portfolio:** <br/>
 **Tag:** A categorical designation that attaches to various items.<br/>
+**Log in:** When a user logs in to the system with the information they provided signing up.<br/>
+
+
 
 
 ## Functional Requirements
