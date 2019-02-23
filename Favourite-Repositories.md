@@ -67,6 +67,15 @@ _Emirhan Saraç_
 <li>Tags are pure and simple. This enables clear understanding about the issue.</li>
 </ul>
 
+### CycleGAN
+
+CycleGAN is a software that can generate photos from paintings, turn horses into zebras, perform style transfer, and more.
+
+* Very successful demonstration of what the software is capable of in the ReadMe file.
+* Interesting software with lots of labor devoted.
+
+_Eray Kurtulus_
+
 ### Others
 To find more good repositories, you can look for most starred and most forked GitHub repositories:
 * [Most Starred Repos](https://github.com/search?o=desc&q=stars%3A%3E1&s=stars&type=Repositories)
