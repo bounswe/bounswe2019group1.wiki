@@ -1,6 +1,6 @@
 ## Glossary
-**Basic users:** A person who can post, comment, like on any written subject on the page.<br/>
-**Trader users:** A person who can post, comment, like and invest in any trading equipment <br/>
+**Basic user:** .<br/>
+**Trader user:** A person who can post, comment, like and invest in any trading equipment <br/>
 **Guests:** Users who are only authorized to read reviews and view investments. <br/>
 **Portfolio:** <br/>
 **Tag:** A categorical designation that attaches to various items.<br/>
