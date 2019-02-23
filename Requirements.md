@@ -2,6 +2,7 @@
 **Basic user:** <br/>
 **Trader user:**<br/>
 **Portfolio:** <br/>
+**Tag:** A categorical designation that attaches to various items.<br/>
 
 
 ## Functional Requirements
