@@ -2,9 +2,13 @@
 **Basic user:** Registered user authorized to write comments and articles.<br/>
 
 **Trader user:** A person who can post, comment, like and invest in any trading equipment <br/>
+
 **Guests:** Users who are only authorized to read reviews and view investments. <br/>
+
 **Portfolio:** A specific information about the user including all trading equipment shared by that user. <br/>
+
 **Tag:** A categorical designation that attaches to various items.<br/>
+
 **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
 
 
