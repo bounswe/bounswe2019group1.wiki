@@ -17,21 +17,21 @@
 10. Ömer Faruk Toptaş
 
 ## **Agenda**
-1. Discuss about the project to prevent misunderstandings.
+1. Discuss the project to prevent misunderstandings.
 2. Discuss the name of the project and its logo.
-3. Determine skeletons of requirements.
-4. Determine how ofter we will communicate with customer and how.
-5. Prepare some questions for customer to clear confusing points.
-6. Discuss about what we have done and what we haven't last week.
+3. Determine the skeletons of requirements.
+4. Determine how often we will communicate with the customer and how.
+5. Prepare some questions for the customer to clarify confusing points.
+6. Discuss what we have done and what we haven't last week.
 
 ## **Meeting Notes**
 1. Summarized the project going through description file paragraph by paragraph.
-2. Discussed about similar other applications and their functionalities.
-3. Prepared some questions and took as note.
+2. Discussed similar other applications and their functionalities.
+3. Prepared some questions and took note.
 4. Created basic empty skeleton for requirements and categorized the layers.
 5. Talked about updating README.md to make it fancier.
-6. Determining name of the application and its logo is postponed.
-7. Discussed about last week's work and decided to complete remaining parts.
+6. Determining the name of the application and its logo is postponed.
+7. Discussed last week's work and decided to complete the remaining parts.
 
 ## **Action List** 
 | Action | Owner | Status | 
@@ -41,3 +41,5 @@
 |Update Wiki Homepage |  | Not Completed |
 |Update README.md | Ufuk | Not Started |
 |Create the agenda of next meeting | | |
+|Attend the PS | Available ones | Completed |
+|Ask the question to the customer| Everyone | Completed |  
