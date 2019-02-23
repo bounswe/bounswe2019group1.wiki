@@ -15,15 +15,15 @@
 
    * **1.3. Trader Users**
    * **1.4. Administrators**
-* ### 2. Search Mechanism
+### 2. Search Mechanism
    * 2.1.1. The system shall support search with keywords.
 
 
 ## Nonfunctional Requirements
-* ### 1. Availability
-* ### 2. Annotations
-* ### 3. Privacy
-* ### 4. Security
+### 1. Availability
+### 2. Annotations
+### 3. Privacy
+### 4. Security
 
 
 
