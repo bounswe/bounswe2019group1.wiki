@@ -44,4 +44,5 @@
 |Update README.md | Ufuk | Not Started |
 |Create the agenda of next meeting | | |
 |Attend the PS | Available ones | Completed |
-|Ask the question to the customer| Everyone | Completed |  
+|Ask the question to the customer| Everyone | Completed | 
+|Analzying similar projects platforms (Optional) | Everyone | | 
