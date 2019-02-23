@@ -33,4 +33,11 @@
 6. Determining name of the application and its logo is postponed.
 7. Discussed about last week's work and decided to complete remaining parts.
 
-## **Action List**
+## **Action List** 
+| Action | Owner | Status | 
+| ------ | ----- | ------ | 
+|Document Requirements & Questions| Everyone | Not Completed |
+|View trading platforms(like investing.org) to gain some insight| Everyone |  |
+|Update Wiki Homepage |  | Not Completed |
+|Update README.md | Ufuk | Not Started |
+|Create the agenda of next meeting | | |
