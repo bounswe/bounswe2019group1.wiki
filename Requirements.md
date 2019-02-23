@@ -11,6 +11,8 @@
 
 **Tag:** A categorical designation that attaches to various items.<br/>
 
+**Comment:** Basic and traders users' ideas about relevant investment or stock market. <br/>
+
 **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
 
 
