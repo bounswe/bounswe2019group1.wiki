@@ -1,8 +1,8 @@
 ## Glossary
-* **Basic user:**
-* **Trader user:**
-* **Portfolio:**
-*
+**Basic user:** <br/>
+**Trader user:**<br/>
+**Portfolio:** <br/>
+
 
 ## Functional Requirements
 ### 1. User Requirements
