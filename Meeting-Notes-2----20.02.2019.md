@@ -45,5 +45,5 @@
 |Create the agenda of next meeting | | |
 |Attend the PS | Available ones | Completed |
 |Ask the question to the customer| Everyone | Completed | 
-|Analzying similar projects platform (Optional) | Everyone | | 
+|Analzying similar projects platform | Everyone | Optional| 
 |Making a decision for project name and logo | Everyone | Not Completed |
