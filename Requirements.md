@@ -7,6 +7,8 @@
 
 **Portfolio:** A specific information about the user including all trading equipment shared by that user. <br/>
 
+**Trading equipment:** Bills of exchange, commodities, crypto coins, stock market shares etc. <br/>
+
 **Tag:** A categorical designation that attaches to various items.<br/>
 
 **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
