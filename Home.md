@@ -9,6 +9,7 @@ Out of the thousands of GitHub repositories, here are some of those that we like
 ### **Meetings**
 
 1. [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
+2. [Meeting Notes 2 - 20.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
 
 
 
