@@ -38,11 +38,11 @@
 | ------ | ----- | ------ | 
 |Document Requirements & Questions| Everyone | Not Completed |
 |View trading platforms(like investing.org) to gain some insight| Everyone |  |
-|Update Wiki Homepage |  | Not Completed |
+|Update Wiki Homepage |  İrem | Not Completed |
 |Editing meeting notes #2 | Emirhan | Completed|
 |Creating customer meeting notes #1 | Ömer Faruk Doğru| Completed|
 |Update README.md | Ufuk | Not Started |
-|Create the agenda of next meeting | | |
+|Create the agenda of next meeting | Altay | Not Completed|
 |Attend the PS | Available ones | Completed |
 |Ask the question to the customer| Everyone | Completed | 
 |Analzying similar projects platform | Everyone | Optional| 
