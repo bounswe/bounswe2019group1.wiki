@@ -40,6 +40,7 @@
 |View trading platforms(like investing.org) to gain some insight| Everyone |  |
 |Update Wiki Homepage |  | Not Completed |
 |Editing meeting notes #2 | Emirhan | Not Completed|
+|Creating customer meeting notes #1 | Ömer Faruk Doğru| Completed|
 |Update README.md | Ufuk | Not Started |
 |Create the agenda of next meeting | | |
 |Attend the PS | Available ones | Completed |
