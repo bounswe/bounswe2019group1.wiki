@@ -13,6 +13,8 @@
 
 **Comment:** Basic and traders users' ideas about relevant investment or stock market. <br/>
 
+**Event:** Important economic developments, investments, forecasts and news <br/>
+
 **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
 
 
