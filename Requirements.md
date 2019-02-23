@@ -1,5 +1,5 @@
 ## Glossary
-**Basic user:** <br/>
+**Basic user:**A person who can post, comment, like and annotate on any written subject on the page.<br/>
 **Trader user:**<br/>
 **Portfolio:** <br/>
 **Tag:** A categorical designation that attaches to various items.<br/>
