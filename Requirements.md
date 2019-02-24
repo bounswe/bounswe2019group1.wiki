@@ -110,11 +110,13 @@
            * **3.5.2.4.** Day’s range
            * **3.5.2.5.** Moving averages
 
-## Nonfunctional Requirements
+## Non-functional Requirements
 ### 1. Availability and Accessibility
    * 1.1 The application shall have a native web and native mobile (Android) client.
    * 1.2 The application shall be deployable on a remote and manually configurable server. 
 ### 2. Annotations
    * 2.1. Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
 ### 3. Privacy
+   * 3.1 User profiles shall be either public or private to the other users. In order to see the contents
+         in a private user profile, user (with the private profile) should be followed. 
 ### 4. Security
