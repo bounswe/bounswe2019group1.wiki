@@ -127,3 +127,7 @@
           in a private user profile, user (with the private profile) should be followed. 
    * **3.2.** Each user shall have a “Profit/Loss” section. This section shall be private to the user. 
 ### 4. Security
+   * **4.1.** Users shall be forced to change their passwords 6 months after registration or latest password change.
+   * **4.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as 
+              his name or his birthday.
+ 
