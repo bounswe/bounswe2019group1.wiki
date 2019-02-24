@@ -60,7 +60,9 @@
        * **1.3.1.** Trading users should be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made.
        * **1.3.2.** Trading users shall have "My Investment" section where they can invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
    * **1.4. Guests**
-   * **1.4. Administrators**
+       * **1.4.1** Guests shall be able to view the price of a trading equipment and read user comments about trading equipment.
+       * **1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipments. 
+   * **1.5. Administrators**
 ### 2. Search Mechanism
    * **2.1.** The system shall support search with keywords.
        * **2.1.1.** The system shall support searching for users, trading equipments, and events.
