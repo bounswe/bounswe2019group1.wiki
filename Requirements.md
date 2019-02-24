@@ -57,7 +57,9 @@
    * **1.4. Guests**
    * **1.4. Administrators**
 ### 2. Search Mechanism
-   * 2.1.1. The system shall support search with keywords.
+   * **2.1.** The system shall support search with keywords.
+       * **2.1.1.** The system shall support searching for users, trading equipments, and events.
+       * **2.1.2.** The system shall allow semantic searching.
 
 
 ## Nonfunctional Requirements
@@ -66,4 +68,3 @@
    * 2.1. Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
 ### 3. Privacy
 ### 4. Security
-
