@@ -24,12 +24,12 @@
 ### 1. User Requirements
    * **1.1. Common User Requirements**
        * **1.1.1. Sign up**
-           *1.1.1.1. Users shall sign up by following below steps.
-               *1.1.1.1.1. Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
-                   *1.1.1.1.1.1. Usernames and e-mail addresses shall be unique.
-                   *1.1.1.1.1.2. User location shall be specified via Google Maps.
-               *1.1.1.1.2. Users shall verify their accounts by following steps in the mail sent to the user e-email address.
-           *1.1.1.2. Users shall sign up via their Google account.
+           * 1.1.1.1. Users shall sign up by following below steps.
+               * 1.1.1.1.1. Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
+                   * 1.1.1.1.1.1. Usernames and e-mail addresses shall be unique.
+                   * 1.1.1.1.1.2. User location shall be specified via Google Maps.
+               * 1.1.1.1.2. Users shall verify their accounts by following steps in the mail sent to the user e-email address.
+           * 1.1.1.2. Users shall sign up via their Google account.
 
    * **1.2. Guests**
        * 1.2.1. Guests shall be able to register with name, surname, email, and password.
