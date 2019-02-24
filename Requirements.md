@@ -40,8 +40,11 @@
        * **1.1.4. Profile**
                  
            * **1.1.4.1.** Users shall have a profile either private or public.
+               **1.1.4.1.1.** Users with private profile shall be followed in order to see content of private user.
            * **1.1.4.2.** Users shall have at least one **portfolio**.
-
+               * **1.1.4.2.1.** Users shall be able to rename their portfolio.
+               * **1.1.4.2.2.** Users shall add any trading equipments to their portfolio.
+           * **1.1.4.3.** 
    * **1.2. Guests**
 
        * 1.2.1. Guests shall be able to register with name, surname, email, and password.
