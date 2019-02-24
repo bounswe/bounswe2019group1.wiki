@@ -43,16 +43,17 @@
                * **1.1.4.1.1.** Users with private profile shall be followed in order to see content of private user.
            * **1.1.4.2.** Users shall have at least one **portfolio**.
                * **1.1.4.2.1.** Users shall be able to rename their portfolio.
-               * **1.1.4.2.2.** Users shall add any trading equipments to their portfolio.
+               * **1.1.4.2.2.** Users shall be able to add any trading equipments to their portfolio.
            * **1.1.4.3.** Users prediction success rate should be visible in their profile page.
        * **1.1.4. User actions**
-           * **1.1.4.1.** Users shall share their portfolio in their profile page.
-           * **1.1.4.2.** Users shall follow shared portfolios.
-           * **1.1.4.3.** Users shall chase economic **events** and filter those events by considering significance level and country base.
+           * **1.1.4.1.** Users shall be able to share their portfolio in their profile page.
+           * **1.1.4.2.** Users shall be able to follow shared portfolios.
+           * **1.1.4.3.** Users shall be able to chase economic **events** and filter those events by considering significance level and country base.
            * **1.1.4.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
-           * **1.1.4.5.** Users shall share their ideas(predictions) on any trading equipments.
-               * **1.1.4.5.1.** Users shall comment and rate about predictions made by other users.
-           * **1.1.4.6.** Users shall comment about any trading equipments.
+           * **1.1.4.5.** Users shall be able to share their ideas(predictions) on any trading equipments.
+               * **1.1.4.5.1.** Users shall be able to comment and rate about predictions made by other users.
+           * **1.1.4.6.** Users shall be able to comment about any trading equipments.
+           * **1.1.4.7.** Users shall be able to follow other users.
    * **1.2. Basic Users**
    * **1.3. Trader Users**
    * **1.4. Guests**
