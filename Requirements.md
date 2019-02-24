@@ -91,6 +91,19 @@
 
        * **3.4.1.** System shall store and update datas for each users in database.
 
+   * **3.5. Trading equipments.**
+
+       * **3.5.1.** System shall support trading equipments as follow.
+           * **3.5.1.1.** Trade indices
+           * **3.5.1.2.** Stocks
+           * **3.5.1.3.** ETFs
+           * **3.5.1.4.** Commodities
+           * **3.5.1.5.** Currencies
+           * **3.5.1.6.** Funds
+           * **3.5.1.5.** Currencies
+           * **3.5.1.5.** Currencies
+
+
 ## Nonfunctional Requirements
 ### 1. Availability and Accessibility
    * 1.1 The application shall have a native web and native mobile (Android) client.
