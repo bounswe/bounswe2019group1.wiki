@@ -70,6 +70,7 @@
    * **2.1.** The system shall support search with keywords.
        * **2.1.1.** The system shall support searching for users, trading equipments, and events.
        * **2.1.2.** The system shall allow semantic searching.
+### 3. System Requirements
 
 
 ## Nonfunctional Requirements
