@@ -82,6 +82,11 @@
        * **3.2.2.** System shall be able to notify about following trading equipments.
        * **3.2.3.** System shall be able to recommend articles and trading equipments to users based on their history.
 
+   * **3.3. Interface**
+
+       * **3.3.1.** System shall support Turkish characters.
+       * **3.3.2.** System interface language shall be English.
+
 ## Nonfunctional Requirements
 ### 1. Availability and Accessibility
    * 1.1 The application shall have a native web and native mobile (Android) client.
