@@ -44,7 +44,7 @@
            * **1.1.4.2.** Users shall have at least one **portfolio**.
                * **1.1.4.2.1.** Users shall be able to rename their portfolio.
                * **1.1.4.2.2.** Users shall add any trading equipments to their portfolio.
-           * **1.1.4.3.** 
+           * **1.1.4.3.** Users prediction success rate should be visible in their profile page.
    * **1.2. Guests**
 
        * 1.2.1. Guests shall be able to register with name, surname, email, and password.
