@@ -11,7 +11,7 @@
 
 **Tag:** A categorical designation that attaches to various items.<br/>
 
-**Comment:** Basic and traders users' ideas about relevant investment or stock market. <br/>
+**Comment:** Basic and traders users' ideas about relevant investment or the stock market. <br/>
 
 **Event:** Important economic developments, investments, forecasts and news <br/>
 
@@ -30,7 +30,7 @@
                    * **1.1.1.1.1.1.** Usernames and e-mail addresses shall be unique.
                    * **1.1.1.1.1.2.** User passwords shall be in the specified form.
                    * **1.1.1.1.1.3.** User location shall be specified via Google Maps.
-               * **1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-email address.
+               * **1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-mail address.
            * **1.1.1.2.** Users shall sign up via their Google account.
        * **1.1.2. Sign In**
 
@@ -40,17 +40,17 @@
        * **1.1.4. Profile**
                  
            * **1.1.4.1.** Users shall have a profile either private or public.
-               * **1.1.4.1.1.** Users with private profile shall be followed in order to see content of private user.
+               * **1.1.4.1.1.** Users with a private profile shall be followed in order to see the content of the private user.
            * **1.1.4.2.** Users shall have at least one **portfolio**.
                * **1.1.4.2.1.** Users shall be able to rename their portfolio.
-               * **1.1.4.2.2.** Users shall be able to add any trading equipments to their portfolio.
-           * **1.1.4.3.** Users prediction success rate should be visible in their profile page.
+               * **1.1.4.2.2.** Users shall be able to add any trading equipment to their portfolio.
+           * **1.1.4.3.** Users prediction success rate should be visible on their profile page.
        * **1.1.4. User actions**
-           * **1.1.4.1.** Users shall be able to share their portfolio in their profile page.
+           * **1.1.4.1.** Users shall be able to share their portfolio on their profile page.
            * **1.1.4.2.** Users shall be able to follow shared portfolios.
-           * **1.1.4.3.** Users shall be able to chase economic **events** and filter those events by considering significance level and country base.
+           * **1.1.4.3.** Users shall be able to chase economic **events** and filter those events by considering the significance level and country base.
            * **1.1.4.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
-           * **1.1.4.5.** Users shall be able to share their ideas(predictions) on any trading equipments.
+           * **1.1.4.5.** Users shall be able to share their ideas(predictions) on any trading equipment.
                * **1.1.4.5.1.** Users shall be able to comment and rate about predictions made by other users.
            * **1.1.4.6.** Users shall be able to comment about any trading equipments.
            * **1.1.4.7.** Users shall be able to follow other users.
@@ -65,6 +65,7 @@
 ## Nonfunctional Requirements
 ### 1. Availability
 ### 2. Annotations
+   * 2.1. Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
 ### 3. Privacy
 ### 4. Security
 
