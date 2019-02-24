@@ -112,11 +112,14 @@
 
 ## Non-functional Requirements
 ### 1. Availability and Accessibility
-   * 1.1 The application shall have a native web and native mobile (Android) client.
-   * 1.2 The application shall be deployable on a remote and manually configurable server. 
+   * **1.1.** The application shall have a native web and native mobile (Android) client.
+   * **1.2.** The application shall be deployable on a remote and manually configurable server. 
 ### 2. Annotations
-   * 2.1. Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
+   * **2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
+   * **2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be
+          annotated by users.
 ### 3. Privacy
-   * 3.1 User profiles shall be either public or private to the other users. In order to see the contents
-         in a private user profile, user (with the private profile) should be followed. 
+   * **3.1.** User profiles shall be either public or private to the other users. In order to see the contents
+          in a private user profile, user (with the private profile) should be followed. 
+   * **3.2.** Each user shall have a “Profit/Loss” section. This section shall be private to the user. 
 ### 4. Security
