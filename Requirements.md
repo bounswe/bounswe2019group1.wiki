@@ -100,9 +100,8 @@
            * **3.5.1.4.** Commodities
            * **3.5.1.5.** Currencies
            * **3.5.1.6.** Funds
-           * **3.5.1.5.** Currencies
-           * **3.5.1.5.** Currencies
-
+           * **3.5.1.7.** Bonds
+           * **3.5.1.8.** Cryptocurrencies
 
 ## Nonfunctional Requirements
 ### 1. Availability and Accessibility
