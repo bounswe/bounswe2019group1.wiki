@@ -45,6 +45,10 @@
                * **1.1.4.2.1.** Users shall be able to rename their portfolio.
                * **1.1.4.2.2.** Users shall add any trading equipments to their portfolio.
            * **1.1.4.3.** Users prediction success rate should be visible in their profile page.
+       * **1.1.4. User actions**
+           * **1.1.4.1.** Users shall share their portfolio in their profile page.
+           * **1.1.4.2.** Users shall follow shared portfolios.
+           * **1.1.4.3.** Users shall chase economic events and filter those events by considering significance level and country base.
    * **1.2. Guests**
 
        * 1.2.1. Guests shall be able to register with name, surname, email, and password.
