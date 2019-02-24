@@ -9,9 +9,9 @@
 * **Tag:** A categorical designation that attaches to various items.<br/>
 * **Trader user:** A person who can post, comment, like and invest in any trading equipment <br/>
 * **Trading equipment:** Bills of exchange, commodities, crypto coins, stock market shares etc. <br/>
-* **Username:** The name that identify user account to the system.
-* **Profile Page:** The page providing information about prediction of users on certain assets and success ratio on these predictions.
-* **Success Ratio:** A scale that show how many user's predictions are successful.
+* **Username:** The name that identifies user account to the system.
+* **Profile Page:** The page providing information about predictions of users on certain assets and success ratio on these predictions.
+* **Success Ratio:** A scale that shows how many user's predictions are successful.
 
 
 
@@ -61,9 +61,9 @@
        * **1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
    * **1.3. Trading Users**
        * **1.3.1.** Trading users should be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made.
-       * **1.3.2.** Trading users shall have "My Investment" section where they can invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+       * **1.3.2.** Trading users shall have "My Investment" section where they can invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
    * **1.4. Guests**
-       * **1.4.1** Guests shall be able to view the price of a trading equipment and read user comments about trading equipment.
+       * **1.4.1** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
        * **1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipments. 
    * **1.5. Administrators**
        * **1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
@@ -75,26 +75,26 @@
 
    * **3.1. Transaction**
 
-       * **3.1.1.** System shall support transaction from users' credit card to specified trading equipments.
+       * **3.1.1.** The system shall support transaction from users' credit card to specified trading equipments.
 
    * **3.2. Notification**
 
-       * **3.2.1.** System shall be able to notify if there is a private message form other users.
-       * **3.2.2.** System shall be able to notify about following trading equipments.
-       * **3.2.3.** System shall be able to recommend articles and trading equipments to users based on their history.
+       * **3.2.1.** The system shall be able to notify if there is a private message form other users.
+       * **3.2.2.** The system shall be able to notify about following trading equipments.
+       * **3.2.3.** The system shall be able to recommend articles and trading equipments to users based on their history.
 
    * **3.3. Interface**
 
-       * **3.3.1.** System shall support Turkish characters.
+       * **3.3.1.** The system shall support Turkish characters.
        * **3.3.2.** System interface language shall be English.
 
    * **3.4. Database**
 
-       * **3.4.1.** System shall store and update datas for each users in database.
+       * **3.4.1.** The system shall store and update data for each user in the database.
 
    * **3.5. Trading equipments**
 
-       * **3.5.1.** System shall support trading equipments as follow.
+       * **3.5.1.** The system shall support trading equipments as follow.
            * **3.5.1.1.** Trade indices
            * **3.5.1.2.** Stocks
            * **3.5.1.3.** ETFs
@@ -117,7 +117,8 @@
 ## Non-functional Requirements
 ### 1. Availability and Accessibility
    * **1.1.** The application shall have a native web and native mobile (Android) client.
-   * **1.2.** The application shall be deployable on a remote and manually configurable server. 
+   * **1.2.** The application shall be deployable on a remote and manually configurable server.
+   * **1.3.** The application shall be available in English. 
 ### 2. Annotations
    * **2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
    * **2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be annotated by users.
@@ -127,11 +128,10 @@
    * **3.3.** The system shall be able to support up to 100000 users.
 ### 4. Privacy
    * **4.1.** User profiles shall be either public or private to the other users. In order to see the contents
-          in a private user profile, user (with the private profile) should be followed. 
+          in a private user profile, the user (with the private profile) should be followed. 
    * **4.2.** Each user shall have a “Profit/Loss” section. This section shall be private to the user. 
 ### 5. Security
-   * **5.1.** Users shall be forced to change their passwords 6 months after registration or latest password change.
-   * **5.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as 
-              his name or his birthday.
+   * **5.1.** Users shall be forced to change their passwords 6 months after registration or the latest password change.
+   * **5.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name or his birthday.
 
  
