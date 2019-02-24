@@ -1,21 +1,19 @@
 ## Glossary
+
 **Basic user:** Registered user authorized to write comments and articles.<br/>
-
-**Trader user:** A person who can post, comment, like and invest in any trading equipment <br/>
-
-**Guests:** Users who are only authorized to read reviews and view investments. <br/>
-
-**Portfolio:** A specific information about the user including all trading equipment shared by that user. <br/>
-
-**Trading equipment:** Bills of exchange, commodities, crypto coins, stock market shares etc. <br/>
-
-**Tag:** A categorical designation that attaches to various items.<br/>
-
 **Comment:** Basic and traders users' ideas about relevant investment or the stock market. <br/>
-
 **Event:** Important economic developments, investments, forecasts and news <br/>
-
+**Guests:** Users who are only authorized to read reviews and view investments. <br/>
 **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
+**Password:** String of characters used for user authentication to prove identity. <br/>
+**Portfolio:** A specific information about the user including all trading equipment shared by that user. <br/>
+**Tag:** A categorical designation that attaches to various items.<br/>
+**Trader user:** A person who can post, comment, like and invest in any trading equipment <br/>
+**Trading equipment:** Bills of exchange, commodities, crypto coins, stock market shares etc. <br/>
+**Username:** The name that identify user account to the system.
+
+
+
 
 
 
