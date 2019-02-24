@@ -71,9 +71,13 @@
        * **2.1.1.** The system shall support searching for users, trading equipments, and events.
        * **2.1.2.** The system shall allow semantic searching.
 ### 3. System Requirements
-   * **3.1.** Transaction**
+
+   * **3.1. Transaction**
+
        * **3.1.1.** System shall support transaction from users' credit card to specified trading equipments.
-   * **3.2.** Notification**
+
+   * **3.2. Notification**
+
        * **3.2.1.** System shall be able to notify if there is a private message form other users.
        * **3.2.2.** System shall be able to notify about following trading equipments.
        * **3.2.3.** System shall be able to recommend articles and trading equipments to users based on their history.
