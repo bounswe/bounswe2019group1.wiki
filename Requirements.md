@@ -52,10 +52,10 @@
            * **1.1.4.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
            * **1.1.4.5.** Users shall be able to share their ideas(predictions) on any trading equipment.
                * **1.1.4.5.1.** Users shall be able to comment and rate about predictions made by other users.
-           * **1.1.4.6.** Users shall be able to comment about any trading equipments.
+           * **1.1.4.6.** Users shall be able to comment about any trading equipment.
            * **1.1.4.7.** Users shall be able to follow other users.
            * **1.1.4.8.** Users shall be able to send private messages to other users.
-           * **1.1.4.9.** Users shall be able to set alerts for certain trading equipments.
+           * **1.1.4.9.** Users shall be able to set alerts for certain trading equipment.
 
    * **1.2. Basic Users**
        * **1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
@@ -64,24 +64,24 @@
        * **1.3.2.** Trading users shall have "My Investment" section where they can invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
    * **1.4. Guests**
        * **1.4.1** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
-       * **1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipments. 
+       * **1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipment. 
    * **1.5. Administrators**
        * **1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
 ### 2. Search Mechanism
    * **2.1.** The system shall support search with keywords.
-       * **2.1.1.** The system shall support searching for users, trading equipments, and events.
-       * **2.1.2.** The system shall allow semantic searching.
+       * **2.1.1.** The system shall support searching for users, trading equipment, and events.
+       * **2.1.2.** The system shall use some semantic searching mechanism that has capabilities such as searching for other users in a specific location.
 ### 3. System Requirements
 
    * **3.1. Transaction**
 
-       * **3.1.1.** The system shall support transaction from users' credit card to specified trading equipments.
+       * **3.1.1.** The system shall support transaction from users' credit card to specified trading equipment.
 
    * **3.2. Notification**
 
-       * **3.2.1.** The system shall be able to notify if there is a private message form other users.
-       * **3.2.2.** The system shall be able to notify about following trading equipments.
-       * **3.2.3.** The system shall be able to recommend articles and trading equipments to users based on their history.
+       * **3.2.1.** The system shall be able to notify if there is a private message from other users.
+       * **3.2.2.** The system shall be able to notify about following trading equipment.
+       * **3.2.3.** The system shall be able to recommend articles and trading equipment to users based on their history.
 
    * **3.3. Interface**
 
@@ -92,9 +92,9 @@
 
        * **3.4.1.** The system shall store and update data for each user in the database.
 
-   * **3.5. Trading equipments**
+   * **3.5. Trading equipment**
 
-       * **3.5.1.** The system shall support trading equipments as follow.
+       * **3.5.1.** The system shall support trading equipment as follow.
            * **3.5.1.1.** Trade indices
            * **3.5.1.2.** Stocks
            * **3.5.1.3.** ETFs
