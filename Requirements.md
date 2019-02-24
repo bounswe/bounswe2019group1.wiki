@@ -66,6 +66,7 @@
        * **1.4.1** Guests shall be able to view the price of a trading equipment and read user comments about trading equipment.
        * **1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipments. 
    * **1.5. Administrators**
+       * **1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
 ### 2. Search Mechanism
    * **2.1.** The system shall support search with keywords.
        * **2.1.1.** The system shall support searching for users, trading equipments, and events.
