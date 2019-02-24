@@ -41,7 +41,7 @@
 |Update Wiki Homepage |  İrem | Not Completed |
 |Editing meeting notes #2 |Emirhan | Completed|
 |Creating customer meeting notes #1 | Ömer Faruk Doğru| Completed|
-|Update README.md | Ufuk | Not Started |
+|Update README.md | Ufuk | Completed |
 |Create the agenda of next meeting | Altay | Not Completed|
 |Attend the PS | Available ones | Completed |
 |Ask the question to the customer| Everyone | Completed | 
