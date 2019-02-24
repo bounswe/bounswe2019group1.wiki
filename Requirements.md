@@ -71,7 +71,8 @@
        * **2.1.1.** The system shall support searching for users, trading equipments, and events.
        * **2.1.2.** The system shall allow semantic searching.
 ### 3. System Requirements
-
+   * **3.1.** System shall support transaction from users' credit card to specified trading equipments.
+   * **3.2.** System shall be able to send notification to users in accordance with their alerts.
 
 ## Nonfunctional Requirements
 ### 1. Availability and Accessibility
