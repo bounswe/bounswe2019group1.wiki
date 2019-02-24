@@ -103,6 +103,13 @@
            * **3.5.1.7.** Bonds
            * **3.5.1.8.** Cryptocurrencies
 
+       * **3.5.2.** Each trading equipment should include many functionalities as follow.
+           * **3.5.2.1.** The previous close
+           * **3.5.2.2.** Percentage change with the previous close
+           * **3.5.2.3.** Amount change with the previous close
+           * **3.5.2.4.** Day’s range
+           * **3.5.2.5.** Moving averages
+
 ## Nonfunctional Requirements
 ### 1. Availability and Accessibility
    * 1.1 The application shall have a native web and native mobile (Android) client.
