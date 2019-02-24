@@ -48,7 +48,8 @@
        * **1.1.4. User actions**
            * **1.1.4.1.** Users shall share their portfolio in their profile page.
            * **1.1.4.2.** Users shall follow shared portfolios.
-           * **1.1.4.3.** Users shall chase economic events and filter those events by considering significance level and country base.
+           * **1.1.4.3.** Users shall chase economic **events** and filter those events by considering significance level and country base.
+           * **1.1.4.4.** Users shall have a **Profit/Loss** section.
    * **1.2. Guests**
 
        * 1.2.1. Guests shall be able to register with name, surname, email, and password.
