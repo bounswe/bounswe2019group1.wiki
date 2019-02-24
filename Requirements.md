@@ -74,7 +74,9 @@
 
 
 ## Nonfunctional Requirements
-### 1. Availability
+### 1. Availability and Accessibility
+   * 1.1 The application shall have a native web and native mobile (Android) client.
+   * 1.2 The application shall be deployable on a remote and manually configurable server. 
 ### 2. Annotations
    * 2.1. Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
 ### 3. Privacy
