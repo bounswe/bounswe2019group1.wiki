@@ -50,6 +50,9 @@
            * **1.1.4.2.** Users shall follow shared portfolios.
            * **1.1.4.3.** Users shall chase economic **events** and filter those events by considering significance level and country base.
            * **1.1.4.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
+           * **1.1.4.5.** Users shall share their ideas(predictions) on any trading equipments.
+               * **1.1.4.5.1.** Users shall comment and rate about predictions made by other users.
+           * **1.1.4.6.** Users shall comment about any trading equipments.
    * **1.2. Basic Users**
    * **1.3. Trader Users**
    * **1.4. Guests**
