@@ -39,7 +39,8 @@
        * **1.1.3.** Users shall be able to reset their password by requesting "Forgot password?" operation.
        * **1.1.4. Profile**
                  
-           * **1.1.4.1.** 
+           * **1.1.4.1.** Users shall have a profile either private or public.
+           * **1.1.4.2.** Users shall have at least one **portfolio**.
 
    * **1.2. Guests**
 
