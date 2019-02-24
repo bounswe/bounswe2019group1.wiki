@@ -87,6 +87,10 @@
        * **3.3.1.** System shall support Turkish characters.
        * **3.3.2.** System interface language shall be English.
 
+   * **3.4. Database**
+
+       * **3.4.1.** System shall store and update datas for each users in database.
+
 ## Nonfunctional Requirements
 ### 1. Availability and Accessibility
    * 1.1 The application shall have a native web and native mobile (Android) client.
