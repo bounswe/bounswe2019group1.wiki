@@ -53,6 +53,7 @@
            * **1.1.4.6.** Users shall be able to comment about any trading equipments.
            * **1.1.4.7.** Users shall be able to follow other users.
            * **1.1.4.8.** Users shall be able to send private messages to other users.
+           * **1.1.4.9.** Users shall be able to set alerts for certain trading equipments.
    * **1.2. Basic Users**
    * **1.3. Trader Users**
    * **1.4. Guests**
