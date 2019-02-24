@@ -30,11 +30,13 @@
                    * **1.1.1.1.1.3.** User location shall be specified via Google Maps.
                * **1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-mail address.
            * **1.1.1.2.** Users shall sign up via their Google account.
+
        * **1.1.2. Sign In**
 
            * **1.1.2.1.** Users shall sign in by providing their username and password.
            * **1.1.2.2.** Users shall sign in via their Google account.
        * **1.1.3.** Users shall be able to reset their password by requesting "Forgot password?" operation.
+
        * **1.1.4. Profile**
                  
            * **1.1.4.1.** Users shall have a profile either private or public.
@@ -54,6 +56,7 @@
            * **1.1.4.7.** Users shall be able to follow other users.
            * **1.1.4.8.** Users shall be able to send private messages to other users.
            * **1.1.4.9.** Users shall be able to set alerts for certain trading equipments.
+
    * **1.2. Basic Users**
        * **1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
    * **1.3. Trading Users**
