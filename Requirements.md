@@ -120,14 +120,18 @@
    * **1.2.** The application shall be deployable on a remote and manually configurable server. 
 ### 2. Annotations
    * **2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
-   * **2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be
-          annotated by users.
-### 3. Privacy
-   * **3.1.** User profiles shall be either public or private to the other users. In order to see the contents
+   * **2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be annotated by users.
+### 3. Performance
+   * **3.1.** The system shall respond to requests in 3 seconds.
+   * **3.2.** The system should be able to respond up to 1000 requests per second.
+   * **3.3.** At least 100000 users should be served by the system.
+### 4. Privacy
+   * **4.1.** User profiles shall be either public or private to the other users. In order to see the contents
           in a private user profile, user (with the private profile) should be followed. 
-   * **3.2.** Each user shall have a “Profit/Loss” section. This section shall be private to the user. 
-### 4. Security
-   * **4.1.** Users shall be forced to change their passwords 6 months after registration or latest password change.
-   * **4.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as 
+   * **4.2.** Each user shall have a “Profit/Loss” section. This section shall be private to the user. 
+### 5. Security
+   * **5.1.** Users shall be forced to change their passwords 6 months after registration or latest password change.
+   * **5.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as 
               his name or his birthday.
+
  
