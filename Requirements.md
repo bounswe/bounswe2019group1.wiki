@@ -50,14 +50,9 @@
            * **1.1.4.2.** Users shall follow shared portfolios.
            * **1.1.4.3.** Users shall chase economic **events** and filter those events by considering significance level and country base.
            * **1.1.4.4.** Users shall have a **Profit/Loss** section.
-   * **1.2. Guests**
-
-       * 1.2.1. Guests shall be able to register with name, surname, email, and password.
-       * 1.2.2. Guests shall receive an email upon registration to verify their email address.
-       * 1.2.3. Guests shall not be able to login to the app with a non-verified email.
-       * 1.2.4. Guests shall be able to login to the app with email and password.
-
+   * **1.2. Basic Users**
    * **1.3. Trader Users**
+   * **1.4. Guests**
    * **1.4. Administrators**
 ### 2. Search Mechanism
    * 2.1.1. The system shall support search with keywords.
@@ -68,5 +63,4 @@
 ### 2. Annotations
 ### 3. Privacy
 ### 4. Security
-
 
