@@ -23,7 +23,7 @@
 ## Functional Requirements
 ### 1. User Requirements
    * **1.1. Common User Requirements**
-       * **1.1.1. Sign up**
+       * **1.1.1. Sign Up**
            * **1.1.1.1.** Users shall sign up by following below steps.
                * **1.1.1.1.1.** Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
                    * **1.1.1.1.1.1.** Usernames and e-mail addresses shall be unique.
@@ -31,10 +31,9 @@
                    * **1.1.1.1.1.3.** User location shall be specified via Google Maps.
                * **1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-email address.
            * **1.1.1.2.** Users shall sign up via their Google account.
-       * **1.1.2. Sign In**
-
-           *1.1.2.1. Users shall sign in by providing their username and password.
-           *1.1.2.2. Users shall sign in via their Google account.
+       * **1.1.2. Sign Ip**
+           * **1.1.2.1.** Users shall sign in by providing their username and password.
+           * **1.1.2.2.** Users shall sign in via their Google account.
    * **1.2. Guests**
        * 1.2.1. Guests shall be able to register with name, surname, email, and password.
        * 1.2.2. Guests shall receive an email upon registration to verify their email address.
@@ -52,6 +51,5 @@
 ### 2. Annotations
 ### 3. Privacy
 ### 4. Security
-
 
 
