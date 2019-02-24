@@ -100,6 +100,9 @@
            * **3.5.1.3.** ETFs
            * **3.5.1.4.** Commodities
            * **3.5.1.5.** Currencies
+               * **3.6.1.** System shall support most common currencies.
+               * **3.6.2.** System shall have exchange rates for existing currencies.
+               * **3.6.3.** System shall have currency converter tool.
            * **3.5.1.6.** Funds
            * **3.5.1.7.** Bonds
            * **3.5.1.8.** Cryptocurrencies
@@ -110,12 +113,6 @@
            * **3.5.2.3.** Amount change with the previous close
            * **3.5.2.4.** Day’s range
            * **3.5.2.5.** Moving averages
-       
-   * **3.6. Currencies**
-
-        * **3.6.1.** System shall support most common currencies.
-        * **3.6.2.** System shall have exchange rates for existing currencies.
-        * **3.6.3.** System shall have currency converter tool.
 
 ## Non-functional Requirements
 ### 1. Availability and Accessibility
