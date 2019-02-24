@@ -100,9 +100,9 @@
            * **3.5.1.3.** ETFs
            * **3.5.1.4.** Commodities
            * **3.5.1.5.** Currencies
-               * **3.6.1.** System shall support most common currencies.
-               * **3.6.2.** System shall have exchange rates for existing currencies.
-               * **3.6.3.** System shall have currency converter tool.
+               * **3.5.1.5.1.** System shall support most common currencies.
+               * **3.5.1.5.2.** System shall have exchange rates for existing currencies.
+               * **3.5.1.5.3.** System shall have currency converter tool.
            * **3.5.1.6.** Funds
            * **3.5.1.7.** Bonds
            * **3.5.1.8.** Cryptocurrencies
