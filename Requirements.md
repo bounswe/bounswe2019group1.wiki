@@ -55,7 +55,9 @@
            * **1.1.4.8.** Users shall be able to send private messages to other users.
            * **1.1.4.9.** Users shall be able to set alerts for certain trading equipments.
    * **1.2. Basic Users**
+       * **1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
    * **1.3. Trader Users**
+       * **1.3.1.** Trading users should be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made.
    * **1.4. Guests**
    * **1.4. Administrators**
 ### 2. Search Mechanism
