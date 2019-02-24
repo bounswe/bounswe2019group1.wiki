@@ -70,7 +70,8 @@
 ### 2. Search Mechanism
    * **2.1.** The system shall support search with keywords.
        * **2.1.1.** The system shall support searching for users, trading equipment, and events.
-       * **2.1.2.** The system shall use some semantic searching mechanism that has capabilities such as searching for other users in a specific location.
+       * **2.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
+       * **2.1.3.** The system shall enable the users to search for the other users in a specific location.
 ### 3. System Requirements
 
    * **3.1. Transaction**
@@ -79,7 +80,7 @@
 
    * **3.2. Notification**
 
-       * **3.2.1.** The system shall be able to notify if there is a private message from other users.
+       * **3.2.1.** The system shall be able to notice if there is a private message from other users.
        * **3.2.2.** The system shall be able to notify about following trading equipment.
        * **3.2.3.** The system shall be able to recommend articles and trading equipment to users based on their history.
 
@@ -119,6 +120,9 @@
    * **1.1.** The application shall have a native web and native mobile (Android) client.
    * **1.2.** The application shall be deployable on a remote and manually configurable server.
    * **1.3.** The application shall be available in English. 
+   * **1.4.** The system should be able to continue operating properly in the event of the failure.
+   * **1.5.** The number of system failures should be as few as possible.
+   * **1.6.** 
 ### 2. Annotations
    * **2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
    * **2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be annotated by users.
