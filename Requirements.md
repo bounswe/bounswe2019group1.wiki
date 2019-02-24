@@ -36,7 +36,7 @@
 
            * **1.1.2.1.** Users shall sign in by providing their username and password.
            * **1.1.2.2.** Users shall sign in via their Google account.
-       * **1.1.3.** Users shall reset their password by sending e-mail to themselves.
+       * **1.1.3.** Users shall reset their password by requesting "Forgot password?" operation.
 
    * **1.2. Guests**
 
