@@ -36,7 +36,7 @@
 ## **Action List** 
 | Action | Owner | Status | 
 | ------ | ----- | ------ | 
-|Document Requirements & Questions| Everyone | Not Completed |
+|Document Requirements & Questions| Everyone | Completed |
 |View trading platforms(like investing.org) to gain some insight| Everyone | Optional |
 |Update Wiki Homepage |  İrem | Not Completed |
 |Editing meeting notes #2 |Emirhan | Completed|
@@ -45,5 +45,5 @@
 |Create the agenda of next meeting | Altay | Not Completed|
 |Attend the PS | Available ones | Completed |
 |Ask the question to the customer| Everyone | Completed | 
-|Editing glossary section| Mete | Not Completed
+|Editing glossary section| Mete | Completed |
 |Making a decision for project name and logo | Everyone | Not Completed |
