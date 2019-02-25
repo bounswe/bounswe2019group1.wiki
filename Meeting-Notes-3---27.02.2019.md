@@ -15,7 +15,7 @@
 1. Requirements Elicitation is still ongoing
 2. Write scenario on these :
 - The user and their role.
-- Preconditions -- if any (such as: the user that has already logged in).
+- Preconditions -- if any (such as: the user that has already logged in,transaction can't exceed quantity etc).
 - Specific actions to achieve a desired goal(We can use flow-charts here).  Describe each step until the scenario is completed. Don't forget to enumarate steps.
 - Determine the conditions that describes a successful action.(Acceptance criteria)<br/>
 
