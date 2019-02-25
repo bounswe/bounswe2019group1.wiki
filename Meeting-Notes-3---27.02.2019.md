@@ -18,6 +18,9 @@
 - Preconditions -- if any (such as: the user that has already logged in).
 - Specific actions to achieve a desired goal(We can use flow-charts here).  Describe each step until the scenario is completed. Don't forget to enumarate steps.
 - Determine the conditions that describes a successful action.(Acceptance criteria)<br/>
+
+
+
 _IMPORTANT: Don't underestimate these. Login Sign up etc are not eonugh._
 3. Determine the skeletons of requirements.
 4. Determine how often we will communicate with the customer and how.
