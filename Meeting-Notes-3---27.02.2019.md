@@ -26,7 +26,8 @@ _IMPORTANT: Don't underestimate these. Login Sign up etc are not eonugh._
 
 
 3. Create mock-ups for the user scenarios we will discuss.
-4. Determine how often we will communicate with the customer and how.
-5. Prepare some questions for the customer to clarify confusing points.
-6. Discuss what we have done and what we haven't last week.
 
+_GOAL : Get into customer's mind set._
+
+
+All these work should be put on repo.
