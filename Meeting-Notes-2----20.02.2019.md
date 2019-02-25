@@ -38,7 +38,7 @@
 | ------ | ----- | ------ | 
 |Document Requirements & Questions| Everyone | Completed |
 |View trading platforms(like investing.org) to gain some insight| Everyone | Optional |
-|Update Wiki Homepage |  İrem | Not Completed |
+|Update Wiki Homepage |  İrem | Completed |
 |Editing meeting notes #2 |Emirhan | Completed|
 |Creating customer meeting notes #1 | Ömer Faruk Doğru| Completed|
 |Update README.md | Ufuk | Completed |
