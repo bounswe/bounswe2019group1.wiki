@@ -14,7 +14,7 @@
 ## **Agenda**
 1. Requirements Elicitation is still ongoing
 2. Write scenario on these :
-- The user and their persona (role)
+* 2.1 The user and their persona (role)
 - Preconditions -- if any (such as: the user that has already logged in).
 - Specific actions to achieve a desired goal(We can use flow-charts here).  Describe each step until the scenario is completed. Don't forget to enumarate steps.
 - Determine the conditions that describes a successful action.(Acceptance criteria)
