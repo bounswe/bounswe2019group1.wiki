@@ -1,3 +1,16 @@
+## **Attendees**
+1. Ömer Faruk Doğru 
+2. Cemre Efe Karakaş
+3. İrem Üstünboyacıoğlu
+4. Mehmet Altay İnce
+5. Emirhan Saraç
+6. İlker Özkan
+7. Eray Kurtuluş
+8. Emre Hoşer
+9. Mete Han Kurt
+10. Ufuk Yılmaz
+11. Ömer Faruk Toptaş
+
 
 To do:
 
