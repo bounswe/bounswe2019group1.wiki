@@ -11,17 +11,16 @@
 10. Ufuk Yılmaz
 11. Ömer Faruk Toptaş
 
-
-To do:
-
-- Requirements Elicitation is still ongoing
-
-
-Write scenario on these :
-
+## **Agenda**
+1. Requirements Elicitation is still ongoing
+2. Write scenario on these :
 - The user and their persona (role)
 - Preconditions -- if any (such as: the user that has already logged in).
 - Specific actions to achieve a desired goal(We can use flow-charts here).  Describe each step until the scenario is completed. Don't forget to enumarate steps.
 - Determine the conditions that describes a successful action.(Acceptance criteria)
+_IMPORTANT: Don't underestimate these. Login Sign up etc are not eonugh._
+3. Determine the skeletons of requirements.
+4. Determine how often we will communicate with the customer and how.
+5. Prepare some questions for the customer to clarify confusing points.
+6. Discuss what we have done and what we haven't last week.
 
-IMPORTANT: Don't underestimate these. Login Sign up etc are not eonugh.
