@@ -122,7 +122,7 @@
    * **1.3.** The application shall be available in English. 
    * **1.4.** The system should be able to continue operating properly in the event of the failure.
    * **1.5.** The number of system failures should be as few as possible.
-   * **1.6.** 
+
 ### 2. Annotations
    * **2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
    * **2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be annotated by users.
