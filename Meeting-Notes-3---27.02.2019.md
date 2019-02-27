@@ -42,7 +42,7 @@ All these work should be put on repo.
 3. We determined who should write new scenarios for this week's requirements elicitation. We decided that Ömer, Eray and İrem will write scenarios.
 4. We determined who should create the mockups of the written scenarios and decided that Emirhan, Ömer Toptaş, Ufuk, Altay, Mete and İlker will create the mockups respectively.
 5. We decided to use Slack more actively by opening more channels for different scenarios.
-
+6. Deadlines of assignments for each member were determined.
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
