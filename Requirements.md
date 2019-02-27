@@ -153,9 +153,8 @@
 ### 4. Privacy
    * **4.1.** What information we collect.
    * **4.2.** How We Use Information About You 
-   * **4.2.** How Information About You is Shared
-   * **4.2.** Analytics Partners 
-   * **4.2.** Your Choices 
+   * **4.3.** How Information About You is Shared
+   * **4.4.** Your Choices 
 
 ### 5. Security
    * **5.1.** Users shall be forced to change their passwords 6 months after registration or the latest password change.
