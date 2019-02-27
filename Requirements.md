@@ -11,7 +11,7 @@
 * **Trading equipment:** Bills of exchange, commodities, crypto coins, stock market shares etc. <br/>
 * **Username:** The name that identifies user account to the system.
 * **Profile Page:** The page providing information about predictions of users on certain assets and success ratio on these predictions.
-* **Success Ratio:** A scale that shows how many user's predictions are successful.
+* **Prediction Success Ratio:** A scale that shows what percent of user's predictions were successful.
 
 
 
