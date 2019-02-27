@@ -52,7 +52,7 @@ All these work should be put on repo.
 |Editing meeting notes #3 |Mete| 01.03.2019 @23.59 |
 |Creating customer meeting notes #2 | İrem| 03.03.2019 @23.59 |
 |Create the agenda of next meeting | Ufuk| 03.03.2019 @23.59|
-|Writing scenario of group1| Ömer Toptaş | 03.03.2019 |
+|Writing scenario of group1| Ömer Toptaş | 03.03.2019 @23.59 |
 |Writing scenario of group2| Eray | 03.03.2019 @23.59|
 |Writing scenario of group3| İrem| 03.03.2019 @23.59|
 |Design of mockup of group1 (web)| Emirhan, Ömer Doğru| 03.03.2019 @23.59 |
