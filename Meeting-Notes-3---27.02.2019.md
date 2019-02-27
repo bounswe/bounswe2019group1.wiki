@@ -1,15 +1,13 @@
 ## **Attendees**
 1. Ömer Faruk Doğru 
-2. Cemre Efe Karakaş
-3. İrem Üstünboyacıoğlu
-4. Mehmet Altay İnce
-5. Emirhan Saraç
-6. İlker Özkan
-7. Eray Kurtuluş
-8. Emre Hoşer
-9. Mete Han Kurt
-10. Ufuk Yılmaz
-11. Ömer Faruk Toptaş
+2. İrem Üstünboyacıoğlu
+3. Mehmet Altay İnce
+4. Emirhan Saraç
+5. İlker Özkan
+6. Eray Kurtuluş
+7. Mete Han Kurt
+8. Ufuk Yılmaz
+9. Ömer Faruk Toptaş
 
 ## **Agenda**
 1. Requirements Elicitation is still ongoing
