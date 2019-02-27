@@ -1,7 +1,7 @@
 ## Glossary
 * **Basic user:** Registered user authorized to write comments and articles.<br/>
 * **Comment:** Basic and traders users' ideas about relevant investment or the stock market. <br/>
-* **Event:** Important economic developments, investments, forecasts and news <br/>
+* **Economic Event:** Important economic developments, investments, forecasts and news <br/>
 * **Guests:** Users who are only authorized to read reviews and view trading equipment. <br/>
 * **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
 * **Password:** String of characters used for user authentication to prove identity. <br/>
@@ -69,7 +69,7 @@
        * **1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
 ### 2. Search Mechanism
    * **2.1.** The system shall support search with keywords.
-       * **2.1.1.** The system shall support searching for users, trading equipment, and events.
+       * **2.1.1.** The system shall support searching for users, trading equipments, and economic events.
        * **2.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
        * **2.1.3.** The system shall enable the users to search for the other users in a specific location.
 ### 3. System Requirements
