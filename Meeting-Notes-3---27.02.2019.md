@@ -38,7 +38,7 @@ All these work should be put on repo.
 
 ## **Meeting Notes**
 1. The Feedback for the assignments were read and necessary corrections were made.
-2. 
+2. Talked about the new assignment and task distribution.
 3. 
 
 ## **Action List** 
