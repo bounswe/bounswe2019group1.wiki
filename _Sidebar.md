@@ -1,6 +1,6 @@
 
 * [Home](https://github.com/bounswe/bounswe2019group1/wiki)
-### Group Members 👨‍👧‍👦 
+### 👨‍👧‍👦  Group Members 
 * [Omer Faruk Dogru](https://github.com/bounswe/bounswe2019group1/wiki/Omer-Faruk-Dogru)<br/>
 * [Mete Han Kurt](https://github.com/bounswe/bounswe2019group1/wiki/metekurt)<br/>
 * [Irem Ustunboyacioglu](https://github.com/bounswe/bounswe2019group1/wiki/Irem-Ustunboyacioglu)<br/>
