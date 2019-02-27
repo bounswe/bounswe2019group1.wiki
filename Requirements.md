@@ -96,15 +96,15 @@
    * **3.5. Trading equipment**
 
        * **3.5.1.** The system shall support trading equipment as follow.
-           * **3.5.1.1.** Trade indices
+           * **3.5.1.1.** Trade Indices
              * **3.5.1.1.1** Nasdaq 100
              * **3.5.1.1.2** Dow 30
              * **3.5.1.1.3** SmallCap 2000
 
            * **3.5.1.2.** Stocks
-             * **3.5.1.2.1**
-             * **3.5.1.2.2**
-             * **3.5.1.2.3**
+             * **3.5.1.2.1** General Motors (GM)
+             * **3.5.1.2.2** Google (GOOG)
+             * **3.5.1.2.3** Apple (AAPL)
 
            * **3.5.1.3.** ETFs
              * **3.5.1.3.1** SPDR S&P 500 (SPY) 
@@ -117,16 +117,23 @@
              * **3.5.1.4.3** Copper
 
            * **3.5.1.5.** Currencies
-             * **3.5.1.1.1**
-             * **3.5.1.1.2**
-             * **3.5.1.1.3**
-
                * **3.5.1.5.1.** System shall support most common currencies.
                * **3.5.1.5.2.** System shall have exchange rates for existing currencies.
                * **3.5.1.5.3.** System shall have currency converter tool.
-           * **3.5.1.6.** Funds
-           * **3.5.1.7.** Bonds
-           * **3.5.1.8.** Cryptocurrencies
+               * **3.5.1.5.4.** Examples :
+                  * **3.5.1.5.4.1** Pound
+                  * **3.5.1.5.4.2** Euro
+                  * **3.5.1.5.4.3** Dollar
+
+           * **3.5.1.6.** Bonds
+             * **3.5.1.6.1** Municipal Bond Mutual Funds
+             * **3.5.1.6.2** International Bond Mutual Funds
+             * **3.5.1.6.3** Investment Grade Corporate Bond Mutual Funds
+
+           * **3.5.1.7.** Cryptocurrencies
+             * **3.5.1.7.1** Bitcoin
+             * **3.5.1.7.2** Litecoin
+             * **3.5.1.7.3** Etherium
 
        * **3.5.2.** Each trading equipment should include many functionalities as follow.
            * **3.5.2.1.** The previous close
