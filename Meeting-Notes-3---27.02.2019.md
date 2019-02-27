@@ -39,10 +39,11 @@ All these work should be put on repo.
 ## **Meeting Notes**
 1. The Feedback for the assignments were read and necessary corrections were made.
 2. We talked about the new assignment and task distribution.
-3. We determined who should write new scenarios for this week's requirements elicitation. We decided that Ömer, Eray and İrem will write scenarios.
-4. We determined who should create the mockups of the written scenarios and decided that Emirhan, Ömer Toptaş, Ufuk, Altay, Mete and İlker will create the mockups respectively.
-5. We decided to use Slack more actively by opening more channels for different scenarios.
-6. Deadlines of assignments for each member were determined.
+3. We discussed which user types should be used in our scenarios.
+4. We determined who should write new scenarios for this week's requirements elicitation. We decided that Ömer, Eray and İrem will write scenarios.
+6. We determined who should create the mockups of the written scenarios and decided that Emirhan, Ömer Toptaş, Ufuk, Altay, Mete and İlker will create the mockups respectively.
+6. We decided to use Slack more actively by opening more channels for different scenarios.
+7. Deadlines of assignments for each member were determined.
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
