@@ -33,6 +33,7 @@ All these work should be put on repo.
 ## **Meeting Notes**
 1. 
 2. 
+3. Discussed Feedback of Assignment 1&2 and decided to edit the wrong parts.
 
 ## **Action List** 
 | Action | Owner | Deadline | 
