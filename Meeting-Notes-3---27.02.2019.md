@@ -47,7 +47,7 @@ All these work should be put on repo.
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|Document Requirements & Questions| Everyone | @ |
+|Edit the functional and non-functional requirements| Emirhan, Ömer Doğru| 01.03.2019 |
 |View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019|
 |Update README.md | Emirhan | 01.03.2019 |
 |Editing meeting notes #3 |Mete| 01.03.2019 |
