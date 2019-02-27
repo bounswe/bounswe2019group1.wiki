@@ -51,9 +51,15 @@ All these work should be put on repo.
 |Update README.md | Emirhan | 01.03.2019 |
 |Editing meeting notes #3 |Mete| 01.03.2019 |
 |Creating customer meeting notes #2 | İrem| 03.03.2019 |
-|Update README.md | | @|
 |Create the agenda of next meeting | Ufuk| 03.03.2019 |
-|Editing glossary section| Mete | @|
+|Writing scenario of group1| Ömer Toptaş | 03.03.2019 |
+|Writing scenario of group2| Eray | 03.03.2019 |
+|Writing scenario of group3| İrem| 03.03.2019 |
+|Design of mockup of group1| Emirhan, Ömer Doğru| 03.03.2019 |
+|Design of mockup of group2| Ufuk, Altay | 03.03.2019 |
+|Design of mockup of group3| Mete, İlker | 03.03.2019 |
+
+|Editing glossary section| | @|
 |Attend the PS | Available ones | @|
 |View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019|
 |Check the personal information page inside the group wiki page.| Everyone | 03.03.2019| 
