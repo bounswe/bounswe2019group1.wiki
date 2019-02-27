@@ -38,7 +38,7 @@ All these work should be put on repo.
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
 |Document Requirements & Questions| Everyone | @ |
-|View trading platforms(like investing.org) to gain some insight| Everyone | Optional |
+|View trading platforms(like investing.org) to gain some insight| Everyone | @|
 |Update Wiki Homepage |  İrem | @|
 |Editing meeting notes #2 |Emirhan | @ |
 |Creating customer meeting notes #1 | Ömer Faruk Doğru| @|
