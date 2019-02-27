@@ -35,7 +35,7 @@ All these work should be put on repo.
 2. 
 
 ## **Action List** 
-| Action | Owner | Status | 
+| Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
 |Document Requirements & Questions| Everyone | Completed |
 |View trading platforms(like investing.org) to gain some insight| Everyone | Optional |
