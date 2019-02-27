@@ -58,7 +58,6 @@ All these work should be put on repo.
 |Design of mockup of group1| Emirhan, Ömer Doğru| 03.03.2019 |
 |Design of mockup of group2| Ufuk, Altay | 03.03.2019 |
 |Design of mockup of group3| Mete, İlker | 03.03.2019 |
-
 |Editing glossary section| | @|
 |Attend the PS | Available ones | @|
 |View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019|
