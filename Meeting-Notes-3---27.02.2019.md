@@ -37,14 +37,14 @@ All these work should be put on repo.
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|Document Requirements & Questions| Everyone | Completed |
+|Document Requirements & Questions| Everyone | @ |
 |View trading platforms(like investing.org) to gain some insight| Everyone | Optional |
-|Update Wiki Homepage |  İrem | Completed |
-|Editing meeting notes #2 |Emirhan | Completed|
-|Creating customer meeting notes #1 | Ömer Faruk Doğru| Completed|
-|Update README.md | Ufuk | Completed |
-|Create the agenda of next meeting | Altay | Completed|
-|Attend the PS | Available ones | Completed |
-|Ask the question to the customer| Everyone | Completed | 
-|Editing glossary section| Mete | Completed |
-|Making a decision for project name and logo | Everyone | Not Completed |
+|Update Wiki Homepage |  İrem | @|
+|Editing meeting notes #2 |Emirhan | @ |
+|Creating customer meeting notes #1 | Ömer Faruk Doğru| @|
+|Update README.md | Ufuk | @|
+|Create the agenda of next meeting | Altay | @|
+|Attend the PS | Available ones | @|
+|Ask the question to the customer| Everyone | @| 
+|Editing glossary section| Mete | @|
+|Making a decision for project name and logo | Everyone |  @|
