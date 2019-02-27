@@ -37,7 +37,7 @@ _GOAL : Get into customer's mind set._
 All these work should be put on repo.
 
 ## **Meeting Notes**
-1. The Feedback for the first and second assignments were read and necessary corrections were made.
+1. The Feedback for the assignments were read and necessary corrections were made.
 2. 
 3. 
 
