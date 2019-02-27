@@ -1,3 +1,9 @@
+## **Details**
+
+    Date: 27 February 2019
+    Time: 18.00 - 19.30
+    Location: BM B4 
+
 ## **Attendees**
 1. Ömer Faruk Doğru 
 2. İrem Üstünboyacıoğlu
