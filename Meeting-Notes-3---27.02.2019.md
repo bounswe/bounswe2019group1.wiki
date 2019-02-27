@@ -48,13 +48,13 @@ All these work should be put on repo.
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
 |Edit the functional and non-functional requirements| Emirhan, Ömer Doğru| 01.03.2019 |
-|View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019|
 |Update README.md | Emirhan | 01.03.2019 |
 |Editing meeting notes #3 |Mete| 01.03.2019 |
 |Creating customer meeting notes #2 | İrem| 03.03.2019 |
 |Update README.md | | @|
 |Create the agenda of next meeting | Ufuk| 03.03.2019 |
 |Attend the PS | Available ones | @|
-|Check the personal information page inside the group wiki page.| Everyone | @| 
+|View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019|
+|Check the personal information page inside the group wiki page.| Everyone | 03.03.2019| 
 |Editing glossary section| Mete | @|
 |Making a decision for project name and logo | Everyone |  @|
