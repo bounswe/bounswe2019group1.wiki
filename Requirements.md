@@ -1,7 +1,7 @@
 ## Glossary
 * **Basic user:** Registered user authorized to write comments and articles.<br/>
 * **Comment:** Basic and traders users' ideas about relevant investment or the stock market. <br/>
-* **Economic Event:** Important economic developments, investments, forecasts and news <br/>
+* **Event:** Important economic developments, investments, forecasts and news <br/>
 * **Guests:** Users who are only authorized to read reviews and view trading equipment. <br/>
 * **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
 * **Password:** String of characters used for user authentication to prove identity. <br/>
@@ -10,7 +10,7 @@
 * **Trading user:** A person who can post, comment, like and invest in any trading equipment <br/>
 * **Trading equipment:** Bills of exchange, commodities, crypto coins, stock market shares etc. <br/>
 * **Username:** The name that identifies user account to the system.
-* **Profile Page:** The page providing information about predictions of users on certain assets and success ratio on these predictions.
+* **Profile Page:** The page providing information about predictionpecified trading equipments of users on certain assets and success ratio on these predictions.
 * **Prediction Success Ratio:** A scale that shows what percent of user's predictions were successful.
 
 
@@ -69,7 +69,7 @@
        * **1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
 ### 2. Search Mechanism
    * **2.1.** The system shall support search with keywords.
-       * **2.1.1.** The system shall support searching for users, trading equipments, and economic events.
+       * **2.1.1.** The system shall support searching for users, trading equipment, and events.
        * **2.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
        * **2.1.3.** The system shall enable the users to search for the other users in a specific location.
 ### 3. System Requirements
@@ -97,10 +97,30 @@
 
        * **3.5.1.** The system shall support trading equipment as follow.
            * **3.5.1.1.** Trade indices
+             * **3.5.1.1.1** Nasdaq 100
+             * **3.5.1.1.2** Dow 30
+             * **3.5.1.1.3** SmallCap 2000
+
            * **3.5.1.2.** Stocks
+             * **3.5.1.2.1**
+             * **3.5.1.2.2**
+             * **3.5.1.2.3**
+
            * **3.5.1.3.** ETFs
+             * **3.5.1.3.1** SPDR S&P 500 (SPY) 
+             * **3.5.1.3.2** iShares Russell 200 (IWM)
+             * **3.5.1.3.3** Invesco QQQ (QQQ)
+
            * **3.5.1.4.** Commodities
+             * **3.5.1.4.1** Gold
+             * **3.5.1.4.2** Silver
+             * **3.5.1.4.3** Copper
+
            * **3.5.1.5.** Currencies
+             * **3.5.1.1.1**
+             * **3.5.1.1.2**
+             * **3.5.1.1.3**
+
                * **3.5.1.5.1.** System shall support most common currencies.
                * **3.5.1.5.2.** System shall have exchange rates for existing currencies.
                * **3.5.1.5.3.** System shall have currency converter tool.
