@@ -67,80 +67,80 @@
        * **1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipment. 
    * **1.5. Administrators**
        * **1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
-### 2. Search Mechanism
-   * **2.1.** The system shall support search with keywords.
-       * **2.1.1.** The system shall support searching for users, trading equipments, and economic events.
-       * **2.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
-       * **2.1.3.** The system shall enable the users to search for the other users in a specific location.
-### 3. System Requirements
+### 2. System Requirements
 
-   * **3.1. Transaction**
+   * **2.1. Transaction**
 
-       * **3.1.1.** The system shall support transaction from users' banking account to its account balance.
+       * **2.1.1.** The system shall support transaction from users' banking account to its account balance.
 
-   * **3.2. Notification**
+   * **2.2. Notification**
 
-       * **3.2.1.** The system shall be able to notice if there is a private message from other users.
-       * **3.2.2.** The system shall be able to notify about following trading equipment.
-       * **3.2.3.** The system shall be able to recommend articles and trading equipment to users based on their history.
+       * **2.2.1.** The system shall be able to notice if there is a private message from other users.
+       * **2.2.2.** The system shall be able to notify about following trading equipment.
+       * **2.2.3.** The system shall be able to recommend articles and trading equipment to users based on their history.
 
-   * **3.3. Interface**
+   * **2.3. Interface**
 
-       * **3.3.1.** The system shall support Turkish characters.
-       * **3.3.2.** System interface language shall be English.
+       * **2.3.1.** The system shall support Turkish characters.
+       * **2.3.2.** System interface language shall be English.
 
-   * **3.4. Database**
+   * **2.4. Database**
 
-       * **3.4.1.** The system shall store and update data for each user in the database.
+       * **2.4.1.** The system shall store and update data for each user in the database.
 
-   * **3.5. Trading equipment**
+   * **2.5. Trading equipment**
 
-       * **3.5.1.** The system shall support trading equipment as follow.
-           * **3.5.1.1.** Trade Indices
-             * **3.5.1.1.1** Nasdaq 100
-             * **3.5.1.1.2** Dow 30
-             * **3.5.1.1.3** SmallCap 2000
+       * **2.5.1.** The system shall support trading equipment as follow.
+           * **2.5.1.1.** Trade Indices
+             * **2.5.1.1.1** Nasdaq 100
+             * **2.5.1.1.2** Dow 30
+             * **2.5.1.1.3** SmallCap 2000
 
-           * **3.5.1.2.** Stocks
-             * **3.5.1.2.1** General Motors (GM)
-             * **3.5.1.2.2** Google (GOOG)
-             * **3.5.1.2.3** Apple (AAPL)
+           * **2.5.1.2.** Stocks
+             * **2.5.1.2.1** General Motors (GM)
+             * **2.5.1.2.2** Google (GOOG)
+             * **2.5.1.2.3** Apple (AAPL)
 
-           * **3.5.1.3.** ETFs
-             * **3.5.1.3.1** SPDR S&P 500 (SPY) 
-             * **3.5.1.3.2** iShares Russell 200 (IWM)
-             * **3.5.1.3.3** Invesco QQQ (QQQ)
+           * **2.5.1.3.** ETFs
+             * **2.5.1.3.1** SPDR S&P 500 (SPY) 
+             * **2.5.1.3.2** iShares Russell 200 (IWM)
+             * **2.5.1.3.3** Invesco QQQ (QQQ)
 
-           * **3.5.1.4.** Commodities
-             * **3.5.1.4.1** Gold
-             * **3.5.1.4.2** Silver
-             * **3.5.1.4.3** Copper
+           * **2.5.1.4.** Commodities
+             * **2.5.1.4.1** Gold
+             * **2.5.1.4.2** Silver
+             * **2.5.1.4.3** Copper
 
-           * **3.5.1.5.** Currencies
-               * **3.5.1.5.1.** System shall support most common currencies.
-               * **3.5.1.5.2.** System shall have exchange rates for existing currencies.
-               * **3.5.1.5.3.** System shall have currency converter tool.
-               * **3.5.1.5.4.** Examples :
-                  * **3.5.1.5.4.1** Pound
-                  * **3.5.1.5.4.2** Euro
-                  * **3.5.1.5.4.3** Dollar
+           * **2.5.1.5.** Currencies
+               * **2.5.1.5.1.** System shall support most common currencies.
+               * **2.5.1.5.2.** System shall have exchange rates for existing currencies.
+               * **2.5.1.5.3.** System shall have currency converter tool.
+               * **2.5.1.5.4.** Examples :
+                  * **2.5.1.5.4.1** Pound
+                  * **2.5.1.5.4.2** Euro
+                  * **2.5.1.5.4.3** Dollar
 
-           * **3.5.1.6.** Bonds
-             * **3.5.1.6.1** Municipal Bond Mutual Funds
-             * **3.5.1.6.2** International Bond Mutual Funds
-             * **3.5.1.6.3** Investment Grade Corporate Bond Mutual Funds
+           * **2.5.1.6.** Bonds
+             * **2.5.1.6.1** Municipal Bond Mutual Funds
+             * **2.5.1.6.2** International Bond Mutual Funds
+             * **2.5.1.6.3** Investment Grade Corporate Bond Mutual Funds
 
-           * **3.5.1.7.** Cryptocurrencies
-             * **3.5.1.7.1** Bitcoin
-             * **3.5.1.7.2** Litecoin
-             * **3.5.1.7.3** Etherium
+           * **2.5.1.7.** Cryptocurrencies
+             * **2.5.1.7.1** Bitcoin
+             * **2.5.1.7.2** Litecoin
+             * **2.5.1.7.3** Etherium
 
-       * **3.5.2.** Each trading equipment should include many functionalities as follow.
-           * **3.5.2.1.** The previous close
-           * **3.5.2.2.** Percentage change with the previous close
-           * **3.5.2.3.** Amount change with the previous close
-           * **3.5.2.4.** Day’s range
-           * **3.5.2.5.** Moving averages
+       * **2.5.2.** Each trading equipment should include many functionalities as follow.
+           * **2.5.2.1.** The previous close
+           * **2.5.2.2.** Percentage change with the previous close
+           * **2.5.2.3.** Amount change with the previous close
+           * **2.5.2.4.** Day’s range
+           * **2.5.2.5.** Moving averages
+   * **2.6 Search Mechanism**
+      * **2.6.1.** The system shall support search with keywords.
+          * **2.6.1.1.** The system shall support searching for users, trading equipments, and economic events.
+          * **2.6.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
+          * **2.6.1.3.** The system shall enable the users to search for the other users in a specific location.
 
 ## Non-functional Requirements
 ### 1. Availability and Accessibility
