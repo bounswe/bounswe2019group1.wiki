@@ -47,17 +47,17 @@ All these work should be put on repo.
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|Edit the functional and non-functional requirements| Emirhan, Ömer Doğru| 01.03.2019 |
+|Edit the functional and non-functional requirements| Emirhan, Ömer Doğru| 01.03.2019 @23.59|
 |Update README.md | Emirhan | 01.03.2019 @23.59|
 |Editing meeting notes #3 |Mete| 01.03.2019 @23.59 |
 |Creating customer meeting notes #2 | İrem| 03.03.2019 @23.59 |
 |Create the agenda of next meeting | Ufuk| 03.03.2019 @23.59|
 |Writing scenario of group1| Ömer Toptaş | 03.03.2019 |
-|Writing scenario of group2| Eray | 03.03.2019 |
-|Writing scenario of group3| İrem| 03.03.2019 |
-|Design of mockup of group1 (web)| Emirhan, Ömer Doğru| 03.03.2019 |
-|Design of mockup of group2 (android) | Ufuk, Altay | 03.03.2019 |
-|Design of mockup of group3 (web) | Mete, İlker | 03.03.2019 |
-|View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019|
-|Check the personal information page inside the group wiki page.| Everyone | 03.03.2019| 
+|Writing scenario of group2| Eray | 03.03.2019 @23.59|
+|Writing scenario of group3| İrem| 03.03.2019 @23.59|
+|Design of mockup of group1 (web)| Emirhan, Ömer Doğru| 03.03.2019 @23.59 |
+|Design of mockup of group2 (android) | Ufuk, Altay | 03.03.2019 @23.59|
+|Design of mockup of group3 (web) | Mete, İlker | 03.03.2019  @23.59|
+|View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019 @23.59|
+|Check the personal information page inside the group wiki page.| Everyone | 03.03.2019 @23.59| 
 
