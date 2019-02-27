@@ -55,9 +55,9 @@ All these work should be put on repo.
 |Writing scenario of group1| Ömer Toptaş | 03.03.2019 |
 |Writing scenario of group2| Eray | 03.03.2019 |
 |Writing scenario of group3| İrem| 03.03.2019 |
-|Design of mockup(web) of group1| Emirhan, Ömer Doğru| 03.03.2019 |
-|Design of mockup(android) of group2| Ufuk, Altay | 03.03.2019 |
-|Design of mockup(web) of group3| Mete, İlker | 03.03.2019 |
+|Design of mockup of group1 (web)| Emirhan, Ömer Doğru| 03.03.2019 |
+|Design of mockup of group2 (android) | Ufuk, Altay | 03.03.2019 |
+|Design of mockup of group3 (web) | Mete, İlker | 03.03.2019 |
 |View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019|
 |Check the personal information page inside the group wiki page.| Everyone | 03.03.2019| 
 
