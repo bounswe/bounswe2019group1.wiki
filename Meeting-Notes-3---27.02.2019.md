@@ -46,6 +46,6 @@ All these work should be put on repo.
 |Update README.md | | @|
 |Create the agenda of next meeting | Ufuk| @|
 |Attend the PS | Available ones | @|
-|Ask the question to the customer| Everyone | @| 
+|Check the personal information page inside the group wiki page.| Everyone | @| 
 |Editing glossary section| Mete | @|
 |Making a decision for project name and logo | Everyone |  @|
