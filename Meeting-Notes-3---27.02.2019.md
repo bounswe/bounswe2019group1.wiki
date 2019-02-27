@@ -53,8 +53,8 @@ All these work should be put on repo.
 |Creating customer meeting notes #2 | İrem| 03.03.2019 |
 |Update README.md | | @|
 |Create the agenda of next meeting | Ufuk| 03.03.2019 |
+|Editing glossary section| Mete | @|
 |Attend the PS | Available ones | @|
 |View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019|
 |Check the personal information page inside the group wiki page.| Everyone | 03.03.2019| 
-|Editing glossary section| Mete | @|
-|Making a decision for project name and logo | Everyone |  @|
+
