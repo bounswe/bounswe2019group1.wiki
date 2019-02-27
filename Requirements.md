@@ -5,7 +5,7 @@
 * **Guests:** Users who are only authorized to read reviews and view trading equipment. <br/>
 * **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
 * **Password:** String of characters used for user authentication to prove identity. <br/>
-* **Portfolio:** A specific information about the user including all trading equipment shared by that user. <br/>
+* **Portfolio:** A collection of trading equipments that are owned by the user. <br/>
 * **Tag:** A categorical designation that attaches to various items.<br/>
 * **Trading user:** A person who can post, comment, like and invest in any trading equipment <br/>
 * **Trading equipment:** Bills of exchange, commodities, crypto coins, stock market shares etc. <br/>
