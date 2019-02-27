@@ -39,10 +39,10 @@ All these work should be put on repo.
 | ------ | ----- | ------ | 
 |Document Requirements & Questions| Everyone | @ |
 |View trading platforms(like investing.org) to gain some insight| Everyone | @|
-|Update Wiki Homepage |  İrem | @|
+|Update Wiki Homepage |  | @|
 |Editing meeting notes #3 |Mete| @ |
 |Creating customer meeting notes #2 | İrem| @|
-|Update README.md | Ufuk | @|
+|Update README.md | | @|
 |Create the agenda of next meeting | Ufuk| @|
 |Attend the PS | Available ones | @|
 |Ask the question to the customer| Everyone | @| 
