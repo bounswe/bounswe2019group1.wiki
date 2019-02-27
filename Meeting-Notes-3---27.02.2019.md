@@ -49,7 +49,7 @@ All these work should be put on repo.
 | ------ | ----- | ------ | 
 |Document Requirements & Questions| Everyone | @ |
 |View trading platforms(like investing.org) to gain some insight| Everyone | @|
-|Update Wiki Homepage | Emirhan | 01.03.2019 |
+|Update README.md | Emirhan | 01.03.2019 |
 |Editing meeting notes #3 |Mete| 01.03.2019 |
 |Creating customer meeting notes #2 | İrem| 03.03.2019 |
 |Update README.md | | @|
