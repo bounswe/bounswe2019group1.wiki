@@ -1,7 +1,7 @@
 ## Glossary
 * **Basic user:** Registered user authorized to write comments and articles.<br/>
 * **Comment:** Basic and traders users' ideas about relevant investment or the stock market. <br/>
-* **Economic Event:** Important economic developments, investments, forecasts and news <br/>
+* **Economic Event:** Economic Event:** Important economic developments such as Fed Interest Rate, GDP of countries, ECB Interest Rate, and more. <br/>
 * **Guests:** Users who are only authorized to read reviews and view trading equipment. <br/>
 * **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
 * **Password:** String of characters used for user authentication to prove identity. <br/>
