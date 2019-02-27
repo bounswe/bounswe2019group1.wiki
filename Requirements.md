@@ -151,9 +151,12 @@
    * **3.2.** The system should be able to respond up to 1000 requests per second.
    * **3.3.** The system shall be able to support up to 100000 users.
 ### 4. Privacy
-   * **4.1.** User profiles shall be either public or private to the other users. In order to see the contents
-          in a private user profile, the user (with the private profile) should be followed. 
-   * **4.2.** Each user shall have a “Profit/Loss” section. This section shall be private to the user. 
+   * **4.1.** What information we collect.
+   * **4.2.** How We Use Information About You 
+   * **4.2.** How Information About You is Shared
+   * **4.2.** Analytics Partners 
+   * **4.2.** Your Choices 
+
 ### 5. Security
    * **5.1.** Users shall be forced to change their passwords 6 months after registration or the latest password change.
    * **5.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name or his birthday.
