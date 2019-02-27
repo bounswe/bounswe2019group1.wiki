@@ -38,8 +38,9 @@ All these work should be put on repo.
 
 ## **Meeting Notes**
 1. The Feedback for the assignments were read and necessary corrections were made.
-2. Talked about the new assignment and task distribution.
-3. 
+2. We talked about the new assignment and task distribution.
+3. We determined who should write new scenarios for this week's requirements elicitation. We decided that Ömer, Eray and İrem will write scenarios.
+4. 
 
 ## **Action List** 
 | Action | Owner | Deadline | 
