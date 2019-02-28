@@ -18,152 +18,152 @@
 
 
 
-## Functional Requirements
-### 1. User Requirements
-   * **1.1. Common User Requirements**
-       * **1.1.1. Sign Up**
+## 1. Functional Requirements
+### 1.1. User Requirements
+   * **1.1.1. Common User Requirements**
+       * **1.1.1.1. Sign Up**
 
-           * **1.1.1.1.** Users shall sign up by following below steps.
-               * **1.1.1.1.1.** Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
-                   * **1.1.1.1.1.1.** Usernames and e-mail addresses shall be unique.
-                   * **1.1.1.1.1.2.** User passwords shall be in the specified form.
-                   * **1.1.1.1.1.3.** User location shall be specified via Google Maps.
-               * **1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-mail address.
-           * **1.1.1.2.** Users shall sign up via their Google account.
+           * **1.1.1.1.1.** Users shall sign up by following below steps.
+               * **1.1.1.1.1.1.** Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
+                   * **1.1.1.1.1.1.1.** Usernames and e-mail addresses shall be unique.
+                   * **1.1.1.1.1.1.2.** User passwords shall be in the specified form.
+                   * **1.1.1.1.1.1.3.** User location shall be specified via Google Maps.
+               * **1.1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-mail address.
+           * **1.1.1.1.2.** Users shall sign up via their Google account.
 
-       * **1.1.2. Sign In**
+       * **1.1.1.2. Sign In**
 
-           * **1.1.2.1.** Users shall sign in by providing their username and password.
-           * **1.1.2.2.** Users shall sign in via their Google account.
-       * **1.1.3.** Users shall be able to reset their password by requesting "Forgot password?" operation.
+           * **1.1.1.2.1.** Users shall sign in by providing their username and password.
+           * **1.1.1.2.2.** Users shall sign in via their Google account.
+       * **1.1.1.3.** Users shall be able to reset their password by requesting "Forgot password?" operation.
 
-       * **1.1.4. Profile**
+       * **1.1.1.4. Profile**
                  
-           * **1.1.4.1.** Users shall have a profile either private or public.
-               * **1.1.4.1.1.** Users with a private profile shall be followed in order to see the content of the private user.
-           * **1.1.4.2.** Users shall have at least one **portfolio**.
-               * **1.1.4.2.1.** Users shall be able to rename their portfolio.
-               * **1.1.4.2.2.** Users shall be able to add any trading equipment to their portfolio.
-           * **1.1.4.3.** Users prediction success rate should be visible on their profile page.
-       * **1.1.4. User actions**
-           * **1.1.4.1.** Users shall be able to share their portfolio on their profile page.
-           * **1.1.4.2.** Users shall be able to follow shared portfolios.
-           * **1.1.4.3.** Users shall be able to chase economic **events** and filter those events by considering the significance level and country base.
-           * **1.1.4.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
-           * **1.1.4.5.** Users shall be able to share their ideas(predictions) on any trading equipment.
-               * **1.1.4.5.1.** Users shall be able to comment and rate about predictions made by other users.
-           * **1.1.4.6.** Users shall be able to comment about any trading equipment.
-           * **1.1.4.7.** Users shall be able to follow other users.
-           * **1.1.4.8.** Users shall be able to send private messages to other users.
-           * **1.1.4.9.** Users shall be able to set alerts for certain trading equipment.
+           * **1.1.1.4.1.** Users shall have a profile either private or public.
+               * **1.1.1.4.1.1.** Users with a private profile shall be followed in order to see the content of the private user.
+           * **1.1.1.4.2.** Users shall have at least one **portfolio**.
+               * **1.1.1.4.2.1.** Users shall be able to rename their portfolio.
+               * **1.1.1.4.2.2.** Users shall be able to add any trading equipment to their portfolio.
+           * **1.1.1.4.3.** Users prediction success rate should be visible on their profile page.
+       * **1.1.1.4. User actions**
+           * **1.1.1.4.1.** Users shall be able to share their portfolio on their profile page.
+           * **1.1.1.4.2.** Users shall be able to follow shared portfolios.
+           * **1.1.1.4.3.** Users shall be able to chase economic **events** and filter those events by considering the significance level and country base.
+           * **1.1.1.4.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
+           * **1.1.1.4.5.** Users shall be able to share their ideas(predictions) on any trading equipment.
+               * **1.1.1.4.5.1.** Users shall be able to comment and rate about predictions made by other users.
+           * **1.1.1.4.6.** Users shall be able to comment about any trading equipment.
+           * **1.1.1.4.7.** Users shall be able to follow other users.
+           * **1.1.1.4.8.** Users shall be able to send private messages to other users.
+           * **1.1.1.4.9.** Users shall be able to set alerts for certain trading equipment.
 
-   * **1.2. Basic Users**
-       * **1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
-   * **1.3. Trading Users**
-       * **1.3.1.** Trading users should be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made.
-       * **1.3.2.** Trading users shall have "My Investment" section where they can invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
-   * **1.4. Guests**
-       * **1.4.1** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
-       * **1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipment. 
-   * **1.5. Administrators**
-       * **1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
-### 2. System Requirements
+   * **1.1.2. Basic Users**
+       * **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
+   * **1.1.3. Trading Users**
+       * **1.1.3.1.** Trading users should be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made.
+       * **1.1.3.2.** Trading users shall have "My Investment" section where they can invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+   * **1.1.4. Guests**
+       * **1.1.4.1** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
+       * **1.1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipment. 
+   * **1.1.5. Administrators**
+       * **1.1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
+### 1.2. System Requirements
 
-   * **2.1. Transaction**
+   * **1.2.1. Transaction**
 
-       * **2.1.1.** The system shall support transaction from users' banking account to its account balance.
+       * **1.2.1.1.** The system shall support transaction from users' banking account to its account balance.
 
-   * **2.2. Notification**
+   * **1.2.2. Notification**
 
-       * **2.2.1.** The system shall be able to notice if there is a private message from other users.
-       * **2.2.2.** The system shall be able to notify about following trading equipment.
-       * **2.2.3.** The system shall be able to recommend articles and trading equipment to users based on their history.
+       * **1.2.2.1.** The system shall be able to notice if there is a private message from other users.
+       * **1.2.2.2.** The system shall be able to notify about following trading equipment.
+       * **1.2.2.3.** The system shall be able to recommend articles and trading equipment to users based on their history.
 
-   * **2.3. Interface**
+   * **1.2.3. Interface**
 
-       * **2.3.1.** The system shall support Turkish characters.
-       * **2.3.2.** System interface language shall be English.
+       * **1.2.3.1.** The system shall support Turkish characters.
+       * **1.2.3.2.** System interface language shall be English.
 
-   * **2.4. Database**
+   * **1.2.4. Database**
 
-       * **2.4.1.** The system shall store and update data for each user in the database.
+       * **1.2.4.1.** The system shall store and update data for each user in the database.
 
-   * **2.5. Trading equipment**
+   * **1.2.5. Trading equipment**
 
-       * **2.5.1.** The system shall support trading equipment as follow.
-           * **2.5.1.1.** Trade Indices
-             * **2.5.1.1.1** Nasdaq 100
-             * **2.5.1.1.2** Dow 30
-             * **2.5.1.1.3** SmallCap 2000
+       * **1.2.5.1.** The system shall support trading equipment as follow.
+           * **1.2.5.1.1.** Trade Indices
+             * **1.2.5.1.1.1** Nasdaq 100
+             * **1.2.5.1.1.2** Dow 30
+             * **1.2.5.1.1.3** SmallCap 2000
 
-           * **2.5.1.2.** Stocks
-             * **2.5.1.2.1** General Motors (GM)
-             * **2.5.1.2.2** Google (GOOG)
-             * **2.5.1.2.3** Apple (AAPL)
+           * **1.2.5.1.2.** Stocks
+             * **1.2.5.1.2.1** General Motors (GM)
+             * **1.2.5.1.2.2** Google (GOOG)
+             * **1.2.5.1.2.3** Apple (AAPL)
 
-           * **2.5.1.3.** ETFs
-             * **2.5.1.3.1** SPDR S&P 500 (SPY) 
-             * **2.5.1.3.2** iShares Russell 200 (IWM)
-             * **2.5.1.3.3** Invesco QQQ (QQQ)
+           * **1.2.5.1.3.** ETFs
+             * **1.2.5.1.3.1** SPDR S&P 500 (SPY) 
+             * **1.2.5.1.3.2** iShares Russell 200 (IWM)
+             * **1.2.5.1.3.3** Invesco QQQ (QQQ)
 
-           * **2.5.1.4.** Commodities
-             * **2.5.1.4.1** Gold
-             * **2.5.1.4.2** Silver
-             * **2.5.1.4.3** Copper
+           * **1.2.5.1.4.** Commodities
+             * **1.2.5.1.4.1** Gold
+             * **1.2.5.1.4.2** Silver
+             * **1.2.5.1.4.3** Copper
 
-           * **2.5.1.5.** Currencies
-               * **2.5.1.5.1.** System shall support most common currencies.
-               * **2.5.1.5.2.** System shall have exchange rates for existing currencies.
-               * **2.5.1.5.3.** System shall have currency converter tool.
-               * **2.5.1.5.4.** Examples :
-                  * **2.5.1.5.4.1** Pound
-                  * **2.5.1.5.4.2** Euro
-                  * **2.5.1.5.4.3** Dollar
+           * **1.2.5.1.5.** Currencies
+               * **1.2.5.1.5.1.** System shall support most common currencies.
+               * **1.2.5.1.5.2.** System shall have exchange rates for existing currencies.
+               * **1.2.5.1.5.3.** System shall have currency converter tool.
+               * **1.2.5.1.5.4.** Examples :
+                  * **1.2.5.1.5.4.1** Pound
+                  * **1.2.5.1.5.4.2** Euro
+                  * **1.2.5.1.5.4.3** Dollar
 
-           * **2.5.1.6.** Bonds
-             * **2.5.1.6.1** Municipal Bond Mutual Funds
-             * **2.5.1.6.2** International Bond Mutual Funds
-             * **2.5.1.6.3** Investment Grade Corporate Bond Mutual Funds
+           * **1.2.5.1.6.** Bonds
+             * **1.2.5.1.6.1** Municipal Bond Mutual Funds
+             * **1.2.5.1.6.2** International Bond Mutual Funds
+             * **1.2.5.1.6.3** Investment Grade Corporate Bond Mutual Funds
 
-           * **2.5.1.7.** Cryptocurrencies
-             * **2.5.1.7.1** Bitcoin
-             * **2.5.1.7.2** Litecoin
-             * **2.5.1.7.3** Etherium
+           * **1.2.5.1.7.** Cryptocurrencies
+             * **1.2.5.1.7.1** Bitcoin
+             * **1.2.5.1.7.2** Litecoin
+             * **1.2.5.1.7.3** Etherium
 
-       * **2.5.2.** Each trading equipment should include many functionalities as follow.
-           * **2.5.2.1.** The previous close
-           * **2.5.2.2.** Percentage change with the previous close
-           * **2.5.2.3.** Amount change with the previous close
-           * **2.5.2.4.** Day’s range
-           * **2.5.2.5.** Moving averages
+       * **1.2.5.2.** Each trading equipment should include many functionalities as follow.
+           * **1.2.5.2.1.** The previous close
+           * **1.2.5.2.2.** Percentage change with the previous close
+           * **1.2.5.2.3.** Amount change with the previous close
+           * **1.2.5.2.4.** Day’s range
+           * **1.2.5.2.5.** Moving averages
    * **2.6 Search Mechanism**
-      * **2.6.1.** The system shall support search with keywords.
-          * **2.6.1.1.** The system shall support searching for users, trading equipments, and economic events.
-          * **2.6.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
-          * **2.6.1.3.** The system shall enable the users to search for the other users in a specific location.
+      * **1.2.6.1.** The system shall support search with keywords.
+          * **1.2.6.1.1.** The system shall support searching for users, trading equipments, and economic events.
+          * **1.2.6.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
+          * **1.2.6.1.3.** The system shall enable the users to search for the other users in a specific location.
 
-## Non-functional Requirements
-### 1. Availability and Accessibility
-   * **1.1.** The application shall have a native web and native mobile (Android) client.
-   * **1.2.** The application shall be deployable on a remote and manually configurable server.
-   * **1.3.** The application shall be available in English. 
-   * **1.4.** The system should be able to continue operating properly in the event of the failure.
-   * **1.5.** The number of system failures shall happen at most once in a year.
+## 2. Non-functional Requirements
+### 2.1. Availability and Accessibility
+   * **2.1.1.** The application shall have a native web and native mobile (Android) client.
+   * **2.1.2.** The application shall be deployable on a remote and manually configurable server.
+   * **2.1.3.** The application shall be available in English. 
+   * **2.1.4.** The system should be able to continue operating properly in the event of the failure.
+   * **2.1.5.** The number of system failures shall happen at most once in a year.
 ### 2. Annotations
-   * **2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
-   * **2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be annotated by users.
-### 3. Performance
-   * **3.1.** The system shall respond to requests in 3 seconds.
-   * **3.2.** The system should be able to respond up to 1000 requests per second.
-   * **3.3.** The system shall be able to support up to 100000 users.
-### 4. Privacy
-   * **4.1.** What information we collect.
-   * **4.2.** How We Use Information About You 
-   * **4.3.** How Information About You is Shared
-   * **4.4.** Your Choices 
+   * **2.2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
+   * **2.2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be annotated by users.
+### 2.3. Performance
+   * **2.3.1.** The system shall respond to requests in 3 seconds.
+   * **2.3.2.** The system should be able to respond up to 1000 requests per second.
+   * **2.3.3.** The system shall be able to support up to 100000 users.
+### 2.4. Privacy
+   * **2.4.1.** What information we collect.
+   * **2.4.2.** How We Use Information About You 
+   * **2.4.3.** How Information About You is Shared
+   * **2.4.4.** Your Choices 
 
-### 5. Security
-   * **5.1.** Users shall be forced to change their passwords 6 months after registration or the latest password change.
-   * **5.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name or his birthday.
+### 2.5. Security
+   * **2.5.1.** Users shall be forced to change their passwords 6 months after registration or the latest password change.
+   * **2.5.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name or his birthday.
 
  
