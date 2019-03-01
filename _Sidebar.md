@@ -16,8 +16,11 @@
 * [Meeting Notes 2 - 20.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
 * [Meeting Notes 3 - 27.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3---27.02.2019)
 * [Customer Meeting 1 - 22.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-1---22.02.2019)
+## :closed_book: Project
+* [Requirements](https://github.com/bounswe/bounswe2019group1/wiki/Requirements)
+* [User Stories and Scenarios](https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios)
 ## 📑 Documents
 * [Communication Plan](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)<br/>
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
 * [Resources](https://github.com/bounswe/bounswe2019group1/tree/master/resources)<br/>
-* [Requirements](https://github.com/bounswe/bounswe2019group1/wiki/Requirements)
+
