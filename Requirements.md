@@ -35,7 +35,15 @@
 
            * **1.1.1.2.1.** Users shall sign in by providing their username and password.
            * **1.1.1.2.2.** Users shall sign in via their Google account.
-       * **1.1.1.3.** Users shall be able to reset their password by requesting "Forgot password?" operation.
+
+       * **1.1.1.3. Password Change**
+          * **1.1.1.3.1.** Reset Password
+              * **1.1.1.3.1.1.** Users shall be able to reset their password by requesting "Reset Password" operation at profile page.
+              * **1.1.1.3.1.2.** Users should provide old password and new password they desire while logged in.
+          * **1.1.1.3.2.** Forget Password
+              * **1.1.1.3.2.1.** Users shall be able to request "Forget Password?" operation when users forget their password at sign in page.
+              * **1.1.1.3.2.2.** Users should provide e-mail address.
+              * **1.1.1.3.2.3.** Users shall get e-mail that contains randomly generated new password from system.
 
        * **1.1.1.4. Profile**
                  
