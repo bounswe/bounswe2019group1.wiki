@@ -20,7 +20,7 @@
 * Trade stocks.
 * To show her prediction success rate to her followers.
 
-### User Stories
+### User Story
 As a professional in finance sector, following the economic events is a very important part of my daily routine. I want a platform in which I can see the most recent financial news in a simple and clean interface. Since I am a known member of the financial community, I have many followers who are interested in reading my interpretations of the economic events. Therefore, I want to be able to share my own ideas and predictions on different trading equipments and I want my followers to be able to follow my profile on this platform. I also have large investments in stocks so I want this platform to offer me stock trading functionality. I also want my followers to be able to see my prediction success rate so that they know how successful I am with interpreting economic events.
 
 ### Acceptance Criteria
