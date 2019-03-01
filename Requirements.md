@@ -148,7 +148,7 @@
            * **1.2.5.2.3.** Amount change with the previous close
            * **1.2.5.2.4.** Day’s range
            * **1.2.5.2.5.** Moving averages
-   * **1.2.6 Search Mechanism**
+   * **1.2.6. Search Mechanism**
       * **1.2.6.1.** The system shall support search with keywords.
           * **1.2.6.1.1.** The system shall support searching for users, trading equipments, and economic events.
           * **1.2.6.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
