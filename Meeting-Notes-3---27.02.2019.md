@@ -59,5 +59,6 @@ All these work should be put on repo.
 |Design of mockup of group2 (android) | Ufuk, Altay | 03.03.2019 @23.59|
 |Design of mockup of group3 (web) | Mete, İlker | 03.03.2019  @23.59|
 |View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019 @23.59|
-|Check the personal information page inside the group wiki page.| Everyone | 03.03.2019 @23.59| 
-
+|Check the personal information page inside the group wiki page.| Everyone | 03.03.2019 @23.59|
+|Enlarge glossary section with more words | Emre | 03.03.2019 @23.59|
+|Enlarge requirements | Emre | 03.03.2019 @23.59|
