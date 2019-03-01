@@ -18,6 +18,9 @@ Out of the thousands of GitHub repositories, here are some of those that we like
 
 Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Requirements)
 
+### **Communication Plan**
+
+Communication plan is updated, if you haven't seen yet click [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)
 
 
  
