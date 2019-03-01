@@ -169,8 +169,8 @@
    * **2.3.2.** The system should be able to respond up to 1000 requests per second.
    * **2.3.3.** The system shall be able to support up to 100000 users.
 ### 2.4. Privacy
-   * **2.4.1.** What information we collect.
-   * **2.4.2.** How We Use Information About You 
+   * **2.4.1.** Personal data of users cannot be used explicit consent.
+   * **2.4.2.** Processing personal data like location shall be asked for permission.
    * **2.4.3.** How Information About You is Shared
    * **2.4.4.** Your Choices 
 
