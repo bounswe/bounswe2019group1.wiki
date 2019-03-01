@@ -52,7 +52,7 @@
            * **1.1.1.4.2.** Users shall have at least one **portfolio**.
                * **1.1.1.4.2.1.** Users shall be able to rename their portfolio.
                * **1.1.1.4.2.2.** Users shall be able to add any trading equipment to their portfolio.
-           * **1.1.1.4.3.** Users prediction success rate should be visible on their profile page.
+           * **1.1.1.4.3.** Users each prediction success rate should be visible on their profile page.
        * **1.1.1.4. User actions**
            * **1.1.1.4.1.** Users shall be able to share their portfolio on their profile page.
            * **1.1.1.4.2.** Users shall be able to follow shared portfolios.
