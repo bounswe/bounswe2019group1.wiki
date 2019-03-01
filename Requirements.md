@@ -53,6 +53,7 @@
                * **1.1.1.4.2.1.** Users shall be able to rename their portfolio.
                * **1.1.1.4.2.2.** Users shall be able to add any trading equipment to their portfolio.
            * **1.1.1.4.3.** Users each prediction success rate should be visible on their profile page.
+
        * **1.1.1.5. User actions**
            * **1.1.1.5.1.** Users shall be able to share their portfolio on their profile page.
            * **1.1.1.5.2.** Users shall be able to follow shared portfolios.
@@ -60,10 +61,12 @@
            * **1.1.1.5.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
            * **1.1.1.5.5.** Users shall be able to share their ideas(predictions) on any trading equipment.
                * **1.1.1.5.5.1.** Users shall be able to comment about predictions made by other users.
-           * **1.1.1.4.6.** Users shall be able to comment about any trading equipment.
-           * **1.1.1.4.7.** Users shall be able to follow other users.
-           * **1.1.1.4.8.** Users shall be able to send private messages to other users.
-           * **1.1.1.4.9.** Users shall be able to set alerts for certain trading equipment.
+           * **1.1.1.5.6.** Users shall be able to comment about any trading equipment.
+           * **1.1.1.5.7.** Users shall be able to follow other users.
+           * **1.1.1.5.8.** Users shall be able to send private messages to other users.
+           * **1.1.1.5.9.** Users shall be able to set alerts for certain trading equipment.
+               * **1.1.1.5.9.1.** Users shall be able to set alerts for above or below of specific value on the trading equipments.
+               * **1.1.1.5.9.2.** Users shall be able to set alerts for increase or decrease of specific change on the trading equipment.
 
    * **1.1.2. Basic Users**
        * **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
