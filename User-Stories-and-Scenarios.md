@@ -3,6 +3,20 @@
 
 
 # Scenario 2
+## Banker Bilo - Normal User
+### Persona
+* Banker Bilo
+* 27 years old
+* Bilo is an ignorant farmer who have won the lottery and wants to invest his money on different kind of funds.
+
+### Goals
+
+
+### User Story
+Bilo is the youngest son of a poor farmer. His all sisters and brothers went to Europe with the hope that they can find a job for a whealthier life. However Bilo stayed with his family and when they've died couple years ago he took the family business, the farming business. He was a farmer who lived in a remote village of Diyarbakır until last year. He was living in misery because of the persecution of the agha of the village. This man, Maho agha, is a crucial man who raped the rights of the people who worked for him like slaves, this man was the only lawmaker in the village with the men under his command, when required he was the judge and when required he was the executioner of the innocent people. He is the one who build his kingdom on the tears and sorrows of these poor people. Bilo was one of these poor people. However one day , when he went to the city center for some shopping, he bought a lottery ticket due to his friend's request. That was the moment when his life will change forever because he bought the lucky ticket.
+
+### Acceptance Criteria
+
 
 
 
