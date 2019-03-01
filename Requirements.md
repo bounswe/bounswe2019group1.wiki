@@ -59,7 +59,7 @@
            * **1.1.1.5.3.** Users shall be able to chase economic **events** and filter those events by considering the significance level and country base.
            * **1.1.1.5.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
            * **1.1.1.5.5.** Users shall be able to share their ideas(predictions) on any trading equipment.
-               * **1.1.1.5.5.1.** Users shall be able to comment and rate about predictions made by other users.
+               * **1.1.1.5.5.1.** Users shall be able to comment about predictions made by other users.
            * **1.1.1.4.6.** Users shall be able to comment about any trading equipment.
            * **1.1.1.4.7.** Users shall be able to follow other users.
            * **1.1.1.4.8.** Users shall be able to send private messages to other users.
