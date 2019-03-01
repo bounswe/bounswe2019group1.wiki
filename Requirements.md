@@ -62,6 +62,7 @@
    * **1.1.3. Trading Users**
        * **1.1.3.1.** Trading users should be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made.
        * **1.1.3.2.** Trading users shall have "My Investment" section where they can invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+       * **1.1.3.3.** Trading users shall provide financial services corporation name and regarding IBAN number, name and surname of card owner, and CCV number.
    * **1.1.4. Guests**
        * **1.1.4.1** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
        * **1.1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipment. 
