@@ -12,7 +12,11 @@
 * **Username:** The name that identifies user account to the system.
 * **Profile Page:** The page providing information about predictionpecified trading equipments of users on certain assets and success ratio on these predictions.
 * **Prediction Success Ratio:** A scale that shows what percent of user's predictions were successful.
-
+* **Investment:** Buying and selling trading equipment(indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies) in order to make a profit.
+* **Semantic search:** Semantic search seeks to improve search accuracy by understanding the users' intent and the contextual meaning of terms as they appear in the searchable dataspace, whether on the Web or within a closed system, to generate more relevant results.
+* **Article:** Documents for users of traders platform about trading that helping users to reach knowledge and share with other users.
+* **Follow:** An act using for a user can reach others article, investments, comments and share their owns with others.
+* **Signifigance Level:** Marks for how much reiable and important events and news.
 
 
 
