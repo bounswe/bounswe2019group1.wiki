@@ -1,7 +1,29 @@
 # Scenario 1
-
-
-
+## Atılgan Korkusuz - Basic User
+### Persona
+* Atılgan Korkusuz
+* 20 years old
+* Lives in İstanbul
+* Freshman Economics student at Boğaziçi University
+### Goals
+* To follow people known to be successfull in economy.
+* To learn most recently used trading equipments.
+* To chase economic events in a compact platform.
+* To learn how to be a good trader before investing in.
+### User Story
+Atılgan is a freshman economics student at Boğaziçi University. He
+wants to take his economy information outside the school. He hears about trader's platform from his friends and starts to look up cryptocurrencies. His main goal is following successful investors then making his own investments for his education in abroad. 
+### Scenario
+Atılgan first visits the platform as a guest. Then he searches for Pınar Çatmaz ,who is a successfull business women and acquaitances of his family, to see her investments and predictions. But he is unable to see that information as a guest. Therefore he signs up as a user and follows Pınar Çatmaz. He is now able to see people's portfolios that is followed by him if they are not private. He checks out portfolios. He also starts chasing 3-star events and he learns that Bitcoin is up-and-coming. So, he searches Bitcoin and  reviews day's change and moving averages.His future aim is being a trader after getting sufficient knowlegde on invesments.
+###  Acceptance Criteria
+* 1.1.1.5.3. Users shall be able to chase economic events and filter those events by considering the significance level and country base.
+* 1.1.1.5.7. Users shall be able to follow other users.
+* 1.1.4.2. Guests shall be able to search, which includes semantic searching, for users and trading equipment.
+* 1.2.3.1. The system shall support Turkish characters.(Searching Pınar Çatmaz)
+* 1.2.5.1.7.1 Bitcoin
+* 1.2.5.2.4. Day’s range
+* 1.2.5.2.5. Moving averages
+* 1.2.6.1.1. The system shall support searching for users, trading equipments, and economic events.
 # Scenario 2
 ## Broker Bilo - Normal User
 ### Persona
