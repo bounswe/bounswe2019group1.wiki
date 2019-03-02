@@ -81,11 +81,11 @@ Bilo is the youngest son of a poor farmer. All his sisters and brothers went to 
 * To show her prediction success rate to her followers.
 
 ### User Story
-As a professional in finance sector, following the economic events is a very important part of my daily routine. I want a platform in which I can see the most recent financial news in a simple and clean interface. Since I am a known member of the financial community, I have many followers who are interested in reading my interpretations of economic events. Therefore, I want to be able to share my own ideas and predictions on different trading equipment and I want my followers to be able to follow my profile on this platform. I also have large investments in stocks so I want this platform to offer me stock trading functionality. I also want my followers to be able to see my prediction success rate so that they know how successful I am with interpreting economic events.
+As a professional in the finance sector, following economic events is a very important part of my daily routine. I want a platform in which I can see the most recent financial news in a simple and clean interface. Since I am a known member of the financial community, I have many followers who are interested in reading my interpretations of economic events. Therefore, I want to be able to share my own ideas and predictions on different trading equipment and I want my followers to be able to follow my profile on this platform. I also have large investments in stocks so I want this platform to offer me stock trading functionality. I also want my followers to be able to see my prediction success rate so that they know how successful I am with interpreting economic events.
 
 ### Scenario
 1. Megan opens up the site home page.
-2. She chooses to sign up with her Google account instead of writing up her personal information. After then she login with her Google account.
+2. She chooses to sign up with her Google account instead of writing up her personal information. After that she logins with her Google account.
 3. After logging in to her account she looks at some recent economic events.
 4. She then filters those economic events according to their significance level.
 5. She clicks the button to access information about trading equipment.
