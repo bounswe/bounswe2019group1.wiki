@@ -6,55 +6,55 @@
 * Lives in İstanbul
 * Freshman Economics student at Boğaziçi University
 ### Goals
-* To follow people known to be successfull in economy.
-* To learn most recently used trading equipments.
+* To follow people known to be successful in the economy.
+* To learn most recently used trading equipment.
 * To chase economic events in a compact platform.
 * To learn how to be a good trader before investing in.
 ### User Story
 Atılgan is a freshman economics student at Boğaziçi University. He
 wants to take his economy information outside the school. He hears about trader's platform from his friends and starts to look up cryptocurrencies. His main goal is following successful investors then making his own investments for his education in abroad. 
 ### Scenario
-Atılgan first visits the platform as a guest. Then he searches for Pınar Çatmaz ,who is a successfull business women and acquaitances of his family, to see her investments and predictions. But he is unable to see that information as a guest. Therefore he signs up as a user and follows Pınar Çatmaz. He is now able to see people's portfolios that is followed by him if they are not private. He checks out portfolios. He also starts chasing 3-star events and he learns that Bitcoin is up-and-coming. So, he searches Bitcoin and  reviews day's change and moving averages.His future aim is being a trader after getting sufficient knowlegde on invesments.
+Atılgan first visits the platform as a guest. Then he searches for Pınar Çatmaz, who is successful business women and acquaintances of his family, to see her investments and predictions. But he is unable to see that information as a guest. Therefore he signs up as a user and follows Pınar Çatmaz. He is now able to see people's portfolios that is followed by him if they are not private. He checks out portfolios. He also starts chasing 3-star events and he learns that Bitcoin is up-and-coming. So, he searches Bitcoin and reviews the day's change and moving averages. His future aim is being a trader after getting sufficient knowledge on investments.
 ###  Acceptance Criteria
 * 1.1.1.4.1.1. Users with a private profile shall be followed in order to see the content of the private user.
 * 1.1.1.5.3. Users shall be able to chase economic events and filter those events by considering the significance level and country base.
 * 1.1.1.5.7. Users shall be able to follow other users.
 * 1.1.4.2. Guests shall be able to search, which includes semantic searching, for users and trading equipment.
-* 1.2.3.1. The system shall support Turkish characters.(Searching Pınar Çatmaz)
+* 1.2.3.1. The system shall support Turkish characters. (Searching Pınar Çatmaz)
 * 1.2.5.1.7.1 Bitcoin
 * 1.2.5.2.4. Day’s range
 * 1.2.5.2.5. Moving averages
-* 1.2.6.1.1. The system shall support searching for users, trading equipments, and economic events.
+* 1.2.6.1.1. The system shall support searching for users, trading equipment, and economic events.
 # Scenario 2
 ## Broker Bilo - Normal User
 ### Persona
 ![](https://pbs.twimg.com/profile_images/972753634017599488/xbSdxx1H_400x400.jpg)
 * Broker Bilo
 * 27 years old
-* Bilo is an ignorant farmer who have won the lottery and wants to invest his money on different kind of funds.
+* Bilo is an ignorant farmer who has won the lottery and wants to invest his money on different kind of funds.
 
 ### Goals
 * He wants to multiply the money he won from the lottery.
-* He wants follow the newest economic events in a simple and clean interface.
-* He wants follow the guides and advices of the other users.
-* He wants to trade different kind of funds, stocks, bonds etc.
+* He wants to follow the newest economic events in a simple and clean interface.
+* He wants to follow the guides and advice of the other users.
+* He wants to trade a different kind of funds, stocks, bonds etc.
 
 
 ### User Story
-Bilo is the youngest son of a poor farmer. All his sisters and brothers went to Europe with the hope that they can find a job for a whealthier life. However Bilo stayed with his parents and when they've died couple years ago he took the family business, the farming business. He was a farmer who lived in a remote village of Diyarbakır until last year. He was living in misery because of the persecution of the Agha of the village. This man, Maho Agha, is a crucial man who raped the rights of the people who worked for him like slaves. Muho Agha was the only lawmaker in the village with the power of the men under his command, when required he was the judge and when required he was the executioner of the innocent people. He is the one who build his kingdom on the tears and sorrows of these poor people. Bilo was one of these poor people. However one day , when he went to the city center for some shopping, he bought a lottery ticket due to his friend's request. That was the moment where his life will change forever because he bought the lucky ticket. When he learnt that he won the big prize , he was baffled because he would not get that much money even if he works as a farmer until he die. To claim the prize he went to Istanbul and left everything he had behind. He was mesmerized when he first saw this metropolis. At that moment, he imagined that he could own this city with the money he won. However, he get disappointed when he learnt that the money he won would be enough to buy only a few houses in this city. Firstly he was thinking that he could buy two or three houses and he could rent them to get some constant income. While he was walking on the streets of this tremendous metropol and thinking about what he could do with his money or how he can make some invesment with it, he saw a red sport car parked on the street. He watched the car for a while until a man who were wearing very classy black suit arrived. Bilo suddenly asked him how much money does this sport car costs , and he get disappointed again because even with the money he won from the lottery was not enough to buy that car. Bilo asked him , what kind of job someone should work to get a car like that and the man in the black suit said that he is a Broker. He said that it is not hard to earn money like him, just you should have some capital to start. Bilo said he had some capital and he is very willing to investing it. Then Broker said him that he using a Trading Platform where everybody can easily make some trades and invest their money. This was Bilo's first step towards becoming the Broker Bilo.
+Bilo is the youngest son of a poor farmer. All his sisters and brothers went to Europe with the hope that they can find a job for a wealthier life. However Bilo stayed with his parents and when they've died a couple of years ago he took the family business, the farming business. He was a farmer who lived in a remote village of Diyarbakır until last year. He was living in misery because of the persecution of the Agha of the village. This man, Maho Agha, is a crucial man who raped the rights of the people who worked for him like slaves. Muho Agha was the only lawmaker in the village with the power of the men under his command, when required he was the judge and when required he was the executioner of the innocent people. He is the one who builds his kingdom on the tears and sorrows of these poor people. Bilo was one of these poor people. However, one day, when he went to the city center for some shopping, he bought a lottery ticket due to his friend's request. That was the moment where his life will change forever because he bought the lucky ticket. When he learned that he won the big prize, he was baffled because he would not get that much money even if he works as a farmer until he dies. To claim the prize he went to Istanbul and left everything he had behind. He was mesmerized when he first saw this metropolis. At that moment, he imagined that he could own this city with the money he won. However, he gets disappointed when he learned that the money he won would be enough to buy only a few houses in this city. Firstly he was thinking that he could buy two or three houses and he could rent them to get some constant income. While he was walking on the streets of this tremendous metropol and thinking about what he could do with his money or how he can make some investment with it, he saw a red sports car parked on the street. He watched the car for a while until a man who was wearing a very classy black suit arrived. Bilo suddenly asked him how much money does this sport car costs, and he get disappointed again because even with the money he won from the lottery was not enough to buy that car. Bilo asked him, what kind of job someone should work to get a car like that and the man in the black suit said that he is a Broker. He said that it is not hard to earn money like him, just you should have some capital to start. Bilo said he had some capital and he is very willing to investing it. Then Broker said to him that he using a Trading Platform where everybody can easily make some trades and invest their money. This was Bilo's first step towards becoming the Broker Bilo.
 
 ### Scenario
 1.  Bilo opens up the cite home page.
-2.  He clicks the sign up button and chooses the normal user option.
+2.  He clicks the signup button and chooses the normal user option.
 3.  He fills the form about his personal information.
-4.  After creating his account he starts to search different kinds of trading equipments and economic events.
+4.  After creating his account he starts to search for different kinds of trading equipment and economic events.
 5.  He reads some guides written by Megan Hoffman.
-6.  He founds that Megan Hoffman is a professional and a great trading user with high percentage of success ratio.
+6.  He founds that Megan Hoffman is a professional and a great trading user with a high percentage of success ratio.
 7.  He follows Megan Hoffman and follows her portfolio.
 8.  He comments on the post where Megan Hoffman made some predictions about these stocks.
 9.  He thinks that he could invest some money on the stocks which are stated by Megan Hoffman.
 10.  He sends some money from his bank account to his account balance on the trading platform.
-11.  He buys some stocks which costs about 100k ₺.
+11.  He buys some stocks which cost about 100k ₺.
 12.  He sets alert about the stocks he bought so that he could sell them on the price he is willing to.
 13.  He starts to dream about the sports car that he will buy soon. 
 
@@ -81,15 +81,15 @@ Bilo is the youngest son of a poor farmer. All his sisters and brothers went to 
 * To show her prediction success rate to her followers.
 
 ### User Story
-As a professional in finance sector, following the economic events is a very important part of my daily routine. I want a platform in which I can see the most recent financial news in a simple and clean interface. Since I am a known member of the financial community, I have many followers who are interested in reading my interpretations of the economic events. Therefore, I want to be able to share my own ideas and predictions on different trading equipments and I want my followers to be able to follow my profile on this platform. I also have large investments in stocks so I want this platform to offer me stock trading functionality. I also want my followers to be able to see my prediction success rate so that they know how successful I am with interpreting economic events.
+As a professional in finance sector, following the economic events is a very important part of my daily routine. I want a platform in which I can see the most recent financial news in a simple and clean interface. Since I am a known member of the financial community, I have many followers who are interested in reading my interpretations of economic events. Therefore, I want to be able to share my own ideas and predictions on different trading equipment and I want my followers to be able to follow my profile on this platform. I also have large investments in stocks so I want this platform to offer me stock trading functionality. I also want my followers to be able to see my prediction success rate so that they know how successful I am with interpreting economic events.
 
 ### Scenario
 1. Megan opens up the site home page.
-2. She chooses to log in with her Google account instead of writing up her personal information.
+2. She chooses to sign up with her Google account instead of writing up her personal information. After then she login with her Google account.
 3. After logging in to her account she looks at some recent economic events.
 4. She then filters those economic events according to their significance level.
-5. She clicks the button to access to information about trading equipments.
-6. She reviews some information and goes on to share her predictions on a trading equipment.
+5. She clicks the button to access information about trading equipment.
+6. She reviews some information and goes on to share her predictions on trading equipment.
 7. Then she goes to her own profile page and checks how many followers she has.
 8. She takes a glance at her prediction success rate and thinks that she can do even better than this.
 9. She clicks the "My Investment" section and makes some investments.
