@@ -85,13 +85,14 @@ As a professional in finance sector, following the economic events is a very imp
 
 ### Scenario
 1. Megan opens up the site home page.
-2. She clicks the sign up button and chooses the trading user option.
-3. She chooses to sign up with her Google account instead of filling up the form about her personal information.
-4. After creating her account she looks at some recent economic events.
-5. She then filters those economic events according to their significance level.
-6. She clicks the button to access to information about trading equipments.
-7. She reviews some information and goes on to share her predictions on a trading equipment.
-8. 
+2. She chooses to log in with her Google account instead of writing up her personal information.
+3. After logging in to her account she looks at some recent economic events.
+4. She then filters those economic events according to their significance level.
+5. She clicks the button to access to information about trading equipments.
+6. She reviews some information and goes on to share her predictions on a trading equipment.
+7. Then she goes to her own profile page and checks how many followers she has.
+8. She takes a glance at her prediction success rate and thinks that she can do even better than this.
+9. She clicks the "My Investment" section and makes some investments.
 
 ### Acceptance Criteria
 * (1.1.1.5.3.) Users shall be able to chase economic events and filter those events by considering the significance level and country base.
