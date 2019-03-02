@@ -16,6 +16,7 @@ wants to take his economy information outside the school. He hears about trader'
 ### Scenario
 Atılgan first visits the platform as a guest. Then he searches for Pınar Çatmaz ,who is a successfull business women and acquaitances of his family, to see her investments and predictions. But he is unable to see that information as a guest. Therefore he signs up as a user and follows Pınar Çatmaz. He is now able to see people's portfolios that is followed by him if they are not private. He checks out portfolios. He also starts chasing 3-star events and he learns that Bitcoin is up-and-coming. So, he searches Bitcoin and  reviews day's change and moving averages.His future aim is being a trader after getting sufficient knowlegde on invesments.
 ###  Acceptance Criteria
+* 1.1.1.4.1.1. Users with a private profile shall be followed in order to see the content of the private user.
 * 1.1.1.5.3. Users shall be able to chase economic events and filter those events by considering the significance level and country base.
 * 1.1.1.5.7. Users shall be able to follow other users.
 * 1.1.4.2. Guests shall be able to search, which includes semantic searching, for users and trading equipment.
