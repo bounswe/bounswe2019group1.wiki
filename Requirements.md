@@ -1,22 +1,28 @@
 ## Glossary
+* **Article:** Documents for users of traders platform about trading that helping users to reach knowledge and share with other users.
 * **Basic user:** Registered user authorized to write comments and articles.<br/>
 * **Comment:** Basic and traders users' ideas about relevant investment or the stock market. <br/>
 * **Economic Event:** Important economic developments such as Fed Interest Rate, GDP of countries, ECB Interest Rate, and more. <br/>
+* **Follow:** An act using for a user can reach others article, investments, comments and share their owns with others.
 * **Guests:** Users who are only authorized to read reviews and view trading equipment. <br/>
+* **Investment:** Buying and selling trading equipment(indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies) in order to make a profit.
 * **Log in:** When a user logs in to the system with the information they provided signing up.<br/>
 * **Password:** String of characters used for user authentication to prove identity. <br/>
+* **Prediction Success Ratio:** A scale that shows what percent of user's predictions were successful.
+* **Profile Page:** The page providing information about predictionpecified trading equipments of users on certain assets and success ratio on these predictions.
 * **Portfolio:** A collection of trading equipments that are owned by the user. <br/>
+* **Semantic search:** Semantic search seeks to improve search accuracy by understanding the users' intent and the contextual meaning of terms as they appear in the searchable dataspace, whether on the Web or within a closed system, to generate more relevant results.
+* **Signifigance Level:** Marks for how much reiable and important events and news.
 * **Tag:** A categorical designation that attaches to various items.<br/>
 * **Trading user:** A person who can post, comment, like and invest in any trading equipment <br/>
 * **Trading equipment:** Bills of exchange, commodities, crypto coins, stock market shares etc. <br/>
 * **Username:** The name that identifies user account to the system.
-* **Profile Page:** The page providing information about predictionpecified trading equipments of users on certain assets and success ratio on these predictions.
-* **Prediction Success Ratio:** A scale that shows what percent of user's predictions were successful.
-* **Investment:** Buying and selling trading equipment(indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies) in order to make a profit.
-* **Semantic search:** Semantic search seeks to improve search accuracy by understanding the users' intent and the contextual meaning of terms as they appear in the searchable dataspace, whether on the Web or within a closed system, to generate more relevant results.
-* **Article:** Documents for users of traders platform about trading that helping users to reach knowledge and share with other users.
-* **Follow:** An act using for a user can reach others article, investments, comments and share their owns with others.
-* **Signifigance Level:** Marks for how much reiable and important events and news.
+
+
+
+
+
+
 
 
 
