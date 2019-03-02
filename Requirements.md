@@ -1,8 +1,10 @@
 ## Glossary
+* **Annotation:** A note by way of explanation or comment added to the text and article.
 * **Article:** Documents for users of traders platform about trading that helping users to reach knowledge and share with other users.
 * **Basic user:** Registered user authorized to write comments and articles.<br/>
 * **Comment:** Basic and traders users' ideas about relevant investment or the stock market. <br/>
 * **Economic Event:** Important economic developments such as Fed Interest Rate, GDP of countries, ECB Interest Rate, and more. <br/>
+* **Events:** News or happenings about stock, economy and trade.
 * **Follow:** An act using for a user can reach others article, investments, comments and share their owns with others.
 * **Guests:** Users who are only authorized to read reviews and view trading equipment. <br/>
 * **Investment:** Buying and selling trading equipment(indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies) in order to make a profit.
