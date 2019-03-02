@@ -56,7 +56,7 @@ Bilo is the youngest son of a poor farmer. All his sisters and brothers went to 
 10.  He sends some money from his bank account to his account balance on the trading platform.
 11.  He buys some stocks which costs about 100k ₺.
 12.  He sets alert about the stocks he bought so that he could sell them on the price he is willing to.
-13.  He starts to dream about the sport car that he will buy soon. 
+13.  He starts to dream about the sports car that he will buy soon. 
 
 ### Acceptance Criteria
 * (1.1.1.1.1.1) Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
@@ -82,6 +82,14 @@ Bilo is the youngest son of a poor farmer. All his sisters and brothers went to 
 
 ### User Story
 As a professional in finance sector, following the economic events is a very important part of my daily routine. I want a platform in which I can see the most recent financial news in a simple and clean interface. Since I am a known member of the financial community, I have many followers who are interested in reading my interpretations of the economic events. Therefore, I want to be able to share my own ideas and predictions on different trading equipments and I want my followers to be able to follow my profile on this platform. I also have large investments in stocks so I want this platform to offer me stock trading functionality. I also want my followers to be able to see my prediction success rate so that they know how successful I am with interpreting economic events.
+
+### Scenario
+1. Megan opens up the site home page.
+2. She clicks the sign up button and chooses the trading user option.
+3. She chooses to sign up with her Google account instead of filling up the form about her personal information.
+4. After creating her account she looks at some recent economic events.
+5. She then filters those economic events according to their significance level.
+6. 
 
 ### Acceptance Criteria
 * (1.1.1.5.3.) Users shall be able to chase economic events and filter those events by considering the significance level and country base.
