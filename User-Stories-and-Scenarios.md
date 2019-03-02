@@ -36,12 +36,12 @@ Bilo is the youngest son of a poor farmer. His all sisters and brothers went to 
 13.  He starts to dream about the sport car that he will buy soon. 
 
 ### Acceptance Criteria
-3.  (1.1.1.1.1.1) Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
-4.  (1.1.1.5.3) Users shall be able to chase economic events and filter those events by considering the significance level and country base.
-7.  (1.1.1.5.2) Users shall be able to follow shared portfolios.
-8.  (1.1.1.5.5.1) Users shall be able to comment about predictions made by other users.
-10. (1.2.1.1) The system shall support transaction from users' banking account to its account balance.
-12. (1.1.1.5.9) Users shall be able to set alerts for certain trading equipment.
+* (1.1.1.1.1.1) Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
+* (1.1.1.5.3) Users shall be able to chase economic events and filter those events by considering the significance level and country base.
+* (1.1.1.5.2) Users shall be able to follow shared portfolios.
+* (1.1.1.5.5.1) Users shall be able to comment about predictions made by other users.
+* (1.2.1.1) The system shall support transaction from users' banking account to its account balance.
+* (1.1.1.5.9) Users shall be able to set alerts for certain trading equipment.
 
 # Scenario 3
 ## Megan Hoffmann - Trader User
