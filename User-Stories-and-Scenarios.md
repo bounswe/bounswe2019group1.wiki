@@ -89,7 +89,9 @@ As a professional in finance sector, following the economic events is a very imp
 3. She chooses to sign up with her Google account instead of filling up the form about her personal information.
 4. After creating her account she looks at some recent economic events.
 5. She then filters those economic events according to their significance level.
-6. 
+6. She clicks the button to access to information about trading equipments.
+7. She reviews some information and goes on to share her predictions on a trading equipment.
+8. 
 
 ### Acceptance Criteria
 * (1.1.1.5.3.) Users shall be able to chase economic events and filter those events by considering the significance level and country base.
