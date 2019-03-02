@@ -6,7 +6,7 @@
 ## Broker Bilo - Normal User
 ### Persona
 ![](https://pbs.twimg.com/profile_images/972753634017599488/xbSdxx1H_400x400.jpg)
-* Banker Bilo
+* Broker Bilo
 * 27 years old
 * Bilo is an ignorant farmer who have won the lottery and wants to invest his money on different kind of funds.
 
