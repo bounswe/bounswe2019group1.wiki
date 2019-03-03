@@ -72,4 +72,20 @@ Megan Hoffman is trader user that works in the finance sector. She has large inv
 
 3. After logging in to her account she looks at some recent economic events.
 
-![Economic Events Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Android_Mockups/recent_economic_events.png)
+![Recent Economic Events Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Android_Mockups/recent_economic_events.png)
+
+4. She then filters those economic events according to their significance level.
+
+![Most Rated Economic Events Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Android_Mockups/mostrated.png)
+
+5. She clicks the button to access information about trading equipment.
+
+![Trading Equipment Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Android_Mockups/tradingequipment.png)
+
+6. She reviews some information and comments on a piece of trading equipment.
+
+7. Then she goes to her own profile page and checks how many followers she has.
+
+8. She takes a glance at her prediction success rate and thinks that she can do even better than this.
+
+9. She clicks the "My Investment" section and makes some investments.
