@@ -44,9 +44,10 @@
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_4.png)
 
 4. Bilo comments on the post where Megan Hoffman made some predictions about gold reserves.
-![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_5.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_4.png)
 
 5. Bilo decides to invest on gold and searches gold again. Then, invests 100k ₺ on gold.
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_5.png)
 
 6. Bilo sets alert about the gold he bought so that he could sell them on the price he is willing to.
 
