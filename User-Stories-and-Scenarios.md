@@ -26,7 +26,7 @@ Atılgan first visits the platform as a guest. Then he searches for Pınar Çatm
 * 1.2.5.2.5. Moving averages
 * 1.2.6.1.1. The system shall support searching for users, trading equipment, and economic events.
 # Scenario 2
-## Broker Bilo - Normal User
+## Broker Bilo - Trader User
 ### Persona
 ![](https://pbs.twimg.com/profile_images/972753634017599488/xbSdxx1H_400x400.jpg)
 * Broker Bilo
