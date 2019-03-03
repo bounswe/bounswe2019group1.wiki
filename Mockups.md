@@ -4,7 +4,11 @@
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/11.png)
 
+2. He searches for Pınar Çatmaz, who is successful business women.
+
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/77.png)
+
+3. But he is unable to see that information as a guest.
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/33.png)
 
