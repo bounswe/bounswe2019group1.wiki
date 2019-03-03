@@ -48,10 +48,10 @@
 
 5. Bilo decides to invest on gold and searches gold again. Then, invests 100k ₺ on gold.
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_5.png)
-![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_6.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/Scenario2_6.png)
 
 6. Bilo sets alert about the gold he bought so that he could sell them on the price he is willing to.
-![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_7.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/Scenario2_7.png)
 
 
 
