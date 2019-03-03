@@ -8,6 +8,11 @@
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/33.png)
 
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/22.png)
+
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/44.png)
+
+
 
 # User Scenario-2
 
