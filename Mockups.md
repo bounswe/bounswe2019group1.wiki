@@ -64,8 +64,7 @@ Megan Hoffman is trader user that works in the finance sector. She has large inv
 
 2. She chooses to sign up with her Google account instead of writing up her personal information. After that she logins with her Google account.
 
-![Signup Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario3_Android/signup_page.png)
-![Select Location from Google Maps](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario3_Android/selectlocfromgmaps.png)
+![Signup Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario3_Android/signup_page.png)![Select Location from Google Maps](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario3_Android/selectlocfromgmaps.png)
 
 ![Login Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario3_Android/login_page.png)
 
