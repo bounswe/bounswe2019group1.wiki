@@ -12,6 +12,8 @@
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/33.png)
 
+4. He signed up as a basic user and and saw all profile of Pınar Çatmaz.
+
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/22.png)
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/44.png)
