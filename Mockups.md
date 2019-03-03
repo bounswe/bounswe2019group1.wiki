@@ -4,6 +4,11 @@
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/11.png)
 
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/77.png)
+
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/33.png)
+
+
 # User Scenario-2
 
 
