@@ -47,6 +47,7 @@ Bilo is the youngest son of a poor farmer. All his sisters and brothers went to 
 1. Bilo has already sign up as a Trader user.
 2. Bilo has already entered home page.
 3. Bilo has already login to Trader Platform.
+4. Bilo has already clicked search button.
 
 ### Scenario
 1.  Bilo starts surfing on Traders Platform and search for gold as a commodity.
