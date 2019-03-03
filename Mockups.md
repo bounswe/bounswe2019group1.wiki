@@ -42,7 +42,9 @@
 
 4. Bilo comments on the post where Megan Hoffman made some predictions about gold reserves.
 
-5. Bilo thinks that he could invest some money on the stocks which are stated by Megan Hoffman.
+5. Bilo decides to invest on gold and searches gold again. Then, invests 100k ₺ on gold.
+
+6. Bilo sets alert about the gold he bought so that he could sell them on the price he is willing to.
 
 
 
@@ -65,5 +67,4 @@ Megan Hoffman is trader user that works in the finance sector. She has large inv
 3. After logging in to her account she looks at some recent economic events.
 
 ![Economic Events Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Android_Mockups/recent_economic_events.png)
-
 
