@@ -34,13 +34,17 @@
 
 # User Scenario-2
 1. Bilo searches gold as a commodity.
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_1.png)
 
 2. Bilo notices most viewed article about gold written by Megan Hoffman and clicks to see its personal page.
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_2.png)
 
 3. Bilo founds that Megan Hoffman is a professional and a great trading user with a high percentage of success ratio, then clicks follow Megan Hoffman and its portfolio.
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_3.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_4.png)
 
 4. Bilo comments on the post where Megan Hoffman made some predictions about gold reserves.
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Scenario2/scenario2_5.png)
 
 5. Bilo decides to invest on gold and searches gold again. Then, invests 100k ₺ on gold.
 
@@ -67,4 +71,3 @@ Megan Hoffman is trader user that works in the finance sector. She has large inv
 3. After logging in to her account she looks at some recent economic events.
 
 ![Economic Events Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Android_Mockups/recent_economic_events.png)
-
