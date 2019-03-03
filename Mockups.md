@@ -84,8 +84,12 @@ Megan Hoffman is trader user that works in the finance sector. She has large inv
 
 6. She reviews some information and comments on a piece of trading equipment.
 
-7. Then she goes to her own profile page and checks how many followers she has.
+![Comment on Trading Equipment](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Android_Mockups/comment.png)
+
+7. She goes to her own profile page and checks how many followers she has.
 
 8. She takes a glance at her prediction success rate and thinks that she can do even better than this.
+
+![Prediction Section of The Profile Page](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Android_Mockups/profileprediction.png)
 
 9. She clicks the "My Investment" section and makes some investments.
