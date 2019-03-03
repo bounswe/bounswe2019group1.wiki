@@ -1,5 +1,8 @@
 # User Scenario-1
 
+1. Atılgan opens up the site home page.
+
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/11.png)
 
 # User Scenario-2
 
