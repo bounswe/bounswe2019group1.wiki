@@ -1,6 +1,6 @@
 # User Scenario-1
 
-1. Atılgan opens up the site home page.
+1. Atılgan opens up the site home page and continues as a guest.
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/11.png)
 
