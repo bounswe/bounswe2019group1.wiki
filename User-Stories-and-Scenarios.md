@@ -94,7 +94,7 @@ As a professional in the finance sector, following economic events is a very imp
 3. After logging in to her account she looks at some recent economic events.
 4. She then filters those economic events according to their significance level.
 5. She clicks the button to access information about trading equipment.
-6. She reviews some information and goes on to share her predictions on trading equipment.
+6. She reviews some information and comments on a piece of trading equipment.
 7. Then she goes to her own profile page and checks how many followers she has.
 8. She takes a glance at her prediction success rate and thinks that she can do even better than this.
 9. She clicks the "My Investment" section and makes some investments.
