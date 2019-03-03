@@ -49,6 +49,7 @@ Bilo is the youngest son of a poor farmer. All his sisters and brothers went to 
 3. Bilo has already login to Trader Platform.
 4. Bilo has already clicked search button.
 5. Account of Megan Hoffman is public. 
+6. Bilo has already followed gold.
 
 ### Scenario
 1.  Bilo starts surfing on Traders Platform and search for gold as a commodity.
