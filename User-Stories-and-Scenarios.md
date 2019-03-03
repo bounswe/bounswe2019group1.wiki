@@ -45,7 +45,7 @@ Bilo is the youngest son of a poor farmer. All his sisters and brothers went to 
 
 ### Scenario
 1.  Bilo opens up the cite home page.
-2.  He clicks the signup button and chooses the normal user option.
+2.  He clicks the signup button and chooses the trader user option.
 3.  He fills the form about his personal information.
 4.  After creating his account he starts to search for different kinds of trading equipment and economic events.
 5.  He reads some guides written by Megan Hoffman.
