@@ -45,20 +45,20 @@ Bilo is the youngest son of a poor farmer. All his sisters and brothers went to 
 
 ### Preconditions
 1. Bilo has already sign up as a Trader user.
+2. Bilo has already entered home page.
+3. Bilo has already login to Trader Platform.
 
 ### Scenario
-1.  Bilo opens up the cite home page.
-2.  He fills username and password for its account, then clicks login button.
-3.  After login his account he starts to search for different kinds of trading equipment and economic events.
-4.  He reads some guides written by Megan Hoffman.
-5.  He founds that Megan Hoffman is a professional and a great trading user with a high percentage of success ratio.
-6.  He follows Megan Hoffman and follows her portfolio.
-7.  He comments on the post where Megan Hoffman made some predictions about these stocks.
-8.  He thinks that he could invest some money on the stocks which are stated by Megan Hoffman.
-9.  He sends some money from his bank account to his account balance on the trading platform.
-10.  He buys some stocks which cost about 100k ₺.
-11.  He sets alert about the stocks he bought so that he could sell them on the price he is willing to.
-12.  He starts to dream about the sports car that he will buy soon. 
+1.  Bilo starts surfing on Traders Platform and search for gold as a commodity.
+2.  He reads some guides written by Megan Hoffman.
+3.  He founds that Megan Hoffman is a professional and a great trading user with a high percentage of success ratio.
+4.  He follows Megan Hoffman and follows her portfolio.
+5.  He comments on the post where Megan Hoffman made some predictions about these stocks.
+6.  He thinks that he could invest some money on the stocks which are stated by Megan Hoffman.
+7.  He sends some money from his bank account to his account balance on the trading platform.
+8.  He buys some stocks which cost about 100k ₺.
+9.  He sets alert about the stocks he bought so that he could sell them on the price he is willing to.
+10.  He starts to dream about the sports car that he will buy soon. 
 
 ### Acceptance Criteria
 * (1.1.1.1.1.1) Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
