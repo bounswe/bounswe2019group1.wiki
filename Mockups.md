@@ -16,9 +16,15 @@
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/22.png)
 
+5. He is now following Pınar and can view her investments.
+
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/44.png)
 
+6. He also starts chasing 3-star events and he learns that Bitcoin is up-and-coming.
+
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/55.png)
+
+7. He searches Bitcoin and reviews the day's change and moving averages.
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/66.png)
 
