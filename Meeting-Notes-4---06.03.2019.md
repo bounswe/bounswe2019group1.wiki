@@ -1,9 +1,8 @@
 ## **Details**
 
     Date: 06 March 2019
-    Time: 18.00 - 19.30
-    Location: BM B4 
-
+    Time: 18.00 - 19.00
+    Location: BM A2
 ## **Attendees**
 1. 
 ## **Agenda**
