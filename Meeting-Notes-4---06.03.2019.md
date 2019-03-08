@@ -37,5 +37,5 @@
 |Editing meeting notes #4 |Mete| 08.03.2019 @23.59 |
 |Creating customer meeting notes #3 | Ufuk| 10.03.2019 @23.59 |
 |Create the agenda of next meeting | Ufuk| 10.03.2019 @23.59|
-|Check the personal information page inside the group wiki page.| Everyone | 03.03.2019 @23.59|
+|Check the personal information page inside the group wiki page.| Everyone | 10.03.2019 @23.59|
 |Enlarge requirements | Everyone | 10.03.2019 @23.59|
