@@ -35,7 +35,7 @@
 |Editing meeting notes #4 |Mete| 08.03.2019 @23.59 |
 |Creating customer meeting notes #3 | Ufuk| 10.03.2019 @23.59 |
 |Create the agenda of next meeting | Ufuk| 10.03.2019 @23.59|
-|Creating Use Case Diagram | Ömer Toptaş, Emre Hoşer, Mete Kurt | 03.03.2019 @23.59 |
+|Creating Use Case Diagram | Ömer Toptaş, Emre, Mete | 03.03.2019 @23.59 |
 |Creating Sequence Diagram | Eray | 03.03.2019 @23.59|
 |Creating Class Diagram | İrem| 03.03.2019 @23.59|
 |Design of mockup of group1 (web)| Emirhan, Ömer Doğru| 03.03.2019 @23.59 |
