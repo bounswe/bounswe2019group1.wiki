@@ -13,7 +13,7 @@
 7. Mete Han Kurt
 8. Ufuk Yılmaz
 9. Ömer Faruk Toptaş
-10.Emre Hoşer
+10. Emre Hoşer
 
 ## **Agenda**
 1. Review and evaluate the works of last week.
