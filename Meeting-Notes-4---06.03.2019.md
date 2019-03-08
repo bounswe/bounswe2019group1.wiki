@@ -31,7 +31,7 @@
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
 |Edit the functional and non-functional requirements| Emirhan, Ömer Doğru| 01.03.2019 @23.59|
-|Update README.md | Emirhan | 01.03.2019 @23.59|
+|Update README.md | Emirhan | 10.03.2019 @23.59|
 |Editing meeting notes #4 |Mete| 08.03.2019 @23.59 |
 |Creating customer meeting notes #3 | Ufuk| 10.03.2019 @23.59 |
 |Creating Use Case Diagram | Ömer Toptaş, Emre, Mete | 10.03.2019 @23.59 |
