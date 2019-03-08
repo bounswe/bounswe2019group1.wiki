@@ -12,3 +12,4 @@
 4. Decide who prepare which diagram(class, sequence, use case diagrams).
 ## **Meeting Notes**
 1. Discussed about common drawing tools.
+2. We were divided into 3 groups that are including use case diagrams, sequence diagrams and class diagrams.
