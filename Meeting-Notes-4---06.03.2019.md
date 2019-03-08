@@ -30,7 +30,6 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|Edit the functional and non-functional requirements| Emirhan, Ömer Doğru| 01.03.2019 @23.59|
 |Update README.md | Emirhan | 10.03.2019 @23.59|
 |Editing meeting notes #4 |Mete| 08.03.2019 @23.59 |
 |Creating customer meeting notes #3 | Ufuk| 10.03.2019 @23.59 |
@@ -38,7 +37,7 @@
 |Creating Sequence Diagram | Eray, İlker, Ömer Doğru | **.03.2019 @23.59|
 |Creating Class Diagram | Emirhan, İrem, Ufuk, Altay| **.03.2019 @23.59|
 |Create the agenda of next meeting | Ufuk| 10.03.2019 @23.59|
-|View different platforms(like moqups.com) to create mockups | Everyone | 03.03.2019 @23.59|
+|Edit the functional and non-functional requirements| Everyone| 10.03.2019 @23.59|
 |Check the personal information page inside the group wiki page.| Everyone | 03.03.2019 @23.59|
 |Enlarge glossary section with more words | Emre | 03.03.2019 @23.59|
 |Enlarge requirements | Emre | 03.03.2019 @23.59|
