@@ -33,7 +33,7 @@
 |Edit the functional and non-functional requirements| Emirhan, Ömer Doğru| 01.03.2019 @23.59|
 |Update README.md | Emirhan | 01.03.2019 @23.59|
 |Editing meeting notes #4 |Mete| 08.03.2019 @23.59 |
-|Creating customer meeting notes #2 | İrem| 03.03.2019 @23.59 |
+|Creating customer meeting notes #3 | Ufuk| 10.03.2019 @23.59 |
 |Create the agenda of next meeting | Ufuk| 10.03.2019 @23.59|
 |Writing scenario of group1| Ömer Toptaş | 03.03.2019 @23.59 |
 |Writing scenario of group2| Eray | 03.03.2019 @23.59|
