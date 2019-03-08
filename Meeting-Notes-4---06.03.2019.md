@@ -11,4 +11,4 @@
 3. Discuss and plan what to learn about UML diagrams and which tools do we use to draw UML diagrams.
 4. Decide who prepare which diagram(class, sequence, use case diagrams).
 ## **Meeting Notes**
-1. 
+1. Discussed about common drawing tools.
