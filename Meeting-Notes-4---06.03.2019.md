@@ -4,7 +4,17 @@
     Time: 18.00 - 19.00
     Location: BM A2
 ## **Attendees**
-1. 
+1. Ömer Faruk Doğru 
+2. İrem Üstünboyacıoğlu
+3. Mehmet Altay İnce
+4. Emirhan Saraç
+5. İlker Özkan
+6. Eray Kurtuluş
+7. Mete Han Kurt
+8. Ufuk Yılmaz
+9. Ömer Faruk Toptaş
+10.Emre Hoşer
+
 ## **Agenda**
 1. Review and evaluate the works of last week.
 2. Discuss the PS of this week.
