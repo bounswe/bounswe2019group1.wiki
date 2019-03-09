@@ -23,7 +23,7 @@
 ## **Meeting Notes**
 1. Discussed about common drawing tools.
 2. We were divided into 3 groups that are including use case diagram, sequence diagram and class diagram.
-3.
+3. We talked about the need to check the diagrams that will be written.
 4.
 5.
 
