@@ -21,12 +21,13 @@
 3. Discuss and plan what to learn about UML diagrams and which tools do we use to draw UML diagrams.
 4. Decide who prepare which diagram(class, sequence, use case diagrams).
 ## **Meeting Notes**
-1. We have discussed about the partitions of each missions. 
-2. Discussed about common drawing tools such as Lucidchart, Argouml.
-3. We were divided into 3 groups that are including use case diagram, sequence diagram and class diagram.
-4. We talked about the need to check the diagrams that will be written.
-5. We decided to create the Sequence Diagrams after the Use case diagrams.
-6.
+1. We have discussed about the partitions of each missions.
+2. We discussed meaning of use case, class diagram and sequence diagram, looked at some examples. 
+3. We discussed about common drawing tools such as Lucidchart, Argouml.
+4. We were divided into 3 groups that are including use case diagram, sequence diagram and class diagram.
+5. We talked about the need to check the diagrams that will be written.
+6. We decided to create the Sequence Diagrams after the Use case diagrams.
+
 
 ## **Action List** 
 | Action | Owner | Deadline | 
