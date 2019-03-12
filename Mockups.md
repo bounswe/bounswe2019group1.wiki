@@ -7,6 +7,8 @@
 2. He searches for Pınar Çatmaz, who is successful business women.
 
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario1_Web/Scenario1_7.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario1_Web/9999.png)
+
 
 3. But he is unable to see that information as a guest.
 
