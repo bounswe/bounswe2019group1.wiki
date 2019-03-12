@@ -23,6 +23,10 @@ Out of the thousands of GitHub repositories, here are some of those that we like
 
 Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Requirements)
 
+### **User Stories and Mockups**
+* User Stories and Scenarios can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios)
+* Mockups for these Scenarios can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Mockups)
+
 ### **Communication Plan**
 
 Communication plan is updated, if you haven't seen yet click [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)
