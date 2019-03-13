@@ -31,8 +31,8 @@
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
 |Creating Use Case Diagram | Ömer Toptaş, Emre, Mete | 15.03.2019 @23.59 |
-|Creating Sequence Diagram | Eray, İlker, Ömer Doğru | **.03.2019 @23.59|
-|Creating Class Diagram | Emirhan, İrem, Ufuk, Altay| **.03.2019 @23.59|
+|Creating Sequence Diagram | Eray, İlker, Ömer Doğru | 17.03.2019 @23.59|
+|Creating Class Diagram | Emirhan, İrem, Ufuk, Altay| 17.03.2019 @23.59|
 |Update README.md | Emirhan | 17.03.2019 @23.59|
 |Editing meeting notes #5 |Mete| 16.03.2019 @23.59 |
 |Creating customer meeting notes #3 | Ufuk| 16.03.2019 @23.59 |
