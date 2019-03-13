@@ -10,6 +10,8 @@ We are computer engineering students who take CMPE 352: Fundamentals of Software
 2. [Meeting Notes 2 - 20.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
 3. [Meeting Notes 3 - 27.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3---27.02.2019)
 4. [Meeting Notes 4 - 27.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-4---06.03.2019)
+5. [Meeting Notes 5 - 27.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5---13.03.2019)
+
 
 ### **Customer Meetings**
 1. [Customer Meeting 1 - 22.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-1---22.02.2019)
