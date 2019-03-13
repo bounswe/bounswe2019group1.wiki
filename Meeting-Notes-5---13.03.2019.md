@@ -30,12 +30,12 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|Creating Use Case Diagram | Ömer Toptaş, Emre, Mete | 16.03.2019 @23.59 |
+|Creating Use Case Diagram | Ömer Toptaş, Emre, Mete | 15.03.2019 @23.59 |
 |Creating Sequence Diagram | Eray, İlker, Ömer Doğru | **.03.2019 @23.59|
 |Creating Class Diagram | Emirhan, İrem, Ufuk, Altay| **.03.2019 @23.59|
-|Update README.md | Emirhan | 10.03.2019 @23.59|
-|Editing meeting notes #4 |Mete| 08.03.2019 @23.59 |
-|Creating customer meeting notes #3 | Ufuk| 10.03.2019 @23.59 |
-|Create the agenda of next meeting | Ufuk| 10.03.2019 @23.59|
-|Check the personal information page inside the group wiki page.| Everyone | 10.03.2019 @23.59|
-|Enlarge requirements | Everyone | 10.03.2019 @23.59|
+|Update README.md | Emirhan | 17.03.2019 @23.59|
+|Editing meeting notes #5 |Mete| 16.03.2019 @23.59 |
+|Creating customer meeting notes #3 | Ufuk| 16.03.2019 @23.59 |
+|Create the agenda of next meeting | Ufuk| 16.03.2019 @23.59|
+|Check the personal information page inside the group wiki page.| Everyone | 17.03.2019 @23.59|
+|Enlarge requirements | Everyone | 17.03.2019 @23.59|
