@@ -52,6 +52,7 @@
 
 6. Bilo sets alert about the gold he bought so that he could sell them on the price he is willing to.
 ![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario2_Web/Scenario2_7.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario2_Web/Scenario2_8.png)
 
 
 
