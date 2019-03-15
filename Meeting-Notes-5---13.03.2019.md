@@ -22,7 +22,7 @@
 1. We have discussed about the partitions of each missions.
 2. We talked about what we learned in the lesson about diagrams and shared ideas. 
 3. We discussed about ways to edit scenarios according to the feedback.
-4. We discussed that some changes should be made in both the mock-ups and the requirements list. 
+4. We discussed that some changes should be made in both the mock-ups and the requirements.
 5. We reviewed our Use Case Diagram. Class and Sequence Diagrams will be prepared.
 6. We discussed about the deadlines of the Class Diagram and the Sequence Diagrams.
 
