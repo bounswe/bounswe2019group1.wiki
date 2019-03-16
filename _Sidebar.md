@@ -24,7 +24,7 @@
 * [User Stories and Scenarios](https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios)
 * [Mockups](https://github.com/bounswe/bounswe2019group1/wiki/Mockups)
 * UML Diagrams
-    * [Class Diagram]()
+    * [Class Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
 ## 📑 Documents
 * [Communication Plan](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)<br/>
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
