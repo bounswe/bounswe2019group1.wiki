@@ -24,7 +24,7 @@
 * [User Stories and Scenarios](https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios)
 * [Mockups](https://github.com/bounswe/bounswe2019group1/wiki/Mockups)
 * UML Diagrams
-    * [Use Case Diagram](https://github.com/bounswe/bounswe2019group1/wiki/use_case_diagram)
+    * [Use Case Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Use-Case-Diagram)
     * [Class Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
 
 ## 📑 Documents
