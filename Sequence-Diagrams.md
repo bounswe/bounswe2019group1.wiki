@@ -1,2 +1,2 @@
 ## Register Diagram
-![Register Sequence Diagram](bounswe2019group1/resources/UML_Diagrams/Register.png)
+![Register Sequence Diagram](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Register.png)
