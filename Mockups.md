@@ -15,7 +15,7 @@
 
 4. He signed up as a basic user in order to see all profile of Pınar Çatmaz.
 
-![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario1_Web/d33.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario1_Web/dd33.png)
 
 5. He is now following Pınar and can view her investments.
 
