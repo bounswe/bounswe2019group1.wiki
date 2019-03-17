@@ -14,4 +14,4 @@
 ![Profile View and Follow](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/profile%20viewing%20and%20following.jpeg)
 
 ## Publish Article
-![Publish Article](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Publish_Article.png)
+![Publish Article](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Publish%20Article.png)
