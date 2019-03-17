@@ -79,6 +79,7 @@
            * **1.1.1.5.9.** Users shall be able to set alerts for certain trading equipment.
                * **1.1.1.5.9.1.** Users shall be able to set alerts for above or below of specific value on the trading equipments.
                * **1.1.1.5.9.2.** Users shall be able to set alerts for increase or decrease of specific change on the trading equipment.
+           * **1.1.1.5.10.** Users shall be able to see their search history.
 
    * **1.1.2. Basic Users**
        * **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
