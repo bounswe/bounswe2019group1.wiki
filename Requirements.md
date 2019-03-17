@@ -111,7 +111,15 @@
 
    * **1.2.4. Database**
 
-       * **1.2.4.1.** The system shall store and update data for each user in the database.
+       * **1.2.4.1.** The system shall store and update data for each user in the database:
+           * **1.2.4.1.1.** Users' search history
+           * **1.2.4.1.2.** Articles published by users and its comments
+           * **1.2.4.1.3.** Alerts set by users
+           * **1.2.4.1.4.** Investments made by Traders
+           * **1.2.4.1.5.** Portfolios
+           * **1.2.4.1.6.** Trading equipments and its comments
+           * **1.2.4.1.7.** Events
+           * **1.2.4.1.8.** Users' personal informations
 
    * **1.2.5. Trading equipment**
 
