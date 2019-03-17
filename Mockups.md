@@ -11,7 +11,7 @@
 
 3. But he is unable to see that information as a guest.
 
-![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario1_Web/Scenario1_3.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario1_Web/d22.png)
 
 4. He signed up as a basic user in order to see all profile of Pınar Çatmaz.
 
@@ -19,7 +19,7 @@
 
 5. He is now following Pınar and can view her investments.
 
-![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario1_Web/Scenario1_4.png)
+![Home](https://github.com/bounswe/bounswe2019group1/blob/master/resources/Mockups/Scenario1_Web/d11.png)
 
 6. He also starts chasing 3-star events and he learns that Bitcoin is up-and-coming.
 
