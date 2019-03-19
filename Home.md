@@ -35,5 +35,5 @@ Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019gr
 
 ### UML Diagrams
 * Use Case Diagram can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Use-Case-Diagram)
-* Class Diagram can ben found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
+* Class Diagram can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
 * Sequence Diagrams can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Sequence-Diagrams) 
