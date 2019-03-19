@@ -1,4 +1,4 @@
-### **Welcome to the BounSWE2019 Group1 wiki!**
+## **Welcome to the BounSWE2019 Group1 wiki!**
 
 We are computer engineering students who take CMPE 352: Fundamentals of Software Engineering course at Bogazici University.
 
@@ -16,10 +16,14 @@ We are computer engineering students who take CMPE 352: Fundamentals of Software
 ### **Customer Meetings**
 1. [Customer Meeting 1 - 22.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-1---22.02.2019)
 2. [Customer Meeting 2 - 26.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-2---26.02.2019)
+### **Communication Plan**
+
+Communication plan is updated, if you haven't seen yet click [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)
 
 ### **Research**
 
 Out of the thousands of GitHub repositories, here are some of those that we like most: [Our Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
+## Project
 
 ### **Project Requirements**
 
@@ -29,9 +33,7 @@ Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019gr
 * User Stories and Scenarios can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios)
 * Mockups for these Scenarios can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Mockups)
 
-### **Communication Plan**
-
-Communication plan is updated, if you haven't seen yet click [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)
-
-
- 
+### UML Diagrams
+* Use Case Diagram can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Use-Case-Diagram)
+* Class Diagram can ben found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
+* Sequence Diagrams can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Sequence-Diagrams) 
