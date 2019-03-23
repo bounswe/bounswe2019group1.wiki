@@ -18,9 +18,9 @@
 
 ## **Agenda**
 1. Review and evaluate the works of last week.
-2. Discuss the PS of this week.
-3. Discuss and plan what to learn about UML diagrams and which tools do we use to draw UML diagrams.
-4. Decide who prepare which diagram(class, sequence, use case diagrams).
+2. Talk about feedbacks.
+3. Discuss and plan how we can edit UML diagrams.
+4. Decide who update which diagram(class, sequence, use case diagrams).
 ## **Meeting Notes**
 1. We briefly discussed the given feedback.
 2. We have grouped the items to be corrected for the diagrams.
