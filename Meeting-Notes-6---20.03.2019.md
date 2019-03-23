@@ -33,11 +33,11 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|Completing Use Case Diagram | Ömer Toptaş, Emre, Mete | 15.03.2019 @23.59 |
-|Completing Sequence Diagram | Eray, İlker, Ömer Doğru | 17.03.2019 @23.59|
-|Completing Class Diagram | Emirhan, İrem, Ufuk, Altay| 17.03.2019 @23.59|
+|Review Use Case Diagram | Ömer Toptaş, Emre, Mete | 24.03.2019 @23.59 |
+|Review Sequence Diagram | Eray, İlker, Ömer Doğru | 24.03.2019 @23.59|
+|Review Class Diagram | Emirhan, İrem, Ufuk, Altay| 24.03.2019 @23.59|
 |Update README.md | Emirhan | 17.03.2019 @23.59|
-|Editing meeting notes #5 |Mete| 16.03.2019 @23.59 |
+|Editing meeting notes #6 |Mete| 16.03.2019 @23.59 |
 |Creating customer meeting notes #3 | Ufuk| 16.03.2019 @23.59 |
 |Create the agenda of next meeting | Ufuk| 16.03.2019 @23.59|
 |Check the personal information page inside the group wiki page.| Everyone | 17.03.2019 @23.59|
