@@ -33,9 +33,7 @@
 |Review Use Case Diagram | Ömer Toptaş, Emre, Mete | 24.03.2019 @23.59 |
 |Review Sequence Diagram | Eray, İlker, Ömer Doğru | 24.03.2019 @23.59|
 |Review Class Diagram | Emirhan, İrem, Ufuk, Altay| 24.03.2019 @23.59|
-|Update README.md | Emirhan | 23.03.2019 @23.59|
 |Editing meeting notes #6 |Mete| 23.03.2019 @23.59 |
-|Creating customer meeting notes #3 | Ufuk| 23.03.2019 @23.59 |
 |Create the agenda of next meeting | Ufuk| 23.03.2019 @23.59|
 |Check the personal information page inside the group wiki page.| Everyone | 24.03.2019 @23.59|
-|Enlarge requirements | Everyone | 24.03.2019 @23.59|
+
