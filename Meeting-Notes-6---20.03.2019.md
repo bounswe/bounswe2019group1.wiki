@@ -1,7 +1,7 @@
 ## **Details**
 
     Date: 20 March 2019
-    Time: 18.00 - 19.00
+    Time: 18.00 - 18.30
     Location: BM A2
 ## **Attendees**
 1. İrem Üstünboyacıoğlu
