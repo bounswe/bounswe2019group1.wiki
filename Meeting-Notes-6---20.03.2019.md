@@ -22,12 +22,9 @@
 3. Discuss and plan what to learn about UML diagrams and which tools do we use to draw UML diagrams.
 4. Decide who prepare which diagram(class, sequence, use case diagrams).
 ## **Meeting Notes**
-1. We have discussed about the partitions of each missions.
-2. We talked about what we learned in the lesson about diagrams and shared ideas. 
-3. We discussed about ways to edit scenarios according to the feedback.
-4. We discussed that some changes should be made in both the mock-ups and the requirements.
-5. We reviewed our Use Case Diagram. Class and Sequence Diagrams will be prepared.
-6. We discussed about the deadlines of the Class Diagram and the Sequence Diagrams.
+1. We briefly discussed the given feedback.
+2. We have grouped the items to be corrected for the diagrams.
+3. We reviewed our Use Case, Class and Sequence Diagrams.
 
 
 ## **Action List** 
