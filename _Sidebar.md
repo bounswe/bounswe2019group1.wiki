@@ -13,11 +13,11 @@
 * [Eray Kurtuluş](https://github.com/bounswe/bounswe2019group1/wiki/Eray-Kurtulus)<br/>
 ## 📝  Meeting Notes
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
-* [Meeting Notes 2 - 20.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
-* [Meeting Notes 3 - 27.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3---27.02.2019)
-* [Meeting Notes 4 - 06.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-4---06.03.2019)
-* [Meeting Notes 5 - 13.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5---13.03.2019)
-* [Meeting Notes 6 - 20.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-6---20.03.2019)
+* [Meeting Notes #2 ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
+* [Meeting Notes #3 ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3---27.02.2019)
+* [Meeting Notes #4 ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-4---06.03.2019)
+* [Meeting Notes #5 ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5---13.03.2019)
+* [Meeting Notes #6 ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-6---20.03.2019)
 * [Customer Meeting 1 - 22.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-1---22.02.2019)
 * [Customer Meeting 2 - 26.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-2---26.02.2019)
 ## :closed_book: Project
