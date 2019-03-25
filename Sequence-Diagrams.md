@@ -15,12 +15,12 @@
 ![Search](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/User_Search.png)
 
 ## Events
-![Events](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/events.jpeg)
+![Events](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/event.png)
 
 ## Portfolio
 ![Portfolio](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/portfolio.png)
 
 ## Profile View and Follow
-![Profile View and Follow](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/profile%20viewing%20and%20following.jpeg)
+![Profile View and Follow](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Following.png)
 
 
