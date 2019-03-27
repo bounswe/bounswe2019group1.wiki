@@ -15,9 +15,9 @@
 
 ## **Agenda**
 1. Review and evaluate the works of last week.
-2. Talk about feedbacks.
-3. Discuss and plan how we can edit UML diagrams.
-4. Decide who update which diagram(class, sequence, use case diagrams).
+2. 
+3. 
+4. 
 ## **Meeting Notes**
 1.
 2. 
