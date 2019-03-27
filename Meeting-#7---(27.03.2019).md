@@ -28,10 +28,10 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|Review Use Case Diagram | Ömer Toptaş, Emre, Mete | .03.2019 @23.59 |
-|Review Sequence Diagram | Eray, İlker, Ömer Doğru | .03.2019 @23.59|
-|Review Class Diagram | Emirhan, İrem, Ufuk, Altay| .03.2019 @23.59|
-|Editing meeting notes #6 |Mete| .03.2019 @23.59 |
-|Create the agenda of next meeting | Ufuk| .03.2019 @23.59|
+|.. | Ömer Toptaş, Emre, Mete | .03.2019 @23.59 |
+|...| Eray, İlker, Ömer Doğru | .03.2019 @23.59|
+|..| Emirhan, İrem, Ufuk, Altay| .03.2019 @23.59|
+|Editing meeting notes #7 |Mete| 29.03.2019 @23.59 |
+|Create the agenda of next meeting | Mete | 29.03.2019 @23.59|
 |Check the personal information page inside the group wiki page.| Everyone | .03.2019 @23.59|
 
