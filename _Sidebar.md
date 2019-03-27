@@ -29,6 +29,8 @@
     * [Use Case Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Use-Case-Diagram)
     * [Class Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
     * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group1/wiki/Sequence-Diagrams)
+* [Milestone 1](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1)
+
 
 ## 📑 Documents
 * [Communication Plan](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)<br/>
