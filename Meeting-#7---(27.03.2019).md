@@ -29,7 +29,7 @@
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
 |List and status of deliverables | Ömer Toptaş | .03.2019 @23.59 |
-|...| Eray, İlker, Ömer Doğru | .03.2019 @23.59|
+|Executive summary | Emirhan | .03.2019 @23.59|
 |..| Emirhan, İrem, Ufuk, Altay| .03.2019 @23.59|
 |Editing meeting notes #7 |Mete| 29.03.2019 @23.59 |
 |Create the agenda of next meeting | Mete | 29.03.2019 @23.59|
