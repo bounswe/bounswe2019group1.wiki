@@ -1,6 +1,8 @@
 ## **Welcome to the BounSWE2019 Group1 wiki!**
 
-We are computer engineering students who take CMPE 352 Fundamentals of Software Engineering course at Bogazici University in Spring 2019. Our project is about Traders Platform.
+We are computer engineering students who take CMPE 352 Fundamentals of Software Engineering course at Bogazici University in Spring 2019.
+
+Our project is about Traders Platform.
 
 
 
