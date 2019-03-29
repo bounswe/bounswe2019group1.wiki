@@ -16,7 +16,7 @@
 ## **Agenda**
 1. Review and evaluate the works of last week.
 2. Talk about feedbacks.
-3. 
+3. Deciding on division on tasks.
 4. 
 ## **Meeting Notes**
 1.
