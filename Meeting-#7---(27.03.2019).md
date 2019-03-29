@@ -28,7 +28,7 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|.. | Ömer Toptaş, Emre, Mete | .03.2019 @23.59 |
+|List and status of deliverables | Ömer Toptaş | .03.2019 @23.59 |
 |...| Eray, İlker, Ömer Doğru | .03.2019 @23.59|
 |..| Emirhan, İrem, Ufuk, Altay| .03.2019 @23.59|
 |Editing meeting notes #7 |Mete| 29.03.2019 @23.59 |
