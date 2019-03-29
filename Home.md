@@ -2,6 +2,9 @@
 
 We are computer engineering students who take CMPE 352: Fundamentals of Software Engineering course at Bogazici University.
 
+Welcome to the wiki page of CmpE 352 group project for the course CmpE 352 offered at Bogazici University in Spring 2019 semester. We are Group 1 and it is nice to have you around here. Our project is about Traders Platform. 
+
+
 
 
 ### **Meetings**
