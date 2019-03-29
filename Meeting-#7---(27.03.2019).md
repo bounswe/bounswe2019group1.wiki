@@ -28,15 +28,15 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|List and status of deliverables | Ömer Toptaş | .03.2019 @23.59 |
-|Executive summary | Emirhan | .03.2019 @23.59|
-|Evaluation of the status of deliverables and its impact on your project plan |Mete, İrem| 29.03.2019 @23.59 |
-|Communication plan | Eray| .03.2019 @23.59|
-|Mockups | Ufuk | .03.2019 @23.59|
-|Design | Altay| .03.2019 @23.59|
-|Requirements| Ömer| .03.2019 @23.59|
+|List and status of deliverables | Ömer Toptaş | 31.03.2019 @23.59 |
+|Executive summary | Emirhan | 31.03.2019 @23.59|
+|Evaluation of the status of deliverables and its impact on your project plan |Mete, İrem| 31.03.2019 @23.59 |
+|Communication plan | Eray| 31.03.2019 @23.59|
+|Mockups | Ufuk | 31.03.2019 @23.59|
+|Design | Altay| 31.03.2019 @23.59|
+|Requirements| Ömer| 31.03.2019 @23.59|
 |Editing meeting notes #7 |Mete| 29.03.2019 @23.59 |
 |Create the agenda of next meeting | Mete | 29.03.2019 @23.59|
-|A summary of work done by each team member | Everyone | .03.2019 @23.59|
-|Review the report | Everyone | .03.2019 @23.59|
+|A summary of work done by each team member | Everyone | 31.03.2019 @23.59|
+|Review the report | Everyone | 31.03.2019 @23.59|
 
