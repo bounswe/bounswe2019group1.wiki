@@ -19,10 +19,11 @@
 3. Deciding on division on tasks.
 4. 
 ## **Meeting Notes**
-1. We discussed about task sharing for milestone report.
-2. We reviewed final situation of the mockups and diagrams. 
-3. We decided to write the milestone report with LaTeX.
-4. We decided to open a common latex account and use the overleaf interface.
+1. We discussed about the assignment and solved the points that are not very clear together.
+2. We discussed about task sharing for milestone report.
+3. We reviewed final situation of the mockups and diagrams. 
+4. We decided to write the milestone report with LaTeX.
+5. We decided to open a common latex account and use the overleaf interface.
 
 
 ## **Action List** 
