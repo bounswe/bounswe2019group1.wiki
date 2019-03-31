@@ -32,7 +32,7 @@
 | ------ | ----- | ------ | 
 |List and status of deliverables | Ömer Toptaş | 31.03.2019 @23.59 |
 |Executive summary | Emirhan | 31.03.2019 @23.59|
-|List & Evaluation of the status of deliverables |Mete, İrem| 31.03.2019 @23.59 |
+|Evaluation of the status of deliverables |Mete, İrem| 31.03.2019 @23.59 |
 |Communication plan | Eray| 31.03.2019 @23.59|
 |Mockups | Ufuk | 31.03.2019 @23.59|
 |Design | Altay| 31.03.2019 @23.59|
