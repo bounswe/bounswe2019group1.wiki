@@ -42,3 +42,6 @@
 |Review the executive summary part | Everyone | 31.03.2019 @23.59|
 |Review the evaluation of the status of deliverables and its impact on your project plan part | Everyone | 31.03.2019 @23.59|
 |Review the communication plan part | Everyone | 31.03.2019 @23.59|
+|Review the mockups part | Everyone | 31.03.2019 @23.59|
+|Review the design part | Everyone | 31.03.2019 @23.59|
+|Review the requirements part | Everyone | 31.03.2019 @23.59|
