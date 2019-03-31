@@ -16,8 +16,9 @@
 ## **Agenda**
 1. Review and evaluate the works of last week.
 2. Talk about feedbacks.
-3. Deciding on division on tasks.
-4. 
+3. What happened in PS and lecture
+4. Deciding on division on tasks.
+ 
 ## **Meeting Notes**
 1. We discussed about the assignment and solved the points that are not very clear together.
 2. We discussed about task sharing for milestone report.
