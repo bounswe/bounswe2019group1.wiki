@@ -22,7 +22,7 @@
 1. We discussed about task sharing for milestone report.
 2. We reviewed final situation of the mockups and diagrams. 
 3. We decided to write the milestone report with LaTeX.
-4.
+4. We decided to open a common latex account and use the overleaf interface.
 
 
 ## **Action List** 
