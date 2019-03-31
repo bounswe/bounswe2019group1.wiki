@@ -38,5 +38,7 @@
 |Editing meeting notes #7 |Mete| 29.03.2019 @23.59 |
 |Create the agenda of next meeting | Mete | 29.03.2019 @23.59|
 |A summary of work done by each team member | Everyone | 31.03.2019 @23.59|
-|Review the report | Everyone | 31.03.2019 @23.59|
-
+|Review the list and status of deliverables part | Everyone | 31.03.2019 @23.59|
+|Review the executive summary part | Everyone | 31.03.2019 @23.59|
+|Review the evaluation of the status of deliverables and its impact on your project plan part | Everyone | 31.03.2019 @23.59|
+|Review the communication plan part | Everyone | 31.03.2019 @23.59|
