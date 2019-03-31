@@ -19,9 +19,9 @@
 3. Deciding on division on tasks.
 4. 
 ## **Meeting Notes**
-1.
-2. 
-3.
+1. We discussed about task sharing for milestone report.
+2. We reviewed final situation of the mockups and diagrams. 
+3. We decided to write the milestone report with LaTeX.
 4.
 
 
