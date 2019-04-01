@@ -6,4 +6,5 @@ We had done a lot until we reach this milestone. All efforts that are put here s
 ## **Deliverables**
 <li>
 <a href="https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories">Repository Research</a>: A homework given in the first week to make us get familiar with the Github system.</li>
-
+<li>
+<a href="https://github.com/bounswe/bounswe2019group1/wiki">Creation of Wiki-page</a>: The creation of the main page of our team.</li>
