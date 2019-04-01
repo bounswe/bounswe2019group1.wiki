@@ -11,8 +11,7 @@ We had done a lot until we reach this milestone. All efforts that are put here s
 
 <li>
 <a href="https://github.com/bounswe/bounswe2019group1/wiki/Requirements">Project Requirements</a>: The all necessary features and functions of our application.</li>
-<li>
-<a href="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan/Project%20Plan%20352.pdf">Project Plan of CMPE352</a>: The plan of the design and control stage of development. It consists of requirements, planning, mockups, application diagrams and testing.</li>
+
 
 <li>
 <a href="https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios">User Scenarios</a>: The example use case scenarios of our application.</li>
