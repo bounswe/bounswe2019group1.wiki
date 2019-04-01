@@ -21,3 +21,5 @@ We had done a lot until we reach this milestone. All efforts that are put here s
 <a href="https://github.com/bounswe/bounswe2019group1/issues">Issue Format Release</a>: Information on how should we open issues.</li>
 <li>
 <a href="https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan">Communication Plan</a>: Information on how should we communicate.</li>
+
+## **Report**
