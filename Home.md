@@ -6,22 +6,7 @@ Our project is about Traders Platform.
 
 
 
-### **Meetings**
 
-1. [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
-2. [Meeting Notes 2 - 20.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
-3. [Meeting Notes 3 - 27.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3---27.02.2019)
-4. [Meeting Notes 4 - 06.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-4---06.03.2019)
-5. [Meeting Notes 5 - 13.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5---13.03.2019)
-6. [Meeting Notes 6 - 21.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-6---21.03.2019)
-6. [Meeting Notes 7 - 27.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%237---(27.03.2019))
-
-
-
-
-### **Customer Meetings**
-1. [Customer Meeting 1 - 22.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-1---22.02.2019)
-2. [Customer Meeting 2 - 26.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-2---26.02.2019)
 ### **Communication Plan**
 
 Communication plan is updated, if you haven't seen yet click [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)
@@ -43,3 +28,20 @@ Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019gr
 * Use Case Diagram can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Use-Case-Diagram)
 * Class Diagram can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
 * Sequence Diagrams can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Sequence-Diagrams) 
+
+### **Meetings**
+
+1. [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
+2. [Meeting Notes 2 - 20.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
+3. [Meeting Notes 3 - 27.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3---27.02.2019)
+4. [Meeting Notes 4 - 06.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-4---06.03.2019)
+5. [Meeting Notes 5 - 13.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5---13.03.2019)
+6. [Meeting Notes 6 - 21.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-6---21.03.2019)
+6. [Meeting Notes 7 - 27.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%237---(27.03.2019))
+
+
+
+
+### **Customer Meetings**
+1. [Customer Meeting 1 - 22.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-1---22.02.2019)
+2. [Customer Meeting 2 - 26.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-2---26.02.2019)
