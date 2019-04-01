@@ -23,3 +23,4 @@ We had done a lot until we reach this milestone. All efforts that are put here s
 <a href="https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan">Communication Plan</a>: Information on how should we communicate.</li>
 
 ## **Report**
+<p><em>Thanks to all members of team and their efforts, <a href="https://github.com/bounswe/bounswe2018group4/wiki/Milestone-1">Milestone 1</a> has been completed and all deliverables are published by the time of April 1st, 2019 </em></p>
