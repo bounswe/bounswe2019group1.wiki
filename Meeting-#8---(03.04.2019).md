@@ -31,7 +31,12 @@
 
 ## **Action List** 
 | Action | Owner | Deadline | 
-| ------ | ----- | ------ | 
+| ------ | ----- | ------ |
+| || 05.04.2019 @23.59 |
+| || 05.04.2019 @23.59 |
+| || 05.04.2019 @23.59 |
+| || 05.04.2019 @23.59 | 
+| || 05.04.2019 @23.59 |
 |Editing meeting notes #8 |Mete| 05.04.2019 @23.59 |
 |Create the agenda of next meeting | Mete | 05.04.2019 @23.59|
 |A summary of work done by each team member | Everyone | 05.04.2019 @23.59|
