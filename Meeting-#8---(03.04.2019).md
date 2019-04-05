@@ -24,7 +24,7 @@
 ## **Meeting Notes**
 1. We discussed about the assignment and solved the points that are not very clear together.
 2. We discussed about task sharing for project plan.
-3. We decided the division of tasks between us. 
+3. We discussed about how to split the work about project planning.
 4. We have discussed and decided on our possible future plans.
 
 
