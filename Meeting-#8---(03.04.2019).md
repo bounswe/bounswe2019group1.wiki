@@ -38,7 +38,6 @@
 |Review second part of the Project Plan |Eray| 05.04.2019 @23.59 |
 |Third part of the Project Plan |İlker, İrem| 05.04.2019 @23.59 |
 |Review third part of the Project Plan |Ömer Doğru| 05.04.2019 @23.59 |
-| || 05.04.2019 @23.59 | 
 |Edit the sequence diagram|Eray, Ömer, İlker, Ufuk | 05.04.2019 @23.59 |
 |Editing meeting notes #8 |Mete| 05.04.2019 @23.59 |
 |Create the agenda of next meeting | Mete | 05.04.2019 @23.59|
