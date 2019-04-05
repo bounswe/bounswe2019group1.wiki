@@ -22,8 +22,8 @@
 4. Deciding on division on tasks.
  
 ## **Meeting Notes**
-1. We discussed about the assignment and solved the points that are not very clear together.
-2. 
+1. We discussed about the assignment and how to make the project plan.
+2. We had information by looking at the project plans of the past years.
 3. We discussed about how to split the work about project planning.
 4. We have discussed and decided on our possible future plans.
 
