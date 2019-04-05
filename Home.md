@@ -38,7 +38,7 @@ Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019gr
 5. [Meeting Notes 5 - 13.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5---13.03.2019)
 6. [Meeting Notes 6 - 21.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-6---21.03.2019)
 7. [Meeting Notes 7 - 27.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%237---(27.03.2019))
-8. [Meeting Notes 7 - 27.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%238---(03.04.2019))
+8. [Meeting Notes 8 - 03.04.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%238---(03.04.2019))
 
 
 
