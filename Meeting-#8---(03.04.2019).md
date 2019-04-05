@@ -23,9 +23,9 @@
  
 ## **Meeting Notes**
 1. We discussed about the assignment and solved the points that are not very clear together.
-2. We discussed about task sharing for milestone report.
-3. We reviewed final situation of the mockups and diagrams. 
-4. We decided to write the milestone report with LaTeX.
+2. We discussed about task sharing for project plan.
+3. We decided the division of tasks between us. 
+4. We have discussed and decided on our possible future plans.
 5. We decided to open a common latex account and use the overleaf interface.
 
 
