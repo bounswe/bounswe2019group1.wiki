@@ -33,17 +33,10 @@
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
 |List and status of deliverables | Ömer Toptaş | 31.03.2019 @23.59 |
-|Executive summary | Emirhan | 31.03.2019 @23.59|
 |Evaluation of the Status of Deliverables and Their Impact on Plan |Mete, İrem| 31.03.2019 @23.59 |
-|Communication plan | Eray| 31.03.2019 @23.59|
-|Mockups | Ufuk | 31.03.2019 @23.59|
-|Design | Altay| 31.03.2019 @23.59|
-|Requirements| Ömer| 31.03.2019 @23.59|
-|Editing meeting notes #7 |Mete| 29.03.2019 @23.59 |
-|Create the agenda of next meeting | Mete | 29.03.2019 @23.59|
+|Editing meeting notes #8 |Mete| 05.04.2019 @23.59 |
+|Create the agenda of next meeting | Mete | 05.04.2019 @23.59|
 |A summary of work done by each team member | Everyone | 31.03.2019 @23.59|
-|Review the list and status of deliverables part | Emirhan | 31.03.2019 @23.59|
-|Review the executive summary part | İlker | 31.03.2019 @23.59|
 |Review the evaluation of the status of deliverables and its impact on your project plan part | Ömer Toptaş | 31.03.2019 @23.59|
 |Review the communication plan part | Mete | 31.03.2019 @23.59|
 |Review the mockups part | İrem | 31.03.2019 @23.59|
