@@ -32,8 +32,8 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ | 
-|List and status of deliverables | Ömer Toptaş | 31.03.2019 @23.59 |
-|Evaluation of the Status of Deliverables and Their Impact on Plan |Mete, İrem| 31.03.2019 @23.59 |
+
+
 |Editing meeting notes #8 |Mete| 05.04.2019 @23.59 |
 |Create the agenda of next meeting | Mete | 05.04.2019 @23.59|
 |A summary of work done by each team member | Everyone | 31.03.2019 @23.59|
