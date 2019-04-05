@@ -32,9 +32,12 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ |
-|First part of the project plan |Ufuk, Ömer Toptaş| 05.04.2019 @23.59 |
-|Second part of the project plan|Emirhan, Mete | 05.04.2019 @23.59 |
-|Third part of the project plan |İlker, İrem| 05.04.2019 @23.59 |
+|First part of the Project Plan |Ufuk, Ömer Toptaş| 05.04.2019 @23.59 |
+|Review first part of the Project Plan |Altay| 05.04.2019 @23.59 |
+|Second part of the Project Plan|Emirhan, Mete | 05.04.2019 @23.59 |
+|Review second part of the Project Plan |Eray| 05.04.2019 @23.59 |
+|Third part of the Project Plan |İlker, İrem| 05.04.2019 @23.59 |
+|Review third part of the Project Plan |Ömer Doğru| 05.04.2019 @23.59 |
 | || 05.04.2019 @23.59 | 
 |Edit the sequence diagram|Eray, Ömer, İlker, Ufuk | 05.04.2019 @23.59 |
 |Editing meeting notes #8 |Mete| 05.04.2019 @23.59 |
