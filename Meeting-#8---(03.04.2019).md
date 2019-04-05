@@ -1,6 +1,6 @@
 ## **Details**
 
-    Date: 27 March 2019
+    Date: 3 April 2019
     Time: 19.00 - 20.30
     Location: BM B3
 ## **Attendees**
