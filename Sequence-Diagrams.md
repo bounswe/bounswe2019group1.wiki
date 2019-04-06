@@ -9,7 +9,7 @@
 ![Publish Article](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Publish%20Article.png)
 
 ## Make Investment
-![Make Investment](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Make_Investment.png)
+![Make Investment](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/MakeInvestment.png)
 
 ## Search
 ![Search](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/User_Search.png)
