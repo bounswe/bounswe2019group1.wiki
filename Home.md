@@ -29,6 +29,10 @@ Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019gr
 * Class Diagram can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
 * Sequence Diagrams can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Sequence-Diagrams) 
 
+### Milestone Reports
+* Milestone 1 can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1)
+
+## Meeting Notes
 ### **Meetings**
 
 1. [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
