@@ -24,6 +24,7 @@
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-2---26.02.2019)
 ## :closed_book: Project
 * [Requirements](https://github.com/bounswe/bounswe2019group1/wiki/Requirements)
+* [Project Plan](https://github.com/bounswe/bounswe2019group1/wiki/Project_Plan)
 * [User Stories and Scenarios](https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios)
 * [Mockups](https://github.com/bounswe/bounswe2019group1/wiki/Mockups)
 * UML Diagrams
@@ -37,5 +38,4 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)<br/>
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
 * [Resources](https://github.com/bounswe/bounswe2019group1/tree/master/resources)<br/>
-
 
