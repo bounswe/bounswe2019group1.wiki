@@ -1,1 +1,0 @@
-You can found the last version of our project plan from <a href="https://github.com/bounswe/bounswe2019group1/blob/master/deliverables/Project_Plan/Project_Plan_G1-v5.pod">here!</a>
