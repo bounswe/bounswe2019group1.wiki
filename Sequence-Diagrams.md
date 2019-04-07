@@ -1,12 +1,12 @@
 ## Register
-![Register Sequence](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Register.png)
+![Register Sequence](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/register_sequence.png)
 
 ## Login
-![Login Sequence](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Login.png)
+![Login Sequence](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/login_sequence.png)
 
 
 ## Publish Article
-![Publish Article](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Publish%20Article.png)
+![Publish Article](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/publish-article.png)
 
 ## Make Investment
 ![Make Investment](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/MakeInvestment.png)
@@ -14,13 +14,13 @@
 ## Search
 ![Search](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/User_Search.png)
 
-## Events
-![Events](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/event.png)
+## Create and Update Event
+![Events](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/createandupdateevent.png)
 
 ## Portfolio
 ![Portfolio](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/portfolio.png)
 
-## Profile View and Follow
-![Profile View and Follow](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/Following.png)
+## Follow User
+![Follow User](https://github.com/bounswe/bounswe2019group1/blob/master/resources/UML_Diagrams/followuser_seqdiagram.png)
 
 
