@@ -24,10 +24,11 @@
 ## **Meeting Notes**
 1. We discussed about the API's, give couple of examples, and their benefits.
 2. We selected MongoDB for the database management.
-3. We talked about postman which eases API usage, everyone is expected to download it.
-4. We discussed about most famous API's; facebook, google, and twitter API's.
-5. We talked about focusing more about reviews.
-6. We talked about experiences of group members on API's and which API's they have used until now.
+3. We discussed about different IDEs and selected WebStorm for javascript.
+4. 
+5.
+6.
+7.
 
 
 
