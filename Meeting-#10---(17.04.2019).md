@@ -28,7 +28,6 @@
 4. We discussed which language we use in the implementation of our project, and we finally decided on JavaScript, with Node.js framework.
 5. We selected the NoSQL database program, MongoDB, for the database.
 6. We discussed different IDEs and selected WebStorm for JavaScript.
-7.
 
 
 
