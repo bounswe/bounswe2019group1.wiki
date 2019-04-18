@@ -1,6 +1,6 @@
 ## **Welcome to the BounSWE2019 Group1 wiki!**
 
-![Team Members](/resources/images/logoo.png)
+!(/resources/images/logoo.png)
 
 We are computer engineering students who take CMPE 352 Fundamentals of Software Engineering course at Bogazici University in Spring 2019.
 
