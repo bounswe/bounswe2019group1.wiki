@@ -34,6 +34,6 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ |
-|Complete "Project Plan - Review third part of the project plan" issue |Ömer Doğru| 17.04.2019 @23.59 |
-|Complete "Review the Class Diagram"  | Mete, Ilker | 17.04.2019 @23.59|
-|Complete "Review the Sequence Diagram" | Ufuk, Emirhan | 17.04.2019 @23.59|
+|Search about API | İrem, Altay | 21.04.2019 @23.59 |
+|Update the project plan | Emirhan | 21.04.2019 @23.59|
+|Open Amazon server and send data | Ufuk | 21.04.2019 @23.59|
