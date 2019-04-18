@@ -23,7 +23,7 @@
  
 ## **Meeting Notes**
 1. We discussed about the API's, give couple of examples, and their benefits.
-2. We decided to search API's that can be used in our project.
+2. We selected MongoDB for the database management.
 3. We talked about postman which eases API usage, everyone is expected to download it.
 4. We discussed about most famous API's; facebook, google, and twitter API's.
 5. We talked about focusing more about reviews.
@@ -40,6 +40,4 @@
 |Rewiev and Update the project plan | Emirhan | 21.04.2019 @23.59|
 |Open Amazon server and send data | Ufuk | 21.04.2019 @23.59|
 |Edit Meeting Notes #10 | Mete | 21.04.2019 @23.59|
-|Open Amazon server and send data | Ufuk | 21.04.2019 @23.59|
-|Open Amazon server and send data | Ufuk | 21.04.2019 @23.59|
 |Getting familiar with Git Commands | Everyone | 21.04.2019 @23.59|
