@@ -35,5 +35,11 @@
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ |
 |Search about API | İrem, Altay | 21.04.2019 @23.59 |
-|Update the project plan | Emirhan | 21.04.2019 @23.59|
+|Frontend | İlker, Altay| 21.04.2019 @23.59|
+|Backend | Mete, Eray, Ömer Faruk Doğru | 21.04.2019 @23.59|
+|Rewiev and Update the project plan | Emirhan | 21.04.2019 @23.59|
 |Open Amazon server and send data | Ufuk | 21.04.2019 @23.59|
+|Edit Meeting Notes #10 | Mete | 21.04.2019 @23.59|
+|Open Amazon server and send data | Ufuk | 21.04.2019 @23.59|
+|Open Amazon server and send data | Ufuk | 21.04.2019 @23.59|
+|Getting familiar with Git Commands | Everyone | 21.04.2019 @23.59|
