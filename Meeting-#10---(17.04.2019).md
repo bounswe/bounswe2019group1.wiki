@@ -22,10 +22,10 @@
 4. Deciding on division on tasks.
  
 ## **Meeting Notes**
-1. We discussed about the API's, give couple of examples, and their benefits.
-2. We selected MongoDB for the database management.
-3. We discussed about different IDEs and selected WebStorm for javascript.
-4. 
+1. We discussed the API's, give a couple of examples, and their benefits.
+2. We discussed which language we use in the implementation of our project, and we finally decided on JavaScript, with Node.js framework.
+3. We selected the NoSQL database program, MongoDB, for the database.
+4. We discussed different IDEs and selected WebStorm for JavaScript.
 5.
 6.
 7.
@@ -38,7 +38,7 @@
 |Search about API | İrem, Altay | 21.04.2019 @23.59 |
 |Frontend | İlker, Altay| 21.04.2019 @23.59|
 |Backend | Mete, Eray, Ömer F. Doğru | 21.04.2019 @23.59|
-|Rewiev and Update the project plan | Emirhan | 21.04.2019 @23.59|
-|Open Amazon server and send data | Ufuk | 21.04.2019 @23.59|
+|Review and Update the project plan | Emirhan | 21.04.2019 @23.59|
+|Create an Amazon server and get to know about deployment| Ufuk | 21.04.2019 @23.59|
 |Edit Meeting Notes #10 | Mete | 21.04.2019 @23.59|
 |Getting familiar with Git Commands | Everyone | 21.04.2019 @23.59|
