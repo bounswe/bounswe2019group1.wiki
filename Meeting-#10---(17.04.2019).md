@@ -23,12 +23,13 @@
  
 ## **Meeting Notes**
 1. We discussed the API's, give a couple of examples, and their benefits.
-2. We discussed which language we use in the implementation of our project, and we finally decided on JavaScript, with Node.js framework.
-3. We selected the NoSQL database program, MongoDB, for the database.
-4. We discussed different IDEs and selected WebStorm for JavaScript.
-5.
+2. We talked about examples of unit tests.
+3. We discussed which language we use in the implementation of our project, and we finally decided on JavaScript, with Node.js framework.
+4. We selected the NoSQL database program, MongoDB, for the database.
+5. We discussed different IDEs and selected WebStorm for JavaScript.
 6.
 7.
+8.
 
 
 
