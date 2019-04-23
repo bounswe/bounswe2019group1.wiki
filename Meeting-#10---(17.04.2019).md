@@ -40,4 +40,5 @@
 |Review and Update the project plan | Emirhan | 21.04.2019 @23.59|
 |Create an Amazon server and get to know about deployment| Ufuk | 21.04.2019 @23.59|
 |Edit Meeting Notes #10 | Mete | 21.04.2019 @23.59|
+|Dependency npm | Ömer Toptaş| 21.04.2019 @23.59|
 |Getting familiar with Git Commands | Everyone | 21.04.2019 @23.59|
