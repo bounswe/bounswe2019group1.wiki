@@ -26,7 +26,7 @@
 2. 
 3. 
 4. 
-5. 
+5. Login and Signup pages ware created for Frontend.
 6. Database was created by Emirhan with using MongoDB.
 7. Group logo and name were decided.
 
