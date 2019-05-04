@@ -16,10 +16,9 @@
 
 
 ## **Agenda**
-1. Feedback about Project Plan.
-2. Completing remaining issues.
-3. What happened in PS and lecture.
-4. Deciding on division on tasks.
+1. Completing remaining issues.
+2. Will discuss about the progress of the frontend and the backend
+3. Deciding on division on tasks.
  
 ## **Meeting Notes**
 1. We discussed the API's, give a couple of examples, and their benefits.
