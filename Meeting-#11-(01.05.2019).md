@@ -1,6 +1,6 @@
 ## **Details**
 
-    Date: 17 April 2019
+    Date: 1 May 2019
     Time: 15.00 - 16.30
     Location: BM A3
 
