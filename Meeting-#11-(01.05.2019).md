@@ -36,7 +36,7 @@
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ |
 |Frontend | İlker, Altay, Ufuk, Ömer Toptaş| 05.05.2019 @23.59|
-|| | 05.05.2019 @23.59|
+|Backend |Mete, Eray, Ömer F. Doğru, İrem| 05.05.2019 @23.59|
 || | 05.05.2019 @23.59|
 | | | 05.05.2019 @23.59|
 |Edit Meeting Notes #11 | Mete | 05.05.2019 @23.59|
