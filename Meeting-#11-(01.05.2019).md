@@ -22,8 +22,8 @@
 4. Discussion about general functionality of our API
  
 ## **Meeting Notes**
-1. We discussed the API's, give a couple of examples, and their benefits.
-2. We talked about examples of unit tests.
+1. 
+2. 
 3. 
 4. 
 5. 
