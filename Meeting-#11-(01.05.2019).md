@@ -19,6 +19,7 @@
 1. Completing remaining issues.
 2. Will discuss about the progress of the frontend and the backend
 3. Deciding on division on tasks.
+4. Discussion about general functionality of our API
  
 ## **Meeting Notes**
 1. We discussed the API's, give a couple of examples, and their benefits.
