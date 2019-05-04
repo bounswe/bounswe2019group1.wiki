@@ -22,6 +22,7 @@
 * [Meeting #8 (03.04.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%238---(03.04.2019))
 * [Meeting #9 (11.04.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-9---(11.04.2019))
 * [Meeting #10 (17.04.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%2310---(17.04.2019))
+* [Meeting #11 (01.05.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%2311-(01.05.2019))
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-1---22.02.2019)
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-2---26.02.2019)
 ## :closed_book: Project
