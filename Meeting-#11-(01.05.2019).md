@@ -27,7 +27,7 @@
 3. 
 4. 
 5. 
-6. 
+6. Database was created by Emirhan with using MongoDB.
 7. Group logo and name were decided.
 
 
