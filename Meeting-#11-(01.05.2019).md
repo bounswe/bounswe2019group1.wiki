@@ -2,7 +2,7 @@
 
     Date: 1 May 2019
     Time: 15.00 - 16.30
-    Location: BM A3
+    Location: BM Lounge
 
 ## **Attendees**
 1. İrem Üstünboyacıoğlu
@@ -13,6 +13,7 @@
 6. Ömer Faruk Doğru
 7. İlker Özkan
 8. Ömer Faruk Toptaş
+9. Mehmet Altay İnce
 
 
 ## **Agenda**
