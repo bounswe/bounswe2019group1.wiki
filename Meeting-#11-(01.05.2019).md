@@ -35,11 +35,7 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ |
-|Search about API | İrem, Altay | 05.05.2019 @23.59 |
 |Frontend | İlker, Altay, Ufuk, Ömer Toptaş| 05.05.2019 @23.59|
-|Backend | Mete, Eray, Ömer F. Doğru, İrem, Emirhan | 05.05.2019 @23.59|
-|Review and Update the project plan | Emirhan | 05.05.2019 @23.599|
-|Create an Amazon server and get to know about deployment| Ufuk | 05.05.2019 @23.59|
-|Edit Meeting Notes #10 | Mete | 05.05.2019 @23.59|
-|Dependency npm | Ömer Toptaş| 05.05.2019 @23.59|
+|Backend | Mete, Eray, Ömer F. Doğru, İrem, Eray| 05.05.2019 @23.59|
+|Edit Meeting Notes #11 | Mete | 05.05.2019 @23.59|
 |Getting familiar with Git Commands | Everyone | 05.05.2019 @23.59|
