@@ -10,10 +10,9 @@
 3. Mete Han Kurt
 4. Ufuk Yılmaz
 5. Eray Kurtuluş
-6. Ömer Faruk Doğru
-7. İlker Özkan
-8. Ömer Faruk Toptaş
-9. Mehmet Altay İnce
+6. İlker Özkan
+7. Ömer Faruk Toptaş
+8. Mehmet Altay İnce
 
 
 ## **Agenda**
