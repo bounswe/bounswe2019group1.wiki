@@ -35,6 +35,7 @@
     * [Class Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
     * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group1/wiki/Sequence-Diagrams)
 * [Milestone Report 1](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1)
+* [Practice App](https://github.com/bounswe/bounswe2019group1/wiki/Practice-App)
 
 
 ## 📑 Documents
