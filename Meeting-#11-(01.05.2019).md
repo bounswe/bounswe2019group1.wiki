@@ -22,13 +22,10 @@
 4. Discussion about general functionality of our API
  
 ## **Meeting Notes**
-1. 
-2. 
-3. 
-4. The general functions of the frontend and backend were discussed.
-5. Login and Signup pages ware created for Frontend.
-6. Database was created by Emirhan with using MongoDB.
-7. Group logo and name were decided.
+1. The general functions of the frontend and backend were discussed.
+2. Login and Signup pages ware created for Frontend.
+3. Database was created by Emirhan with using MongoDB.
+4. Group logo and name were decided.
 
 
 
