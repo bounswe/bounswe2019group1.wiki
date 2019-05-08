@@ -31,5 +31,5 @@
 |Project plan| İrem | 11.05.2019 @23.59|
 |Evaluation of tools and processes | Ufuk| 11.05.2019 @23.59|
 |Edit Meeting Notes #12 | Mete | 11.05.2019 @23.59|
-|API Documentation | Mete | 11.05.2019 @23.59|
+|API Documentation | Everyone| 11.05.2019 @23.59|
 |Brief and clear summary of work | Everyone | 11.05.2019 @23.59|
