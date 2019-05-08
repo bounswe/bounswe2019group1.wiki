@@ -25,9 +25,10 @@
 ## **Action List** 
 | Action | Owner | Deadline | 
 | ------ | ----- | ------ |
-|| | 05.05.2019 @23.59|
-||| 05.05.2019 @23.59|
-|| | 05.05.2019 @23.59|
-| | | 05.05.2019 @23.59|
+|Executive Summary| Emirhan | 11.05.2019 @23.59|
+|List and status of deliverables| Mete | 11.05.2019 @23.59|
+|Project plan| İrem | 11.05.2019 @23.59|
+|Evaluation of tools and processes | Ufuk| 11.05.2019 @23.59|
+|Evaluation of the status of deliverables and its impact on your project plan | Mete | 11.05.2019 @23.59|
 |Edit Meeting Notes #12 | Mete | 11.05.2019 @23.59|
-| | Everyone | 05.05.2019 @23.59|
+|| Everyone | 05.05.2019 @23.59|
