@@ -17,11 +17,11 @@
 
 ## **Meeting Notes**
 1. Talked about how to write the milestone report. 
-1. The distribution of tasks was made for Milestone 2.
-2. The decision was made about the simplicity of the Frontend page.
-2. The issue of connecting to the Amazon server is fixed.
-3. We decided to write the milestone 2 report with LaTeX.
-4. It is discussed that everyone should do API URL(documented). 
+2. The distribution of tasks was made for Milestone 2.
+3. The decision was made about the simplicity of the Frontend page.
+4. The issue of connecting to the Amazon server is fixed. 
+5. It is discussed that everyone should do API URL(documented).
+6. We decided to write the milestone 2 report with LaTeX. 
 
 ## **Action List** 
 | Action | Owner | Deadline | 
