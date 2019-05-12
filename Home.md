@@ -28,9 +28,11 @@ Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019gr
 * Use Case Diagram can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Use-Case-Diagram)
 * Class Diagram can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
 * Sequence Diagrams can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Sequence-Diagrams) 
-
+### Project Plan
+Our Project Plan is updated!! It can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Project_Plan)
 ### Milestone Reports
 * Milestone 1 can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1)
+* Milestone 2 will be added soon!
 
 ## Meeting Notes
 ### **Meetings**
