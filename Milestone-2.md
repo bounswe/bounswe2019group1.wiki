@@ -1,5 +1,5 @@
 ## **Objectives**
-The aim of this milestone is to complete the first stage of our Traders Platform. 
+The aim of this milestone is to complete the last stage of our Traders Platform. 
 
 We had done a lot until we reach this milestone. All efforts that are put here since the beginning creates the core of the future result.
 
