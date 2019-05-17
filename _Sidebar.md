@@ -35,9 +35,9 @@
     * [Use Case Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Use-Case-Diagram)
     * [Class Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Class-Diagram)
     * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group1/wiki/Sequence-Diagrams)
-* [Milestone Report 1](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1)
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1)
 * [Practice App](https://github.com/bounswe/bounswe2019group1/wiki/Practice-App)
-* [Milestone Report 2](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-2)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-2)
 
 
 
