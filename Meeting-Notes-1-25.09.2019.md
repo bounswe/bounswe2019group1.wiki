@@ -11,7 +11,7 @@
 4. Mete Han Kurt
 5. Ufuk Yılmaz
 6. Ömer Faruk Toptaş
-7.
+7. Abdullah Coşkun
 8.
 
 ## **Agenda**
