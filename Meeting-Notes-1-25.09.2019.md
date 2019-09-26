@@ -5,17 +5,12 @@
     Location: BM A5 
 
 ## **Attendees**
-1. Ömer Faruk Doğru 
-2. Cemre Efe Karakaş
-3. İrem Üstünboyacıoğlu
-4. Mehmet Altay İnce
-5. Emirhan Saraç
-6. İlker Özkan
-7. Eray Kurtuluş
-8. Emre Hoşer
-9. Mete Han Kurt
-10. Ufuk Yılmaz
-11. Ömer Faruk Toptaş
+1. Mehmet Altay İnce
+2. Emirhan Saraç
+3. İlker Özkan
+4. Mete Han Kurt
+5. Ufuk Yılmaz
+6. Ömer Faruk Toptaş
 
 ## **Agenda**
 1. Get to know each other better.
