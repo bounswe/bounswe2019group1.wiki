@@ -12,7 +12,7 @@
 5. Ufuk Yılmaz
 6. Ömer Faruk Toptaş
 7. Abdullah Coşkun
-8.
+8. Ceren Dardağan
 
 ## **Agenda**
 1. 
