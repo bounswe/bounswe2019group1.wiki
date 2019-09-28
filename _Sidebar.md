@@ -10,6 +10,7 @@
 * [Ömer Faruk Toptaş](https://github.com/bounswe/bounswe2019group1/wiki/Omer-Faruk-Toptas)<br/>
 * [İlker Özkan](https://github.com/bounswe/bounswe2019group1/wiki/%C4%B0lker-%C3%96zkan)<br/>
 * [Eray Kurtuluş](https://github.com/bounswe/bounswe2019group1/wiki/Eray-Kurtulus)<br/>
+* [~~Emre Hoşer~~](https://github.com/bounswe/bounswe2019group1/wiki/%C4%B0lker-%C3%96zkan)<br/>
 ## 📝  CmpE 451
 * [Meeting #1 (25.09.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1-25.09.2019) 
 ## 📝  CmpE 352 
