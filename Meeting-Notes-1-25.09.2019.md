@@ -17,7 +17,7 @@
 ## **Agenda**
 1. Greeting newcomers and getting know everyone better.
 1. Determine action items and create an action list.
-2. Decide who will do what. e.g backend, frontend, android, editing ReadMe and wiki page etc.
+2. Decide who will do for what. e.g backend, frontend, android, editing ReadMe and wiki page etc.
 3. Prepare a new communication plan.
 
 ## **Meeting Notes**
