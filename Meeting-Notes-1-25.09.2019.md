@@ -34,7 +34,7 @@
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ | 
 |Update Wiki Homepage | Available ones | 29.09.2019 @23.59 |
-|Update github pages| Abdullah, Ceren | 29.09.2019 @23.59 | 
+|Update github pages (newcomers) | Abdullah, Ceren | 29.09.2019 @23.59 | 
 |Update Communication Plan | Emirhan | 29.09.2019 @23.59 |
 | | Everyone | 29.09.2019 @23.59 |
 |Create meeting notes #1 | Mete | 29.09.2019 @23.59 |
