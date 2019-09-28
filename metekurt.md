@@ -1,4 +1,4 @@
-I am a senior computer engineering student in Bogazici University. 
+I am a senior computer engineering student at Bogazici University. 
 
 <ul>
 <li><a href="https://www.linkedin.com/in/mete-kurt/" rel="nofollow">LinkedIn</a></li>
