@@ -1,17 +1,17 @@
 
 ##  🏠 [Home](https://github.com/bounswe/bounswe2019group1/wiki)
 ## 👨‍👧‍👦  Group Members 
-* [~~Omer Faruk Dogru~~](https://github.com/bounswe/bounswe2019group1/wiki/Omer-Faruk-Dogru)<br/>
+* [Emirhan Saraç (Communicator)](https://github.com/bounswe/bounswe2019group1/wiki/Emirhan-Sarac)<br/>
 * [Mete Han Kurt](https://github.com/bounswe/bounswe2019group1/wiki/metekurt)<br/>
 * [Irem Ustunboyacioglu](https://github.com/bounswe/bounswe2019group1/wiki/Irem-Ustunboyacioglu)<br/>
 * [Mehmet Altay Ince](https://github.com/bounswe/bounswe2019group1/wiki/Mehmet-Altay-Ince)<br/>
 * [Ufuk Yılmaz](https://github.com/bounswe/bounswe2019group1/wiki/Ufuk-Y%C4%B1lmaz)<br/>
-* [Emirhan Saraç (Communicator)](https://github.com/bounswe/bounswe2019group1/wiki/Emirhan-Sarac)<br/>
 * [Ömer Faruk Toptaş](https://github.com/bounswe/bounswe2019group1/wiki/Omer-Faruk-Toptas)<br/>
 * [İlker Özkan](https://github.com/bounswe/bounswe2019group1/wiki/%C4%B0lker-%C3%96zkan)<br/>
 * [Eray Kurtuluş](https://github.com/bounswe/bounswe2019group1/wiki/Eray-Kurtulus)<br/>
 * [Abdullah Coşkun]()<br/>
 * [Yağmur Ceren Dardağan]()<br/>
+* [~~Omer Faruk Dogru~~](https://github.com/bounswe/bounswe2019group1/wiki/Omer-Faruk-Dogru)<br/>
 * [~~Emre Hoşer~~](https://github.com/bounswe/bounswe2019group1/wiki/Emre-hoser)<br/>
 ## 📝  CmpE 451
 * [Meeting #1 (25.09.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1-25.09.2019) 
