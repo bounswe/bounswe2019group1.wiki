@@ -40,7 +40,3 @@ Our Project Plan is updated!! It can be found [here!!](https://github.com/bounsw
 1. [Meeting Notes 1 - 25.09.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1-25.09.2019)
 
 
-
-### **Customer Meetings**
-1. [Customer Meeting 1 - 22.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-1---22.02.2019)
-2. [Customer Meeting 2 - 26.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-2---26.02.2019)
