@@ -1,6 +1,8 @@
 ## **Welcome to the Khaji-it's wiki!**
 
-<img src="https://github.com/bounswe/bounswe2019group1/blob/master/resources/images/khajiit2.jpeg">
+<p align="center">
+  <img src="https://github.com/bounswe/bounswe2019group1/blob/master/resources/images/khajiit2.jpeg">
+</p>
 
 We are computer engineering students who take CMPE 451 Project Development in Software Engineering course at Bogazici University in Fall 2019. Our project is about Traders Platform.
 
