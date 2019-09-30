@@ -37,18 +37,7 @@ Our Project Plan is updated!! It can be found [here!!](https://github.com/bounsw
 ## Meeting Notes
 ### **Meetings**
 
-1. [Meeting Notes 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
-2. [Meeting Notes 2 - 20.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
-3. [Meeting Notes 3 - 27.02.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3---27.02.2019)
-4. [Meeting Notes 4 - 06.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-4---06.03.2019)
-5. [Meeting Notes 5 - 13.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5---13.03.2019)
-6. [Meeting Notes 6 - 21.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-6---21.03.2019)
-7. [Meeting Notes 7 - 27.03.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%237---(27.03.2019))
-8. [Meeting Notes 8 - 03.04.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%238---(03.04.2019))
-9. [Meeting Notes 9 - 11.04.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-9---(11.04.2019))
-10. [Meeting Notes 10 - 17.04.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%2310---(17.04.2019))
-11. [Meeting Notes 11 - 01.05.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%2311-(01.05.2019))
-12. [Meeting Notes 12 - 08.05.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-%2312-(08.05.2019))
+1. [Meeting Notes 1 - 25.09.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1-25.09.2019)
 
 
 
