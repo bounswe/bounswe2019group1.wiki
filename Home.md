@@ -16,7 +16,7 @@ Communication plan is updated, if you haven't seen yet click [here!!](https://gi
 Out of the thousands of GitHub repositories, here are some of those that we like most: [Our Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
 
 ## Meeting Notes
-### **Meetings**
+### ** CmpeE 451 Meetings**
 
 1. [Meeting Notes 1 - 25.09.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1-25.09.2019)
 
