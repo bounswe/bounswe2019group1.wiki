@@ -1,4 +1,4 @@
-## **Welcome to the BounSWE2019 Group1 wiki!**
+## **Welcome to the Khaji-it's wiki!**
 
 ![logo](https://github.com/bounswe/bounswe2019group1/blob/master/resources/images/khajiit.jpeg)
 
