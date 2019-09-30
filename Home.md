@@ -2,7 +2,7 @@
 
 ![logo](https://github.com/bounswe/bounswe2019group1/blob/master/resources/images/khajiit.jpeg)
 
-We are computer engineering students who take CMPE 352 Fundamentals of Software Engineering course at Bogazici University in Spring 2019. Our project is about Traders Platform.
+We are computer engineering students who take CMPE 451 Project Development in Software Engineering course at Bogazici University in Fall 2019. Our project is about Traders Platform.
 
 
 
