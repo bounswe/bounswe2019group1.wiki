@@ -14,6 +14,12 @@ Communication plan is updated, if you haven't seen yet click [here!!](https://gi
 ### **Research**
 
 Out of the thousands of GitHub repositories, here are some of those that we like most: [Our Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
+
+## Meeting Notes
+### **Meetings**
+
+1. [Meeting Notes 1 - 25.09.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1-25.09.2019)
+
 ## Project
 
 ### **Project Requirements**
@@ -34,9 +40,6 @@ Our Project Plan is updated!! It can be found [here!!](https://github.com/bounsw
 * Milestone 1 can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1)
 * Milestone 2 can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-2)
 
-## Meeting Notes
-### **Meetings**
 
-1. [Meeting Notes 1 - 25.09.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1-25.09.2019)
 
 
