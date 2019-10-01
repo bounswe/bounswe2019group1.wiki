@@ -49,3 +49,4 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2019group1/wiki/Communication-Plan)<br/>
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group1/wiki/Favourite-Repositories)
 * [Resources](https://github.com/bounswe/bounswe2019group1/tree/master/resources)<br/>
+* [Skill/Interest Rankings for Candidate Web-Android Languages](https://github.com/bounswe/bounswe2019group1/wiki/Skill-and-Interest-Rankings-For-Candidate-Backend---Frontend---Android-Languages)<br/>
