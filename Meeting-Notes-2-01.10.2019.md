@@ -20,7 +20,10 @@
 
 
 ## **Meeting Notes**
-1. 
+1. Two types of users will be created and their fields will be determined in Backend.
+2. Login, registration and profile pages will be prepared in Frontend.
+3. A github page will open for database fields, and anyone will be able to add the fields.
+4.
 
 
 ## **Action List** 
