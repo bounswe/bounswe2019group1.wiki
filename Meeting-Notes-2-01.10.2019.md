@@ -16,7 +16,10 @@
 9. Eray Kurtuluş
 
 ## **Agenda**
-1. 
+1. Talking about the project plan and discussing the general progress of the group.
+2. Discussing about database table fields for authentication.
+3. Deciding languages and frameworks for backend, frontend and android.
+
 
 
 ## **Meeting Notes**
