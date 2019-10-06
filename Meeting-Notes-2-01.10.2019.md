@@ -32,9 +32,9 @@
 ## **Action List** 
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ | 
-| | | 06.10.2019 @23.59 |
-| | | 06.10.2019 @23.59 |
-| | | 06.10.2019 @23.59 |
+| Profile Page in Frontend | Altay | 06.10.2019 @23.59 |
+| Register Page in Frontend | Mete | 06.10.2019 @23.59 |
+| Login Page in Frontend | Ufuk | 06.10.2019 @23.59 |
 |Create meeting notes #2 | Mete | 06.10.2019 @23.59 |
 
 
