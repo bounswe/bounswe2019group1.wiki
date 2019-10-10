@@ -21,7 +21,9 @@ Out of the thousands of GitHub repositories, here are some of those that we like
 ### **CmpE 451 Meetings**
 
 1. [Meeting Notes 1 - 25.09.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1-25.09.2019)
-1. [Meeting Notes 2 - 01.10.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2-01.10.2019)
+2. [Meeting Notes 2 - 01.10.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2-01.10.2019)
+3. [Meeting Notes 3 - 08.10.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3-08.10.2019)
+
 
 ## Project
 
