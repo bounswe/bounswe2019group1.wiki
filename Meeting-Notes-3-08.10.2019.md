@@ -2,7 +2,7 @@
 
     Date: 8 October 2019
     Time: 16.00 - 17.00
-    Location: BM A5 
+    Location: BM A3 
 
 ## **Attendees**
 1. Mehmet Altay İnce
