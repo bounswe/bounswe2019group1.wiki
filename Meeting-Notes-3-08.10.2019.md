@@ -16,7 +16,8 @@
 
 
 ## **Agenda**
-1. 
+1. Updates on the project plan
+2. Updates on login, register and profile pages
 
 
 
