@@ -18,6 +18,8 @@
 ## **Agenda**
 1. Updates on the project plan
 2. Updates on login, register and profile pages
+3. Talking about the plans we have in the next few weeks.
+
 
 
 
