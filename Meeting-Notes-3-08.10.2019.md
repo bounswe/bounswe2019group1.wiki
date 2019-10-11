@@ -25,7 +25,13 @@
 
 
 ## **Meeting Notes**
-1. 
+1. We decided that necessary changes will be made after mockups are reviewed.
+2. It is decided that a Forgot Password page will be created in frontend.
+3. We decided that users will login with their google accounts.
+4. It is decided to enter the location information by marking it on the map.
+5. We decided to document about usage of post and get requests.
+6. Login, Register and ForgotPassword pages will be completed functionally.
+
 
 
 ## **Action List** 
