@@ -37,7 +37,9 @@
 ## **Action List** 
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
-| | | 13.10.2019 @23.59 |
+| Update the project plan of Frontend |Mete, Altay, Ufuk | 13.10.2019 @23.59 |
+| Update the project plan of Backend | Abdullah, İrem, Ömer, İlker | 13.10.2019 @23.59 |
+| Update the project plan of Android |Ceren, Emirhan, Eray | 13.10.2019 @23.59 |
 |Create meeting notes #3 | Mete | 13.10.2019 @23.59 |
 
 
