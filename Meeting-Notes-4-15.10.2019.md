@@ -17,9 +17,9 @@
 
 
 ## **Agenda**
-1. Updates on the project plan
-2. Updates on login, register and profile pages
-3. Talking about the plans we have in the first milestone.
+1. Talking about the tasks of the backend, frontend and android teams.
+2. Talking about the plans we have in the first milestone.
+3. Discussion about UI design for web and mobile synchronously.
 
 
 
