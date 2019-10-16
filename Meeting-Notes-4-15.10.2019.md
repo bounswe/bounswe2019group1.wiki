@@ -39,7 +39,7 @@
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
 |Manage the connection between frontend and backend|Ufuk| 20.10.2019 @23.59 |
-|Input validation in signup and login page for frontend |Ufuk| 20.10.2019 @23.59 |
+|Input validation in signup and login pages for frontend |Ufuk| 20.10.2019 @23.59 |
 |Create and modify Profile Page for frontend |Mete| 20.10.2019 @23.59 |
 |Create and modify Home Page for frontend| Altay | 20.10.2019 @23.59 |
 |Create meeting notes #4 | Mete | 20.10.2019 @23.59 |
