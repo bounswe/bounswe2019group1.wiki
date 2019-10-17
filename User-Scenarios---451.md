@@ -15,18 +15,18 @@ Arda is a new graduated economist at Accenture. In addition to his business, he 
 ### Scenario
 Arda enters the site for the first time and admires the design. He wants to have a quick look at the content, follow the experienced economists, but needs to create an account. Thanks to the easy-to-use homepage, he can go to the registration screen and when he enters the required information, he notices that the user type is basic and trading user, but since he is new to the platform, he prefers to be the basic user first and registers in seconds. After the registration, click the login tab to go to the login screen. He tries to log in quickly by entering his email and password to see the content, but he notices that he entered the password incorrectly and tries again carefully. And he is now successfully logged in and redirected to the profile page. On the profile page he can change his avatar, edit his portfolios and see the articles he follows or likes.
 ###  Acceptance Criteria
-* 1.1.1.1. Sign Up
+* **1.1.1.1. Sign Up**
 * 1.1.1.1.1.1. Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
 * 1.1.1.1.1.1.1. Usernames and e-mail addresses shall be unique.
 * 1.1.1.1.1.1.2. User passwords shall be in the specified form.
 * 1.1.1.1.1.1.3. User location shall be specified via Google Maps.
 
-* 1.1.1.2. Sign In
+* **1.1.1.2. Sign In**
 * 1.1.1.2.1. Users shall sign in by providing their username and password.
 * 1.1.1.2.2. Users shall sign in via their Google account.
 * 1.1.1.4.1.1. Users with a private profile shall be followed in order to see the content of the private user.
 
-* 1.1.1.4. Profile
+* **1.1.1.4. Profile**
 * 1.1.1.4.2. Users shall have at least one portfolio.
 * 1.1.1.4.2.1. Users shall be able to rename their portfolio.
 * 1.1.1.4.2.2. Users shall be able to add any trading equipment to their portfolio.
