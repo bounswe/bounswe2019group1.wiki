@@ -4,7 +4,7 @@
 * Arda Sayar
 * 23 years old
 * Lives in İstanbul
-* Graduated from Boğaziçi University,department of Economics..
+* Graduated from Boğaziçi University, Department of Economics..
 ### Goals
 * To follow people known to be successful in the economy.
 * To learn most recently used trading equipment.
