@@ -22,9 +22,8 @@ Arda enters the site for the first time and admires the design. He wants to have
     * 1.1.1.1.1.1.3. User location shall be specified via Google Maps.
 
 * **1.1.1.2. Sign In**
-  * 1.1.1.2.1. Users shall sign in by providing their username and password.
+  * 1.1.1.2.1. Users shall sign in by providing their email and password.
   * 1.1.1.2.2. Users shall sign in via their Google account.
-  * 1.1.1.4.1.1. Users with a private profile shall be followed in order to see the content of the private user.
 
 * **1.1.1.4. Profile**
   * 1.1.1.4.2. Users shall have at least one portfolio.
