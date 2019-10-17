@@ -17,17 +17,17 @@ Arda enters the site for the first time and admires the design. He wants to have
 ###  Acceptance Criteria
 * **1.1.1.1. Sign Up**
   * 1.1.1.1.1.1. Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
-  * 1.1.1.1.1.1.1. Usernames and e-mail addresses shall be unique.
-  * 1.1.1.1.1.1.2. User passwords shall be in the specified form.
-  * 1.1.1.1.1.1.3. User location shall be specified via Google Maps.
+    * 1.1.1.1.1.1.1. Usernames and e-mail addresses shall be unique.
+    * 1.1.1.1.1.1.2. User passwords shall be in the specified form.
+    * 1.1.1.1.1.1.3. User location shall be specified via Google Maps.
 
 * **1.1.1.2. Sign In**
-* 1.1.1.2.1. Users shall sign in by providing their username and password.
-* 1.1.1.2.2. Users shall sign in via their Google account.
-* 1.1.1.4.1.1. Users with a private profile shall be followed in order to see the content of the private user.
+  * 1.1.1.2.1. Users shall sign in by providing their username and password.
+  * 1.1.1.2.2. Users shall sign in via their Google account.
+  * 1.1.1.4.1.1. Users with a private profile shall be followed in order to see the content of the private user.
 
 * **1.1.1.4. Profile**
-* 1.1.1.4.2. Users shall have at least one portfolio.
-* 1.1.1.4.2.1. Users shall be able to rename their portfolio.
-* 1.1.1.4.2.2. Users shall be able to add any trading equipment to their portfolio.
-* 1.1.1.4.3. Users each prediction success rate should be visible on their profile page.
+  * 1.1.1.4.2. Users shall have at least one portfolio.
+    * 1.1.1.4.2.1. Users shall be able to rename their portfolio.
+    * 1.1.1.4.2.2. Users shall be able to add any trading equipment to their portfolio.
+  * 1.1.1.4.3. Users each prediction success rate should be visible on their profile page.
