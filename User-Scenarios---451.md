@@ -4,6 +4,8 @@
 * Arda Sayar
 * 23 years old
 * Lives in İstanbul
+* IBAN: TR560006200000012990022604
+* TC: 82138333922
 * Graduated from Boğaziçi University, Department of Economics.
 ### Goals
 * To follow people known to be successful in the economy.
