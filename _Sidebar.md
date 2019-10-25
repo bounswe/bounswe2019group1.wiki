@@ -18,6 +18,7 @@
 * [Meeting #2 (01.10.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2-01.10.2019)
 * [Meeting #3 (08.10.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3-08.10.2019)
 * [Meeting #4 (15.10.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-4-15.10.2019)
+* [Meeting #5 (23.10.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5-23.10.2019)
 ## 📝  CmpE 352 
 * [Meeting #1 (14.02.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
 * [Meeting #2 (20.02.2019)  ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
