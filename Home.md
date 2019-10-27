@@ -45,8 +45,7 @@ Requirements of our project is [here!!](https://github.com/bounswe/bounswe2019gr
 ### Project Plan
 Our Project Plan is updated!! It can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Project_Plan)
 ### Milestone Reports
-* Milestone 1 can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1)
-* Milestone 2 can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-2)
+* Milestone 1 can be found [here!!](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1-451)
 
 
 
