@@ -24,7 +24,8 @@ Out of the thousands of GitHub repositories, here are some of those that we like
 2. [Meeting Notes 2 - 01.10.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2-01.10.2019)
 3. [Meeting Notes 3 - 08.10.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-3-08.10.2019)
 4. [Meeting Notes 4 - 15.10.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-4-15.10.2019)
-4. [Meeting Notes 5 - 23.10.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5-23.10.2019)
+5. [Meeting Notes 5 - 23.10.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-5-23.10.2019)
+6. [Meeting Notes 6 - 08.11.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-6-05.11.2019)
 
 
 
