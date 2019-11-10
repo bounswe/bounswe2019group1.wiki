@@ -26,7 +26,7 @@
 
 ## **Meeting Notes**
 1. It was decided to find a suitable api for trader platform.
-2.
+2. 
 3.
 4.
 
