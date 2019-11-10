@@ -26,7 +26,7 @@
 
 ## **Meeting Notes**
 1. It was decided to find a suitable api for trader platform.
-2. 
+2. It was decided to include the current exchange rate information on the home page.
 3.
 4.
 
