@@ -26,12 +26,19 @@
 
 ## **Meeting Notes**
 1. 
+2.
+3.
+4.
 
 
 ## **Action List** 
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
-||| @22.00 |
-|| | @23.59 |
+|Search for API | Everyone | 10.11.2019 @23.59 |
+|Modification of Home Page | Ufuk | 10.11.2019 @23.59 |
+|Update the profile page | Ufuk, Mete | 10.11.2019 @23.59 |
+|Adding search bar to header | Mete | 10.11.2019 @23.59 |
+|Implement login with Google account| Altay Ince |10.11.2019 @23.59 |
+|Create meeting notes #6 | Mete | 10.11.2019 @23.59 |
 
 
