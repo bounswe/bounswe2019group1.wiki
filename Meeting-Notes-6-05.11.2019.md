@@ -28,13 +28,13 @@
 2. It was decided to include the current exchange rate information on the home page.
 3. Functionalization of portfolio page discussed.
 4. It was discussed that adding avatar on profile page will be functional.
-5.
-6.
+
 
 
 ## **Action List** 
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
+|Crypto currency, Stock price API connection with backend| Abdullah | 10.11.2019 @23.59 |
 |Search for API | Everyone | 10.11.2019 @23.59 |
 |Modification of Home Page | Ufuk | 10.11.2019 @23.59 |
 |Update the profile page | Ufuk, Mete | 10.11.2019 @23.59 |
