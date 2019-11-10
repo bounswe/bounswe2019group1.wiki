@@ -19,9 +19,8 @@
 1. Talking about the responses coming from the backend.
 2. Discussion about the user fields, differences of the fields of trader and normal user.
 3. Talked about the problems while registering users from android.
-4. Talked about how to create the milestone report.
-5. Talked about which public APIs we will use and why.
-6. Discussed about the differences of public and private users.
+4. Talked about which public APIs we will use and why.
+5. Discussed about the differences of public and private users.
 
 
 ## **Meeting Notes**
