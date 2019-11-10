@@ -27,8 +27,9 @@
 ## **Meeting Notes**
 1. It was decided to find a suitable api for trader platform.
 2. It was decided to include the current exchange rate information on the home page.
-3.
-4.
+3. Functionalization of portfolio page discussed.
+4. It was discussed that adding avatar on profile page will be functional.
+5.
 
 
 ## **Action List** 
