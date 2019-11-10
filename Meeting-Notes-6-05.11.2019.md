@@ -29,6 +29,7 @@
 3. Functionalization of portfolio page discussed.
 4. It was discussed that adding avatar on profile page will be functional.
 5.
+6.
 
 
 ## **Action List** 
