@@ -196,7 +196,7 @@
    * **2.4.4.** Your Choices 
 
 ### 2.5. Security
-   * **2.5.1.** Users shall be forced to change their passwords 6 months after registration or the latest password change.
-   * **2.5.2.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name or his birthday.
+   * **2.5.1.** Users shall be forced to change their passwords with a different one from last three passwords 6 months after registration or the latest password change.
+   * **2.5.2.** Users shall be prevented to construct his/her password containing at least 4 sequential characters of well-known public pieces of information which are his user-name and his email.
 
  
