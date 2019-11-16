@@ -36,8 +36,8 @@
        * **1.1.1.1. Sign Up**
 
            * **1.1.1.1.1.** Users shall sign up by following below steps.
-               * **1.1.1.1.1.1.** Users shall sign up by providing their username, password, name, surname, e-mail address, and location.
-                   * **1.1.1.1.1.1.1.** Usernames and e-mail addresses shall be unique.
+               * **1.1.1.1.1.1.** Users shall sign up by providing their e-mail address, password, name, surname and location.
+                   * **1.1.1.1.1.1.1.** E-mail addresses shall be unique.
                    * **1.1.1.1.1.1.2.** User passwords shall be in the specified form.
                    * **1.1.1.1.1.1.3.** User location shall be specified via Google Maps.
                * **1.1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-mail address.
@@ -45,7 +45,7 @@
 
        * **1.1.1.2. Sign In**
 
-           * **1.1.1.2.1.** Users shall sign in by providing their username and password.
+           * **1.1.1.2.1.** Users shall sign in by providing their e-mail address and password.
            * **1.1.1.2.2.** Users shall sign in via their Google account.
 
        * **1.1.1.3. Password Change**
