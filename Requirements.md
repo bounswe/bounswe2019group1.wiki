@@ -100,8 +100,8 @@
 
    * **1.2.2. Notification**
 
-       * **1.2.2.1.** The system shall be able to notice if there is a private message from other users.
-       * **1.2.2.2.** The system shall be able to notify about following trading equipment.
+       * **1.2.2.1.** The system shall be able to send notification to the user if there is a private message from other users.
+       * **1.2.2.2.** The system shall be able to send notification to the user about following trading equipment.
        * **1.2.2.3.** The system shall be able to recommend articles and trading equipment to users based on their history.
 
    * **1.2.3. Interface**
