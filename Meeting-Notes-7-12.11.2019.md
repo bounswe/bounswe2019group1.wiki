@@ -35,12 +35,12 @@
 ## **Action List** 
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
-|Crypto currency, Stock price API connection with backend| Abdullah | 10.11.2019 @23.59 |
-|Search for API | Everyone | 17.11.2019 @23.59 |
+|Update dates of the project plan | İrem | 17.11.2019 @23.59 |
+|Review and modify the requirements | Emirhan | 17.11.2019 @23.59 |
 |Modification of Home Page | Ufuk | 17.11.2019 @23.59 |
-|Update the profile page | Ufuk, Mete | 17.11.2019 @23.59 |
-|Adding search bar to header | Mete | 17.11.2019 @23.59 |
-|Implement login with Google account| Altay Ince |17.11.2019 @23.59 |
+|Create and modify Event and Equipment pages in Frontend| Ufuk, Mete, Altay | 17.11.2019 @23.59 |
+|| | 17.11.2019 @23.59 |
+|| |17.11.2019 @23.59 |
 |Create meeting notes #7 | Mete | 17.11.2019 @23.59 |
 
 
