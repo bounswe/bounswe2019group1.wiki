@@ -51,7 +51,7 @@
        * **1.1.1.3. Password Change**
           * **1.1.1.3.1.** Reset Password
               * **1.1.1.3.1.1.** Users shall be able to reset their password by requesting "Reset Password" operation at profile page.
-              * **1.1.1.3.1.2.** Users should provide old password and new password they desire while logged in.
+              * **1.1.1.3.1.2.** Users should provide old password and new password they desire, when they want to reset their password
           * **1.1.1.3.2.** Forget Password
               * **1.1.1.3.2.1.** Users shall be able to request "Forget Password?" operation when users forget their password at sign in page.
               * **1.1.1.3.2.2.** Users should provide e-mail address.
