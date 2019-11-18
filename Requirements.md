@@ -81,18 +81,21 @@
                * **1.1.1.5.9.1.** Users shall be able to set alerts for above or below of specific value on the trading equipments.
                * **1.1.1.5.9.2.** Users shall be able to set alerts for increase or decrease of specific change on the trading equipment.
            * **1.1.1.5.10.** Users shall be able to see their search history.
+           * **1.1.1.5.11.** Users shall be able to send private private message to other users.
 
    * **1.1.2. Basic Users**
        * **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
    * **1.1.3. Trading Users**
        * **1.1.3.1.** Trading users should be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made.
        * **1.1.3.2.** Trading users shall have "My Investment" section where they can invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
-       * **1.1.3.3.** Trading users shall provide financial services corporation name and regarding IBAN number, name and surname of card owner, expiration date of the credit card and CCV number while signing up.
+       * **1.1.3.3.** Trading users shall provide financial services corporation name and regarding IBAN number while signing up.
    * **1.1.4. Guests**
        * **1.1.4.1** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
        * **1.1.4.2.** Guests shall be able to search, which includes semantic searching, for users and trading equipment. 
    * **1.1.5. Administrators**
        * **1.1.5.1.** Admins shall be able to ban users for inconvenient behaviors.
+       * **1.1.5.2.** Admins shall be able to delete inconvenient comments and articles.
+
 ### 1.2. System Requirements
 
    * **1.2.1. Transaction**
@@ -103,7 +106,7 @@
 
        * **1.2.2.1.** The system shall be able to send notification to the user if there is a private message from other users.
        * **1.2.2.2.** The system shall be able to send notification to the user about following trading equipment.
-       * **1.2.2.3.** The system shall be able to recommend articles and trading equipment to users based on their history.
+       * **1.2.2.3.** The system shall be able to recommend articles and trading equipment to users based on their search history.
 
    * **1.2.3. Interface**
 
@@ -126,43 +129,43 @@
 
        * **1.2.5.1.** The system shall support trading equipment as follow.
            * **1.2.5.1.1.** Trade Indices
-             * **1.2.5.1.1.1** Nasdaq 100
-             * **1.2.5.1.1.2** Dow 30
-             * **1.2.5.1.1.3** SmallCap 2000
+             * **1.2.5.1.1.1.** Nasdaq 100
+             * **1.2.5.1.1.2.** Dow 30
+             * **1.2.5.1.1.3.** SmallCap 2000
 
            * **1.2.5.1.2.** Stocks
-             * **1.2.5.1.2.1** General Motors (GM)
-             * **1.2.5.1.2.2** Google (GOOG)
-             * **1.2.5.1.2.3** Apple (AAPL)
+             * **1.2.5.1.2.1.** General Motors (GM)
+             * **1.2.5.1.2.2.** Google (GOOG)
+             * **1.2.5.1.2.3.** Apple (AAPL)
 
            * **1.2.5.1.3.** ETFs
-             * **1.2.5.1.3.1** SPDR S&P 500 (SPY) 
-             * **1.2.5.1.3.2** iShares Russell 200 (IWM)
-             * **1.2.5.1.3.3** Invesco QQQ (QQQ)
+             * **1.2.5.1.3.1.** SPDR S&P 500 (SPY) 
+             * **1.2.5.1.3.2.** iShares Russell 200 (IWM)
+             * **1.2.5.1.3.3.** Invesco QQQ (QQQ)
 
            * **1.2.5.1.4.** Commodities
-             * **1.2.5.1.4.1** Gold
-             * **1.2.5.1.4.2** Silver
-             * **1.2.5.1.4.3** Copper
+             * **1.2.5.1.4.1.** Gold
+             * **1.2.5.1.4.2.** Silver
+             * **1.2.5.1.4.3.** Copper
 
-           * **1.2.5.1.5.** Currencies
-               * **1.2.5.1.5.1.** System shall support most common currencies.
+           * **1.2.5.1.5.** Parities
+               * **1.2.5.1.5.1.** System shall support most traded currencies.
                * **1.2.5.1.5.2.** System shall have exchange rates for existing currencies.
                * **1.2.5.1.5.3.** System shall have currency converter tool.
                * **1.2.5.1.5.4.** Examples :
-                  * **1.2.5.1.5.4.1** Pound
-                  * **1.2.5.1.5.4.2** Euro
-                  * **1.2.5.1.5.4.3** Dollar
+                  * **1.2.5.1.5.4.1.** Pound
+                  * **1.2.5.1.5.4.2.** Euro
+                  * **1.2.5.1.5.4.3.** Dollar
 
            * **1.2.5.1.6.** Bonds
-             * **1.2.5.1.6.1** Municipal Bond Mutual Funds
-             * **1.2.5.1.6.2** International Bond Mutual Funds
-             * **1.2.5.1.6.3** Investment Grade Corporate Bond Mutual Funds
+             * **1.2.5.1.6.1.** Municipal Bond Mutual Funds
+             * **1.2.5.1.6.2.** International Bond Mutual Funds
+             * **1.2.5.1.6.3.** Investment Grade Corporate Bond Mutual Funds
 
            * **1.2.5.1.7.** Cryptocurrencies
-             * **1.2.5.1.7.1** Bitcoin
-             * **1.2.5.1.7.2** Litecoin
-             * **1.2.5.1.7.3** Etherium
+             * **1.2.5.1.7.1.** Bitcoin
+             * **1.2.5.1.7.2.** Litecoin
+             * **1.2.5.1.7.3.** Etherium
 
        * **1.2.5.2.** Each trading equipment should include many functionalities as follow.
            * **1.2.5.2.1.** The previous close
@@ -183,6 +186,7 @@
    * **2.1.3.** The application shall be available in English. 
    * **2.1.4.** The system should be able to continue operating properly in the event of the failure.
    * **2.1.5.** The number of system failures shall happen at most once in a year.
+   * **2.1.6.** The application shall support Chromo, Safari, Firefox, Internet Explorer browsers.
 ### 2.2. Annotations
    * **2.2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
    * **2.2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be annotated by users.
@@ -193,8 +197,7 @@
 ### 2.4. Privacy
    * **2.4.1.** Personal data of users cannot be used explicit consent.
    * **2.4.2.** Processing personal data like location shall be asked for permission.
-   * **2.4.3.** How Information About You is Shared
-   * **2.4.4.** Your Choices 
+   * **2.4.3.** GDPR and KVKK regulations will be ensured. 
 
 ### 2.5. Security
    * **2.5.1.** Users shall be forced to change their passwords with a different one from last three passwords 6 months after registration or the latest password change.
