@@ -3,6 +3,7 @@
 * **Article:** Documents for users of traders platform about trading that helping users to reach knowledge and share with other users.
 * **Basic user:** Registered user authorized to write comments and articles.<br/>
 * **Comment:** Basic and traders users' ideas about relevant investment or the stock market. <br/>
+* **Common User:** The user type which corresponds to both Basic and Trader  <br/>
 * **Economic Event:** Important economic developments such as Fed Interest Rate, GDP of countries, ECB Interest Rate, and more. <br/>
 * **Events:** News or happenings about stock, economy and trade.
 * **Follow:** An act using for a user can reach others article, investments, comments and share their owns with others.
