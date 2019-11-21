@@ -44,5 +44,17 @@
 | ------ | ----- | ------ |
 |Update dates of the project plan | İrem | 24.11.2019 @23.59 |
 |Create meeting notes #8 | Ömer | 21.11.2019 @23.59 |
-|Update dates of the project plan | İrem | 24.11.2019 @23.59 |
-|Update dates of the project plan | İrem | 24.11.2019 @23.59 |
+|Issues about the wallet feature will be clearified | Emirhan | 22.11.2019 @23.59 |
+|Like dislike feature will be added to articles | İrem | 24.11.2019 @23.59 |
+|Comment feature will be added to trading equipments | Abdullah | 24.11.2019 @23.59 |
+|Comment feature will be added to articles | İrem | 24.11.2019 @23.59 |
+|Prediction feature will be added to trading equipments | Abdullah | 24.11.2019 @23.59 |
+|Two basic and two trader user will be created | Everybody | 24.11.2019 @23.59 |
+|Username will be deleted from the frontend | Ufuk | 24.11.2019 @23.59 |
+|Event api will be completed | Ömer | 24.11.2019 @23.59 |
+|Favorite event feature will be added | Ömer | 24.11.2019 @23.59 |
+|Notification feature will be completed | Abdullah | 24.11.2019 @23.59 |
+|Upgrade, downgrade between user types feature will be added | Abdullah | 24.11.2019 @23.59 |
+|Forgot password feature will be completed in backend | Abdullah | 24.11.2019 @23.59 |
+|Email verification will implemented | Abdullah | 24.11.2019 @23.59 |
+|Location will be added to android | Eray | 24.11.2019 @23.59 |
