@@ -22,6 +22,8 @@
 * [Meeting #6 (05.11.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-6-05.11.2019)
 * [Meeting #7 (12.11.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-7-12.11.2019)
 * [Meeting #8 (20.11.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-8-20.11.2019)
+* [Frontend Meeting (24.11.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Frontend-Meeting-Notes-24.11.2019)
+
 ## 📝  CmpE 352 
 * [Meeting #1 (14.02.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
 * [Meeting #2 (20.02.2019)  ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
