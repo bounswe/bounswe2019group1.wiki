@@ -19,15 +19,15 @@
 5. Talk about the wallet feature.
 
 ## **Meeting Notes**
-1.Comment feature will be added to articles.
-2.Wallets feature will be added to Profile page.
-3.Favorite event feature will be added to events at profile.
-4.Like and dislike feature will be added to articles.
-5.The issue between the create article page and the backend will be fixed.
-6.New users will be created to fill the user database.
-7.Event api should be finished before milestone.
-8.It is determined that scenarios should be prepared asap. 
-9.Implementation of search feature should be finished.
+1. Comment feature will be added to articles.
+2. Wallets feature will be added to Profile page.
+3. Favorite event feature will be added to events at profile.
+4. Like and dislike feature will be added to articles.
+5. The issue between the create article page and the backend will be fixed.
+6. New users will be created to fill the user database.
+7. Event api should be finished before milestone.
+8. It is determined that scenarios should be prepared asap. 
+9. Implementation of search feature should be finished.
 
 
 ## **Action List** 
