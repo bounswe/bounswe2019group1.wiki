@@ -33,7 +33,7 @@ Arda enters the website for the first time and admires the design. He wants to h
            * **1.1.1.2.1.** Users shall sign in by providing their e-mail address and password.
            * **1.1.1.2.2.** Users shall sign in via their Google account.
 
-       * **1.1.1.3. Reset Password **
+       * **1.1.1.3. Reset Password**
           * **1.1.1.3.1.** Reset Password
               * **1.1.1.3.1.2.** Users should provide old password and new password they desire, when they want to reset their password
 ### 1.2. System Requirements
