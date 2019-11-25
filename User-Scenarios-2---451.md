@@ -104,6 +104,7 @@ Arda enters the website for the first time and admires the design. He wants to h
            * **1.2.4.1.6.** Trading equipments and its comments
            * **1.2.4.1.7.** Events
            * **1.2.4.1.8.** Users' personal informations
+
  * **1.2.6. Search Mechanism**
       * **1.2.6.1.** The system shall support search with keywords.
           * **1.2.6.1.1.** The system shall support searching for users, trading equipments, and economic events.
