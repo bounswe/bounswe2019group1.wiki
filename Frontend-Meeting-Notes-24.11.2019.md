@@ -34,5 +34,7 @@
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
 |Create Frontend meeting notes | Mete | 25.11.2019 @23.59 |
+|Modification of Edit profile page| Ufuk| 25.11.2019 @23.59 |
+|Implementation of search feature| Ufuk| 25.11.2019 @23.59 |
 |Comment feature will be added to articles | Altay| 24.11.2019 @23.59 |
 |Issues about the wallet feature will be clearified | Mete| 24.11.2019 @23.59 |
