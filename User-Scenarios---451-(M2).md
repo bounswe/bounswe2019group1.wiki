@@ -16,7 +16,27 @@ Arda is a new graduated economist at Accenture. In addition to his business, he 
 ### Scenario
 Arda enters the website for the first time and admires the design. He wants to have a quick look at the content, follow the experienced economists, but needs to create an account. Thanks to the easy-to-use homepage, he can go to the registration screen and be a member by entering the information one by one. When he enters the required information, he notices that the user type are basic and trading, but since he is new to the platform, he prefers to be the basic user first and registers in seconds. After the registration, click the login tab to go to the login screen. He tries to log in quickly by entering his email and password to see the content, but he notices that he entered the password incorrectly and tries again carefully. And he is now successfully logged in and redirected to the profile page. On the profile page he can see his avatar, portfolios and the articles he follows or likes.
 ###  Acceptance Criteria
+### 1.1. User Requirements
+   * **1.1.1. Common User Requirements**
+       * **1.1.1.1. Sign Up**
 
+           * **1.1.1.1.1.** Users shall sign up by following below steps.
+               * **1.1.1.1.1.1.** Users shall sign up by providing their e-mail address, password, name, surname and location.
+                   * **1.1.1.1.1.1.1.** E-mail addresses shall be unique.
+                   * **1.1.1.1.1.1.2.** User passwords shall be in the specified form.
+                   * **1.1.1.1.1.1.3.** User location shall be specified via Google Maps.
+               * **1.1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-mail address.
+           * **1.1.1.1.2.** Users shall sign up via their Google account.
+
+       * **1.1.1.2. Sign In**
+
+           * **1.1.1.2.1.** Users shall sign in by providing their e-mail address and password.
+           * **1.1.1.2.2.** Users shall sign in via their Google account.
+
+       * **1.1.1.3. Password Change**
+          * **1.1.1.3.1.** Reset Password
+              * **1.1.1.3.1.1.** Users shall be able to reset their password by requesting "Reset Password" operation at profile page.
+              * **1.1.1.3.1.2.** Users should provide old password and new password they desire, when they want to reset their password
  * **1.2.6. Search Mechanism**
       * **1.2.6.1.** The system shall support search with keywords.
           * **1.2.6.1.1.** The system shall support searching for users, trading equipments, and economic events.
