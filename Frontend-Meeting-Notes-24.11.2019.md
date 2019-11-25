@@ -7,7 +7,7 @@
 ## **Attendees**
 1. Altay İnce
 2. Ufuk Yılmaz
-3. Mete Han kurt
+3. Mete Han Kurt
 
 
 ## **Agenda**
