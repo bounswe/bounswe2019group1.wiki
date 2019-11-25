@@ -32,7 +32,3 @@ Arda enters the website for the first time and admires the design. He wants to h
     * 1.1.1.4.2.1. Users shall be able to rename their portfolio.
     * 1.1.1.4.2.2. Users shall be able to add any trading equipment to their portfolio.
   * 1.1.1.4.3. Users each prediction success rate should be visible on their profile page.
-
-# Backend
-
-# Android
