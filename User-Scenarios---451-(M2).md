@@ -36,7 +36,15 @@ Arda enters the website for the first time and admires the design. He wants to h
        * **1.1.1.3. Reset Password **
           * **1.1.1.3.1.** Reset Password
               * **1.1.1.3.1.2.** Users should provide old password and new password they desire, when they want to reset their password
+### 1.2. System Requirements
 
- * **1.2.6. Search Mechanism**
+   * **1.2.1. Transaction**
+
+       * **1.2.1.1.** The system shall support transaction from users' banking account to its account balance.
+   * **1.2.3. Interface**
+
+       * **1.2.3.1.** The system shall support Turkish characters.
+       * **1.2.3.2.** System interface language shall be English.
+   * **1.2.6. Search Mechanism**
       * **1.2.6.1.** The system shall support search with keywords.
           * **1.2.6.1.1.** The system shall support searching for users, trading equipments, and economic events.
