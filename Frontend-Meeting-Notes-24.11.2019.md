@@ -12,7 +12,7 @@
 
 ## **Agenda**
 
-1. Talk about how to complete the missing parts of our past plans.
+1. Talk about how to complete the missing parts of our project plan.
 2. Anything needs to be done before Milestone2 ?
 3. Decide scenarios
 4. Discussion on adding and updating some functionalities.
