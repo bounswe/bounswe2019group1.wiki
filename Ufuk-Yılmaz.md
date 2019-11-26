@@ -1,5 +1,5 @@
 ## About Me
-I am a third-year Computer Engineering student at Bogazici University and also working as a student assistant for CMPE 230. 
+I am a senior Computer Engineering student at Bogazici University.
 
 ## Programming Languages
 * Python
