@@ -29,7 +29,7 @@ Out of the thousands of GitHub repositories, here are some of those that we like
 7. [Meeting Notes 7 - 12.11.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-7-12.11.2019)
 8. [Meeting Notes 8 - 20.11.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-8-20.11.2019)
 9. [Frontend Meeting - 24.11.2019](https://github.com/bounswe/bounswe2019group1/wiki/Frontend-Meeting-Notes-24.11.2019)
-
+10.[Meeting Notes 9 - 27.11.2019](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-9-27.11.2019)
 
 
 
