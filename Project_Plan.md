@@ -3,11 +3,11 @@
 
 ### Spread Sheet
 
-![Spread Sheet](https://github.com/bounswe/bounswe2019group1/blob/master/resources/images/Project_Plan_SpreadSheet_G1_451.PNG)
+![Spread Sheet](https://github.com/bounswe/bounswe2019group1/blob/master/resources/images/Cmpe_451_Project_Plan_V2.jpg)
 
 ### Gantt Chart 
 
-![Gantt Chart](https://github.com/bounswe/bounswe2019group1/blob/master/resources/images/Project_Plan_Gantt_Chart_G1_451.PNG)
+![Gantt Chart](https://github.com/bounswe/bounswe2019group1/blob/master/resources/images/Cmpe_451_Project_Plan_GC_V2.jpg)
 ## Cmpe 352
 
 ### Spread Sheet
