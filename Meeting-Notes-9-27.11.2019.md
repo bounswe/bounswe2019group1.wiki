@@ -37,16 +37,16 @@
 |Executive summary for milestone report. | Emirhan | 30.11.2019 @23.59 |
 |Summary of personal effort. | Everybody | 30.11.2019 @23.59 |
 |List and status of deliverables.| İrem | 30.11.2019 @23.59 |
-|Eveluation of status of deliverables and impacts on the project. (Android) | Ceren | 30.11.2019 @23.59 |
-|Eveluation of status of deliverables and impacts on the project. (Frontend) | Ufuk | 30.11.2019 @23.59 |
-|Eveluation of status of deliverables and impacts on the project. (Backend) | Ömer | 30.11.2019 @23.59 |
+|Evaluation of status of deliverables and impacts on the project. (Android) | Ceren | 30.11.2019 @23.59 |
+|Evaluation of status of deliverables and impacts on the project. (Frontend) | Ufuk | 30.11.2019 @23.59 |
+|Evaluation of status of deliverables and impacts on the project. (Backend) | Ömer | 30.11.2019 @23.59 |
 |Communication plan. | Ömer | 30.11.2019 @23.59 |
 |Updated requirements will be added to milestone report. | Emirhan | 30.11.2019 @23.59 |
 |Updated project plan will be added to milestone report. | İrem | 30.11.2019 @23.59 |
 |API documentation will be added to milestone report. | Abdullah | 30.11.2019 @23.59 |
-|Eveluation of tools and managing the project. (Frontend) | Mete | 30.11.2019 @23.59 |
-|Eveluation of tools and managing the project. (Backend) | Abdullah | 30.11.2019 @23.59 |
-|Eveluation of tools and managing the project. (Android) | Eray | 30.11.2019 @23.59 |
+|Evaluation of tools and managing the project. (Frontend) | Mete | 30.11.2019 @23.59 |
+|Evaluation of tools and managing the project. (Backend) | Abdullah | 30.11.2019 @23.59 |
+|Evaluation of tools and managing the project. (Android) | Eray | 30.11.2019 @23.59 |
 |UI design will be added to milestone report. (Frontend) | Altay | 30.11.2019 @23.59 |
 |UI design will be added to milestone report. (Android) | Eray | 30.11.2019 @23.59 |
 |Scenarios will be added to milestone report. (Frontend) | Ufuk | 30.11.2019 @23.59 |
