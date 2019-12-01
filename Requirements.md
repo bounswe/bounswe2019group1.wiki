@@ -150,10 +150,10 @@
            * **1.2.5.1.5.** Parities
                * **1.2.5.1.5.1.** System shall support most traded currencies.
                * **1.2.5.1.5.2.** System shall have exchange rates for existing currencies.
-               * **1.2.5.1.5.4.** Examples :
-                  * **1.2.5.1.5.4.1.** Pound
-                  * **1.2.5.1.5.4.2.** Euro
-                  * **1.2.5.1.5.4.3.** Turkish Lira
+               * **1.2.5.1.5.3.** Examples :
+                  * **1.2.5.1.5.3.1.** Pound
+                  * **1.2.5.1.5.3.2.** Euro
+                  * **1.2.5.1.5.3.3.** Turkish Lira
 
            * **1.2.5.1.6.** Cryptocurrencies
              * **1.2.5.1.6.1.** Bitcoin
