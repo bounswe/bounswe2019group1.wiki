@@ -82,7 +82,10 @@
                * **1.1.1.5.9.2.** Users shall be able to set alerts for increase or decrease of specific change on the trading equipment.
            * **1.1.1.5.10.** Users shall be able to see their search history.
            * **1.1.1.5.11.** Users shall be able to send private private message to other users.
-
+           * **1.1.1.5.12.** Users shall be able to publish article.
+               * **1.1.1.5.12.1.** Users shall be able to write a comment to article.
+               * **1.1.1.5.12.2.** Users shall be able to like and dislike the articles. 
+       
    * **1.1.2. Basic Users**
        * **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
    * **1.1.3. Trading Users**
