@@ -129,9 +129,9 @@
 
        * **1.2.5.1.** The system shall support trading equipment as follow.
            * **1.2.5.1.1.** Trade Indices
-             * **1.2.5.1.1.1.** Nasdaq 100
-             * **1.2.5.1.1.2.** Dow 30
-             * **1.2.5.1.1.3.** SmallCap 2000
+             * **1.2.5.1.1.1.** DJI
+             * **1.2.5.1.1.2.** IXIC
+             * **1.2.5.1.1.3.** INX
 
            * **1.2.5.1.2.** Stocks
              * **1.2.5.1.2.1.** General Motors (GM)
@@ -146,23 +146,16 @@
            * **1.2.5.1.4.** Commodities
              * **1.2.5.1.4.1.** Gold
              * **1.2.5.1.4.2.** Silver
-             * **1.2.5.1.4.3.** Copper
 
            * **1.2.5.1.5.** Parities
                * **1.2.5.1.5.1.** System shall support most traded currencies.
                * **1.2.5.1.5.2.** System shall have exchange rates for existing currencies.
-               * **1.2.5.1.5.3.** System shall have currency converter tool.
                * **1.2.5.1.5.4.** Examples :
                   * **1.2.5.1.5.4.1.** Pound
                   * **1.2.5.1.5.4.2.** Euro
-                  * **1.2.5.1.5.4.3.** Dollar
+                  * **1.2.5.1.5.4.3.** Turkish Lira
 
-           * **1.2.5.1.6.** Bonds
-             * **1.2.5.1.6.1.** Municipal Bond Mutual Funds
-             * **1.2.5.1.6.2.** International Bond Mutual Funds
-             * **1.2.5.1.6.3.** Investment Grade Corporate Bond Mutual Funds
-
-           * **1.2.5.1.7.** Cryptocurrencies
+           * **1.2.5.1.6.** Cryptocurrencies
              * **1.2.5.1.7.1.** Bitcoin
              * **1.2.5.1.7.2.** Litecoin
              * **1.2.5.1.7.3.** Etherium
