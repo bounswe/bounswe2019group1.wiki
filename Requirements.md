@@ -140,8 +140,8 @@
 
            * **1.2.5.1.3.** ETFs
              * **1.2.5.1.3.1.** SPDR S&P 500 (SPY) 
-             * **1.2.5.1.3.2.** iShares Russell 200 (IWM)
-             * **1.2.5.1.3.3.** Invesco QQQ (QQQ)
+             * **1.2.5.1.3.2.** iShares Core S&P 500 (IVV)
+             * **1.2.5.1.3.3.** Vanguard Total (VTI)
 
            * **1.2.5.1.4.** Commodities
              * **1.2.5.1.4.1.** Gold
@@ -156,9 +156,9 @@
                   * **1.2.5.1.5.4.3.** Turkish Lira
 
            * **1.2.5.1.6.** Cryptocurrencies
-             * **1.2.5.1.7.1.** Bitcoin
-             * **1.2.5.1.7.2.** Litecoin
-             * **1.2.5.1.7.3.** Etherium
+             * **1.2.5.1.6.1.** Bitcoin
+             * **1.2.5.1.6.2.** Litecoin
+             * **1.2.5.1.6.3.** Etherium
 
        * **1.2.5.2.** Each trading equipment should include many functionalities as follow.
            * **1.2.5.2.1.** The previous close
