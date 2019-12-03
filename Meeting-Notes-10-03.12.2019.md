@@ -39,12 +39,8 @@
 | ------ | ----- | ------ |
 |Create meeting notes #10 | Ömer | 03.12.2019 @23.59 |
 |Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
-|Update the project plan. | İrem | 07.12.2019 @23.59 |
+|Implement the portfolio feature. | Backend, Frontend, Android | 07.12.2019 @23.59 |
+|Implement the set alert feature. | Backend, Frontend, Android | 07.12.2019 @23.59 |
+|Implement the prediction feature. | Backend, Frontend, Android | 07.12.2019 @23.59 |
+|Implement the manuel profit-loss calculation feature. | Backend, Frontend, Android | 07.12.2019 @23.59 |
+|Update the search feature. | Backend, Frontend, Android | 07.12.2019 @23.59 |
