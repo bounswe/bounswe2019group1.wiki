@@ -33,7 +33,7 @@
 ## **Action List** 
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
-|Create meeting notes #8 | Ömer | 28.11.2019 @23.59 |
+|Create meeting notes #9 | Ömer | 28.11.2019 @23.59 |
 |Executive summary for milestone report. | Emirhan | 30.11.2019 @23.59 |
 |Summary of personal effort. | Everybody | 30.11.2019 @23.59 |
 |List and status of deliverables.| İrem | 30.11.2019 @23.59 |
