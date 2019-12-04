@@ -50,11 +50,18 @@
 | ------ | ----- | ------ |
 |Create Android meeting notes | Ceren | 04.12.2019 @23.59 |
 |Enhancement on the profile page(adding custom profile picture).| Emirhan| 16.12.2019 @23.59 |
-|Create portfolio page and portfolio features.| Emirhan| 25.11.2019 @23.59 |
-|Create maual profit/loss page.| Emirhan| 25.11.2019 @23.59 |
-|Fix bugs on the wallet feature. | Emirhan| 24.11.2019 @23.59 |
-|Issues about the wallet feature will be fixed.| Mete| 24.11.2019 @23.59 |
-|Enhancement on the profile page(adding custom profile picture).| Emirhan| 16.12.2019 @23.59 |
-|Enhancement on the profile page(adding custom profile picture).| Emirhan| 16.12.2019 @23.59 |
-|Enhancement on the profile page(adding custom profile picture).| Emirhan| 16.12.2019 @23.59 |
-|Enhancement on the profile page(adding custom profile picture).| Emirhan| 16.12.2019 @23.59 |
+|Create portfolio page and portfolio features.| Emirhan| 16.12.2019 @23.59|
+|Create manual profit/loss page.| Emirhan| 16.12.2019 @23.59 |
+|Fix bugs on the wallet feature. | Emirhan| 16.12.2019 @23.59|
+|Add search history, search events and search articles on search page.| Emirhan| 16.12.2019 @23.59 |
+|Create Events page.| Ceren| 16.12.2019 @23.59 |
+|Enhancement on the article page(adding custom article picture).| Ceren| 16.12.2019 @23.59 |
+|Create generic comments layout to use in all the pages that contain comment.| Ceren| 16.12.2019 @23.59 |
+|Create predictions page on the profile page.| Ceren| 16.12.2019 @23.59 |
+|Create prediction feature.| Ceren| 16.12.2019 @23.59 |
+|Create trading history chart for each trading equipment.| Eray| 16.12.2019 @23.59 |
+|Set alert for above or below of specific value on the trading equipments.| Eray| 16.12.2019 @23.59 |
+|Set buy/sell order for above or below of specific value on the trading equipments.| Eray| 16.12.2019 @23.59 |
+|Implement notification feature for the following trading equipments .| Eray| 16.12.2019 @23.59 |
+|Implement following feature for the trading equipment.| Eray| 16.12.2019 @23.59 |
+
