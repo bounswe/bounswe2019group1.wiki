@@ -15,10 +15,9 @@
 
 ## **Agenda**
 1. We have discussed about the what portfolios should include.
-2. We have decided to remove private messaging feature.
-3. We have decided to remove commenting predictions feature.
-4. We have discussed about how we can implement the prediction function.
-5. We have decided that user shall be able to search not only users but also trading equipments,articles and events.
+2. We have decided to remove commenting predictions feature.
+3. We have discussed about how we can implement the prediction function.
+4. We have decided that user shall be able to search not only users but also trading equipments,articles and events.
 
 ## **Meeting Notes**
 1. Search by equipment and event will be implemented.
