@@ -26,7 +26,7 @@
 * [Meeting #9 (27.11.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-9-27.11.2019)
 * [Android Meeting (01.12.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Android-Meeting---01.12.2019)
 * [Meeting #10 (03.12.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-10-03.12.2019)
-
+* [Meeting #11 (10.12.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-11-10.12.2019)
 ## 📝  CmpE 352 
 * [Meeting #1 (14.02.2019) ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-1----14.02.2019)
 * [Meeting #2 (20.02.2019)  ](https://github.com/bounswe/bounswe2019group1/wiki/Meeting-Notes-2----20.02.2019)
