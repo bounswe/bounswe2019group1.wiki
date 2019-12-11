@@ -33,8 +33,6 @@
 ## **Action List** 
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
-|Implement the portfolio feature. | Backend, Frontend, Android | 15.12.2019 @23.59 |
-|Implement the set alert feature. | Backend, Frontend, Android | 15.12.2019 @23.59 |
 |Implement the prediction feature. | Backend, Frontend, Android | 15.12.2019 @23.59 |
 |Implement the manuel profit-loss calculation feature. | Backend, Frontend, Android | 15.12.2019 @23.59 |
 |Update the Transaction feature in frontend. | Ufuk| 15.12.2019 @23.59 |
