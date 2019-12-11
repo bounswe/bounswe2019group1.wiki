@@ -34,7 +34,7 @@
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
 |Implement the prediction feature. | Backend, Frontend, Android | 15.12.2019 @23.59 |
-|Implement the private/public following feature. | Backend, Frontend, Android | 15.12.2019 @23.59 |
+|Implement the private/public portfolio control. | Backend, Frontend, Android | 15.12.2019 @23.59 |
 |Implement the manuel profit-loss calculation feature. | Backend, Frontend, Android | 15.12.2019 @23.59 |
 |Update the Transaction feature in frontend. | Ufuk| 15.12.2019 @23.59 |
 |Update the Search feature in frontend. | Mete | 15.12.2019 @23.59 |
