@@ -69,3 +69,6 @@ After logging in, he wants to edit his profile information from the settings tab
           * **1.2.6.1.1.** The system shall support searching for users, trading equipments, and economic events.
           * **1.2.6.1.2.** The system shall support some semantic search mechanism to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
           * **1.2.6.1.3.** The system shall enable the users to search for the other users in a specific location.
+### 2.2. Annotations
+   * **2.2.1.** Annotations shall be congruent with the specifications of The W3C Web Annotation Data Model.
+   * **2.2.2.** The platform shall follow W3C Web Annotation Protocol so that the contents (e.g., graph, figure, comment) can be annotated by users.
