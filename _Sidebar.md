@@ -47,7 +47,7 @@
 * [Project Plan](https://github.com/bounswe/bounswe2019group1/wiki/Project_Plan)
 * [User Stories and Scenarios](https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios)
 * [User Scenarios - 451](https://github.com/bounswe/bounswe2019group1/wiki/User-Scenarios---451)
-* [User Scenarios - 451 (M2)](https://github.com/bounswe/bounswe2019group1/wiki/User-Scenarios---451-(M2))
+* [User Scenarios - 451 (F)](https://github.com/bounswe/bounswe2019group1/wiki/User-Scenarios-451-(F))
 * [Mockups](https://github.com/bounswe/bounswe2019group1/wiki/Mockups)
 * UML Diagrams
     * [Use Case Diagram](https://github.com/bounswe/bounswe2019group1/wiki/Use-Case-Diagram)
