@@ -64,27 +64,22 @@ After logging in, he wants to edit his profile information from the settings tab
            * **1.2.4.1.7.** Events
            * **1.2.4.1.8.** Users' personal informations
 * **1.2.5. Trading equipment**
-
        * **1.2.5.1.** The system shall support trading equipment as follow.
            * **1.2.5.1.1.** Trade Indices
              * **1.2.5.1.1.1.** DJI
              * **1.2.5.1.1.2.** IXIC
              * **1.2.5.1.1.3.** INX
-
            * **1.2.5.1.2.** Stocks
              * **1.2.5.1.2.1.** General Motors (GM)
              * **1.2.5.1.2.2.** Google (GOOG)
              * **1.2.5.1.2.3.** Apple (AAPL)
-
            * **1.2.5.1.3.** ETFs
              * **1.2.5.1.3.1.** SPDR S&P 500 (SPY) 
              * **1.2.5.1.3.2.** iShares Core S&P 500 (IVV)
              * **1.2.5.1.3.3.** Vanguard Total (VTI)
-
            * **1.2.5.1.4.** Commodities
              * **1.2.5.1.4.1.** Gold
              * **1.2.5.1.4.2.** Silver
-
            * **1.2.5.1.5.** Parities
                * **1.2.5.1.5.1.** System shall support most traded currencies.
                * **1.2.5.1.5.2.** System shall have exchange rates for existing currencies.
@@ -92,12 +87,10 @@ After logging in, he wants to edit his profile information from the settings tab
                   * **1.2.5.1.5.3.1.** Pound
                   * **1.2.5.1.5.3.2.** Euro
                   * **1.2.5.1.5.3.3.** Turkish Lira
-
            * **1.2.5.1.6.** Cryptocurrencies
              * **1.2.5.1.6.1.** Bitcoin
              * **1.2.5.1.6.2.** Litecoin
              * **1.2.5.1.6.3.** Etherium
-
        * **1.2.5.2.** Each trading equipment should include many functionalities as follow.
            * **1.2.5.2.1.** The previous close
            * **1.2.5.2.2.** Percentage change with the previous close
