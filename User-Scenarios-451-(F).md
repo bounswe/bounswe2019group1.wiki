@@ -80,18 +80,18 @@ After logging in, he wants to edit his profile information from the settings tab
            * **1.2.5.1.4.** Commodities
              * **1.2.5.1.4.1.** Gold
              * **1.2.5.1.4.2.** Silver
-           * **1.2.5.1.5.** Parities
+  * **1.2.5.1.5.** Parities
                * **1.2.5.1.5.1.** System shall support most traded currencies.
                * **1.2.5.1.5.2.** System shall have exchange rates for existing currencies.
                * **1.2.5.1.5.3.** Examples :
                   * **1.2.5.1.5.3.1.** Pound
                   * **1.2.5.1.5.3.2.** Euro
                   * **1.2.5.1.5.3.3.** Turkish Lira
-           * **1.2.5.1.6.** Cryptocurrencies
+   * **1.2.5.1.6.** Cryptocurrencies
              * **1.2.5.1.6.1.** Bitcoin
              * **1.2.5.1.6.2.** Litecoin
              * **1.2.5.1.6.3.** Etherium
-       * **1.2.5.2.** Each trading equipment should include many functionalities as follow.
+   * **1.2.5.2.** Each trading equipment should include many functionalities as follow.
            * **1.2.5.2.1.** The previous close
            * **1.2.5.2.2.** Percentage change with the previous close
            * **1.2.5.2.3.** Amount change with the previous close
