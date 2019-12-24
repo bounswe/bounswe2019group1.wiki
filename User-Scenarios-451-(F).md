@@ -7,10 +7,12 @@
 * Graduated from Boğaziçi University, Department of Economics.
 ### Goals
 * To read articles before investing in.
-* To follow people known to be successful in the economy.
+* To create article and annotate it.
+* To follow people known to be successful in the economy according to prediction rate.
 * To learn most recently used trading equipment.
 * To chase economic events in a compact platform.
 * To learn how to be a good trader before investing in.
+* To check notifications about news.
 ### User Story
 Arda is a new graduated economist at Accenture. In addition to his business, he is looking for a useful platform where he can quickly trade, track fluctuations for cryptocurrencies in the market and follow experienced economists to learn how to earn extra income by investing. He also wants to use his economy information which he learned at the university. He hears about trader's platform from his friends and starts to look up cryptocurrencies. His main goal is following successful investors then making his own investments for extra income. 
 ### Scenario
