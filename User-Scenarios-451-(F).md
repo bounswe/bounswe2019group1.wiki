@@ -64,20 +64,20 @@ After logging in, he wants to edit his profile information from the settings tab
            * **1.2.4.1.7.** Events
            * **1.2.4.1.8.** Users' personal informations
 * **1.2.5. Trading equipment**
-       * **1.2.5.1.** The system shall support trading equipment as follow.
+   * **1.2.5.1.** The system shall support trading equipment as follow.
            * **1.2.5.1.1.** Trade Indices
-             * **1.2.5.1.1.1.** DJI
-             * **1.2.5.1.1.2.** IXIC
-             * **1.2.5.1.1.3.** INX
-           * **1.2.5.1.2.** Stocks
-             * **1.2.5.1.2.1.** General Motors (GM)
-             * **1.2.5.1.2.2.** Google (GOOG)
-             * **1.2.5.1.2.3.** Apple (AAPL)
-           * **1.2.5.1.3.** ETFs
-             * **1.2.5.1.3.1.** SPDR S&P 500 (SPY) 
-             * **1.2.5.1.3.2.** iShares Core S&P 500 (IVV)
-             * **1.2.5.1.3.3.** Vanguard Total (VTI)
-           * **1.2.5.1.4.** Commodities
+              * **1.2.5.1.1.1.** DJI
+              * **1.2.5.1.1.2.** IXIC
+              * **1.2.5.1.1.3.** INX
+   * **1.2.5.1.2.** Stocks
+              * **1.2.5.1.2.1.** General Motors (GM)
+              * **1.2.5.1.2.2.** Google (GOOG)
+              * **1.2.5.1.2.3.** Apple (AAPL)
+   * **1.2.5.1.3.** ETFs
+              * **1.2.5.1.3.1.** SPDR S&P 500 (SPY) 
+              * **1.2.5.1.3.2.** iShares Core S&P 500 (IVV)
+              * **1.2.5.1.3.3.** Vanguard Total (VTI)
+   * **1.2.5.1.4.** Commodities
              * **1.2.5.1.4.1.** Gold
              * **1.2.5.1.4.2.** Silver
   * **1.2.5.1.5.** Parities
