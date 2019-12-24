@@ -63,8 +63,8 @@ After logging in, he wants to edit his profile information from the settings tab
            * **1.2.4.1.6.** Trading equipments and its comments
            * **1.2.4.1.7.** Events
            * **1.2.4.1.8.** Users' personal informations
-* **1.2.5. Trading equipment**
 
+* **1.2.5. Trading equipment**
        * **1.2.5.1.** The system shall support trading equipment as follow.
            * **1.2.5.1.1.** Trade Indices
              * **1.2.5.1.1.1.** DJI
