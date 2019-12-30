@@ -29,7 +29,7 @@
 ## **Action List** 
 | Action | Owner | Deadline| 
 | ------ | ----- | ------ |
-| Add weekly meeting notes to wiki page. | Ömer | 31.12.2019 @23.59 |
+| Add weekly meeting notes to wiki page. | Ömer | 30.12.2019 @23.59 |
 | Requirements will be updated. | Emirhan | 31.12.2019 @23.59 |
 | Project plan will be revisited. | İrem | 31.12.2019 @23.59 |
 | API documentation will be added to github. | Abdullah | 31.12.2019 @23.59 |
