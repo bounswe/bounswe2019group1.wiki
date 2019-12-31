@@ -71,12 +71,11 @@
            * **1.1.1.5.7.** Users shall be able to set alerts for certain trading equipment.
                * **1.1.1.5.7.1.** Users shall be able to set alerts for above or below of specific value on the trading equipments.
                * **1.1.1.5.7.2.** Users shall be able to set alerts for increase or decrease of specific change on the trading equipment.
-           * **1.1.1.5.8.** Users shall be able to send private private message to other users.
-           * **1.1.1.5.9.** Users shall be able to publish article.
-               * **1.1.1.5.9.1.** Users shall be able to write a comment to article.
-               * **1.1.1.5.9.2.** Users shall be able to like and dislike the articles. 
-           * **1.1.1.5.10.** Users shall be able to update their personal information.
-           * **1.1.1.5.11.** Users shall be able to update their profile picture.
+           * **1.1.1.5.8.** Users shall be able to publish article.
+               * **1.1.1.5.8.1.** Users shall be able to write a comment to article.
+               * **1.1.1.5.8.2.** Users shall be able to like and dislike the articles. 
+           * **1.1.1.5.9.** Users shall be able to update their personal information.
+           * **1.1.1.5.9.** Users shall be able to update their profile picture.
        
    * **1.1.2. Basic Users**
        * **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
