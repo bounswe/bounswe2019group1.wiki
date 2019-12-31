@@ -41,7 +41,6 @@
                    * **1.1.1.1.1.1.1.** E-mail addresses shall be unique.
                    * **1.1.1.1.1.1.2.** User passwords shall be in the specified form.
                    * **1.1.1.1.1.1.3.** User location shall be specified via Google Maps.
-               * **1.1.1.1.1.2.** Users shall verify their accounts by following steps in the mail sent to the user e-mail address.
            * **1.1.1.1.2.** Users shall sign up via their Google account.
 
        * **1.1.1.2. Sign In**
@@ -53,11 +52,6 @@
           * **1.1.1.3.1.** Reset Password
               * **1.1.1.3.1.1.** Users shall be able to reset their password by requesting "Reset Password" operation at profile page.
               * **1.1.1.3.1.2.** Users should provide old password and new password they desire, when they want to reset their password
-          * **1.1.1.3.2.** Forget Password
-              * **1.1.1.3.2.1.** Users shall be able to request "Forget Password?" operation when users forget their password at sign in page.
-              * **1.1.1.3.2.2.** Users should provide e-mail address.
-              * **1.1.1.3.2.3.** Users shall get e-mail that contains randomly generated new password from system.
-
        * **1.1.1.4. Profile**
                  
            * **1.1.1.4.1.** Users shall have a profile either private or public.
@@ -73,18 +67,16 @@
            * **1.1.1.5.3.** Users shall be able to chase economic **events** and filter those events by considering the significance level and country base.
            * **1.1.1.5.4.** Users shall have a "Profit/Loss" section that can show profit/loss amount in terms of currency they choose.
            * **1.1.1.5.5.** Users shall be able to share their ideas(predictions) on any trading equipment.
-               * **1.1.1.5.5.1.** Users shall be able to comment about predictions made by other users.
-           * **1.1.1.5.6.** Users shall be able to comment about any trading equipment.
-           * **1.1.1.5.7.** Users shall be able to follow other users.
-           * **1.1.1.5.8.** Users shall be able to send private messages to other users.
-           * **1.1.1.5.9.** Users shall be able to set alerts for certain trading equipment.
-               * **1.1.1.5.9.1.** Users shall be able to set alerts for above or below of specific value on the trading equipments.
-               * **1.1.1.5.9.2.** Users shall be able to set alerts for increase or decrease of specific change on the trading equipment.
-           * **1.1.1.5.10.** Users shall be able to see their search history.
-           * **1.1.1.5.11.** Users shall be able to send private private message to other users.
-           * **1.1.1.5.12.** Users shall be able to publish article.
-               * **1.1.1.5.12.1.** Users shall be able to write a comment to article.
-               * **1.1.1.5.12.2.** Users shall be able to like and dislike the articles. 
+           * **1.1.1.5.6.** Users shall be able to follow other users.
+           * **1.1.1.5.7.** Users shall be able to set alerts for certain trading equipment.
+               * **1.1.1.5.7.1.** Users shall be able to set alerts for above or below of specific value on the trading equipments.
+               * **1.1.1.5.7.2.** Users shall be able to set alerts for increase or decrease of specific change on the trading equipment.
+           * **1.1.1.5.8.** Users shall be able to send private private message to other users.
+           * **1.1.1.5.9.** Users shall be able to publish article.
+               * **1.1.1.5.9.1.** Users shall be able to write a comment to article.
+               * **1.1.1.5.9.2.** Users shall be able to like and dislike the articles. 
+           * **1.1.1.5.10.** Users shall be able to update their personal information.
+           * **1.1.1.5.11.** Users shall be able to update their profile picture.
        
    * **1.1.2. Basic Users**
        * **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
