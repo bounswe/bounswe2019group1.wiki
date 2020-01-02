@@ -59,6 +59,7 @@
 * [~~Milestone 2 Report~~](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-2)
 * [Khaji-it Milestone 1 Report](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-1-451)
 * [Khaji-it Milestone 2 Report](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-2-451)
+* [Khaji-it Final Milestone Report](https://github.com/bounswe/bounswe2019group1/wiki/Milestone-3-451)
 * [Practice App](https://github.com/bounswe/bounswe2019group1/wiki/Practice-App)
 
 
