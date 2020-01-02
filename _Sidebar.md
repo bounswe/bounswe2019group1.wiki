@@ -46,6 +46,8 @@
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2019group1/wiki/Customer-Meeting-2---26.02.2019)
 ## :closed_book: Project
 * [API Documentation](https://github.com/bounswe/bounswe2019group1/wiki/api-doc)
+* [User Manual](https://github.com/bounswe/bounswe2019group1/wiki/api-doc)
+* [System Manual](https://github.com/bounswe/bounswe2019group1/wiki/api-doc)
 * [Requirements](https://github.com/bounswe/bounswe2019group1/wiki/Requirements)
 * [Project Plan](https://github.com/bounswe/bounswe2019group1/wiki/Project_Plan)
 * [User Stories and Scenarios](https://github.com/bounswe/bounswe2019group1/wiki/User-Stories-and-Scenarios)
